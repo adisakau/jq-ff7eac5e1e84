@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japan Quest</title><link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+body{margin:0;font-family:system-ui;background:#1b1b2f;color:#fff}
+header{padding:12px 16px;background:#e43f5a;font-weight:700}
+.card{background:#262645;margin:10px;padding:12px;border-radius:12px}
+.done{opacity:.5}button{background:#e43f5a;color:#fff;border:0;border-radius:8px;padding:10px 14px;margin:4px 4px 0 0;font-size:15px}
+button.alt{background:#3b3b6b}#map{height:260px;border-radius:10px;margin:8px 0}
+.xp{float:right}small{opacity:.8}img{max-width:100%;border-radius:8px}
+</style></head><body>
+<header>🗾 Japan Quest <span class="xp" id="xp"></span></header><div id="app"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="missions.js"></script>
+<script>
+let S=JSON.parse(localStorage.getItem("jq")||'{"done":{}}');const save=()=>localStorage.setItem("jq",JSON.stringify(S));
+const app=document.getElementById("app");let map,me,watch;
+const gm=(q,mode)=>"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q)+"&travelmode="+mode;
+const key=(d,i)=>d.id+i;
+function xp(){let n=Object.keys(S.done).length;document.getElementById("xp").textContent="⭐ "+n*100+" XP";}
+function home(){xp();app.innerHTML=DAYS.map((d,i)=>{const t=d.stops.length,c=d.stops.filter((s,j)=>S.done[key(d,j)]).length;
+return `<div class="card" onclick="day(${i})"><b>${d.title}</b><br><small>${c}/${t} missions</small></div>`}).join("");}
+function day(i){xp();const d=DAYS[i];const next=d.stops.findIndex((s,j)=>!S.done[key(d,j)]);
+app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><b> ${d.title}</b></div>`+
+d.stops.map((s,j)=>`<div class="card ${S.done[key(d,j)]?'done':''}" onclick="stop(${i},${j})"><b>${S.done[key(d,j)]?'✅':(j==next?'🎯':'🔒')} ${s.name}</b><br><small>~${s.mins} min</small></div>`).join("")+
+(d.side.length?`<div class="card"><b>🍣 Side quests (pick one)</b><br>`+d.side.map(x=>`<button class="alt" onclick="window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('${x.q}'))">${x.name}</button>`).join("")+`</div>`:"");}
+function stop(i,j){const d=DAYS[i],s=d.stops[j];if(watch)navigator.geolocation.clearWatch(watch);
+app.innerHTML=`<div class="card"><button class="alt" onclick="day(${i})">← Back</button><h3>${s.name}</h3>
+<b>How to get there</b><br>${s.how}<br>
+<button onclick="window.open(gm('${s.q}','walking'))">🚶 Walk (Google Maps)</button><button onclick="window.open(gm('${s.q}','transit'))">🚆 Transit</button>
+<div id="map"></div><div id="dist"><small>Waiting for GPS…</small></div>
+${s.photo?`<img src="${s.photo}">`:'<small>📷 No street photo yet — add one in missions.js</small>'}
+<p><b>What to see</b><br>${s.see}</p><p><b>Time here:</b> ~${s.mins} min</p>
+<button onclick="finish(${i},${j})">✔ Mission complete</button></div>`;
+map=L.map("map").setView([s.lat,s.lng],15);L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap"}).addTo(map);
+L.marker([s.lat,s.lng]).addTo(map).bindPopup(s.name);
+if(navigator.geolocation)watch=navigator.geolocation.watchPosition(p=>{const {latitude:a,longitude:b}=p.coords;
+if(me)me.setLatLng([a,b]);else me=L.circleMarker([a,b],{color:"#e43f5a"}).addTo(map);
+const m=Math.round(map.distance([a,b],[s.lat,s.lng]));document.getElementById("dist").innerHTML=m<80?"<b>🎉 You've arrived!</b>":`<small>${m} m away</small>`;},
+e=>document.getElementById("dist").innerHTML="<small>GPS unavailable: "+e.message+"</small>",{enableHighAccuracy:true});}
+function finish(i,j){S.done[key(DAYS[i],j)]=1;save();if(watch)navigator.geolocation.clearWatch(watch);day(i);}
+home();if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+</script></body></html>
