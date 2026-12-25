@@ -1,4 +1,4 @@
-const C="jq3",F=["./","index.html","missions.js","photos.js","manifest.json","https://unpkg.com/leaflet@1.9.4/dist/leaflet.js","https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"];
+const C="jq4",F=["./","index.html","missions.js","photos.js","manifest.json","https://unpkg.com/leaflet@1.9.4/dist/leaflet.js","https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"];
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)));});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!=="jq-media").map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // App files: network first (so updates arrive), cache as fallback. Photos/map tiles: cache first.

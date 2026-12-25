@@ -14,14 +14,14 @@ button.alt{background:#3b3b6b}#map{height:240px;border-radius:10px;margin:8px 0}
 .thumb{width:64px;height:64px;object-fit:cover;border-radius:8px;float:right;margin-left:8px}
 #lb{position:fixed;inset:0;background:#000e;z-index:2000;display:none;flex-direction:column;justify-content:center;align-items:center}
 #lb img{max-width:100%;max-height:82vh}#lb div{padding:8px;font-size:12px;text-align:center}
-.tip{background:#1f3b2f;border-radius:8px;padding:8px;margin:8px 0;font-size:14px}
+.route{margin:8px 0;padding-left:0;list-style:none}.route li{padding:6px 0;border-bottom:1px solid #3b3b6b;font-size:14px}.route small{color:#aab}.meal{border-left:4px solid #f4a261}.opt{background:#1f1f3a;border-radius:8px;padding:8px;margin:6px 0}.opt.pick{outline:2px solid #f4a261}.tip{background:#1f3b2f;border-radius:8px;padding:8px;margin:8px 0;font-size:14px}
 </style></head><body>
 <header>🗾 Japan Quest <span class="xp" id="xp"></span></header><div id="app"></div>
 <div id="lb" onclick="this.style.display='none'"><img id="lbi"><div id="lbc"></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="missions.js"></script><script src="photos.js"></script>
 <script>
-let S=JSON.parse(localStorage.getItem("jq2")||'{"done":{}}');const save=()=>localStorage.setItem("jq2",JSON.stringify(S));
+let S=JSON.parse(localStorage.getItem("jq3")||'{"done":{}}');const save=()=>localStorage.setItem("jq3",JSON.stringify(S));
 const app=document.getElementById("app");let map,me,watch;
 const gm=(q,mode)=>"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q)+"&travelmode="+mode;
 const key=(d,j)=>d.id+"_"+j;
@@ -34,21 +34,28 @@ return `<div class="card" onclick="day(${i})"><b>${d.title}</b><br><small>${c}/$
 <button onclick="saveOffline(this)">Save photos for offline</button><button class="alt" onclick="resetAll()">Reset progress</button></div>`;}
 function day(i){stopGps();xp();const d=DAYS[i];const next=d.stops.findIndex((s,j)=>!S.done[key(d,j)]);
 app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><b> ${d.title}</b><br><small>${d.intro||""}</small></div>`+
-d.stops.map((s,j)=>{const p=(PH[s.ph]||[])[0];return `<div class="card ${S.done[key(d,j)]?'done':''} ${s.kind=='move'?'move':''}" onclick="stop(${i},${j})">
+d.stops.map((s,j)=>{const p=(PH[s.ph]||[])[0];return `<div class="card ${S.done[key(d,j)]?'done':''} ${s.kind=='move'?'move':''} ${s.kind=='meal'?'meal':''}" onclick="stop(${i},${j})">
 ${p?`<img class="thumb" src="${p[0]}" loading="lazy">`:""}<b>${S.done[key(d,j)]?'✅':(j==next?'🎯':'🔒')} ${s.name}</b><br><small><span class="t">${s.t}</span>${s.mins?` · ~${s.mins} min`:""}</small></div>`}).join("")+
-(d.side.length?`<div class="card"><b>🍣 Side quests (food – pick one)</b><br>`+d.side.map((x,k)=>`<button class="alt" onclick="side(${i},${k})">${x.name}${x.note?` <small>${x.note}</small>`:""}</button>`).join("")+`</div>`:"");
+"";
 window.scrollTo(0,0);}
 function side(i,k){window.open("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(DAYS[i].side[k].q));}
 function nav(i,j,m){window.open(gm(DAYS[i].stops[j].q,m));}
 function lb(k,n){const p=PH[k][n];document.getElementById("lbi").src=p[0];
 document.getElementById("lbc").innerHTML=`📷 ${p[2]} · ${p[3]} · <a style="color:#9cf" href="${p[1]}" target="_blank" onclick="event.stopPropagation()">source</a>`;document.getElementById("lb").style.display="flex";}
-function stop(i,j){stopGps();const d=DAYS[i],s=d.stops[j],ph=PH[s.ph]||[];
+function meal(i,j){const s=DAYS[i].stops[j];
+app.innerHTML=`<div class="card"><button class="alt" onclick="day(${i})">← Back</button><h3>${s.name}</h3>
+<small>Off-peak time. 🟢 halal-certified · 🟡 Muslim-friendly · ⚪ pork-free dishes. ⭐ = suggested pick. ✅ open that day · ⚠️ usual hours, check a day before.</small>
+${s.tips?`<div class="tip">${s.tips}</div>`:""}
+${s.meal.map((o,k)=>`<div class="opt ${o.pick?'pick':''}"><small>${o.cat}${o.pick?' ⭐':''}</small><br><b>${o.name}</b><br>${o.food}<br><small>${o.lab}<br>${o.st}</small><br>
+<button onclick="window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(DAYS[${i}].stops[${j}].meal[${k}].q))">📍 Map</button></div>`).join("")}
+<button onclick="finish(${i},${j})">✔ Ate here</button></div>`;window.scrollTo(0,0);}
+function stop(i,j){stopGps();const d=DAYS[i],s=d.stops[j],ph=PH[s.ph]||[];if(s.kind=='meal')return meal(i,j);
 app.innerHTML=`<div class="card"><button class="alt" onclick="day(${i})">← Back</button><h3>${s.name}</h3>
 <span class="t">${s.t}</span>${s.mins?` · ~${s.mins} min here`:""}
 ${ph.length?`<div class="gal">${ph.map((p,n)=>`<img src="${p[0]}" loading="lazy" onclick="lb('${s.ph}',${n})">`).join("")}</div><small>Swipe for more · tap to enlarge · photos: Wikimedia Commons</small>`:""}
-<p><b>What to see</b><br>${s.see}</p>${s.tips?`<div class="tip">${s.tips}</div>`:""}
+${s.see?`<p><b>What to see</b><br>${s.see}</p>`:""}${s.route.length?`<b>Walking route</b><ol class="route">${s.route.map(r=>`<li>${r[0]}<br><small>~${r[1]} min here${r[2]?` · then walk ${r[2]} min`:""}</small></li>`).join("")}</ol>`:""}${s.tips?`<div class="tip">${s.tips}</div>`:""}
 <p><b>How to get there</b><br>${s.how}</p>
-<button onclick="nav(${i},${j},'walking')">🚶 Walk</button><button onclick="nav(${i},${j},'transit')">🚆 Transit</button>
+${s.q?`<button onclick="nav(${i},${j},'walking')">🚶 Walk</button><button onclick="nav(${i},${j},'transit')">🚆 Transit</button>`:""}
 <div id="map"></div><div id="dist"><small>Waiting for GPS…</small></div>
 <button onclick="finish(${i},${j})">✔ Mission complete</button></div>`;
 window.scrollTo(0,0);

@@ -1,615 +1,1615 @@
-// Japan Quest itinerary (updated 25 Dec 2026). ✅ = checked against official 2026-27 notices; ⚠️ = usual pattern.
+// Japan Quest itinerary v3 (25 Dec 2026). ✅ official 2026-27 notice; ⚠️ usual hours only.
 const DAYS=[
  {
-  "id": "e0",
+  "id": "f0",
   "title": "Thu 31 Dec · Arrive → Ginza",
-  "intro": "Land Narita T2 18:05 (UO646). Stay: Hotel Musse Ginza Meitetsu (31 Dec–4 Jan).",
+  "intro": "Land Narita T2 18:05 (UO646). Hotel Musse Ginza Meitetsu, 31 Dec–4 Jan.",
   "stops": [
    {
-    "name": "🚆 Transfer: Narita T2 → Ginza",
+    "name": "🚆 Narita T2 → Ginza",
     "q": "Narita Airport Terminal 2 Station",
     "t": "18:05",
     "mins": 90,
-    "how": "1. Immigration + customs: show your Visit Japan Web QR codes (one each).<br>2. Turn on the Docomo SIM now (not in Hong Kong).<br>3. <b>Out before ~19:05?</b> Go down to the station (B1) → Keisei <b>Access Express 19:18</b>, direct to <b>Higashi-ginza</b> (~75 min). Check the screen says Higashi-ginza / Asakusa Line.<br>4. <b>Later or tired?</b> Limousine Bus counter in arrivals → <b>20:40</b> bus to the Courtyard Ginza stop (¥3,100–3,600). Buy on the day, not ahead.",
-    "see": "Get some yen at an airport ATM (7-Bank) while you wait.",
-    "tips": "Limousine bus allow ~2 h with traffic.",
+    "how": "1. Immigration + customs: show your Visit Japan Web QR codes (one each).<br>2. Turn on the Docomo SIM now.<br>3. <b>Out before ~19:05?</b> Go down to the station → Keisei <b>Access Express 19:18</b>, no change, to <b>Higashi-ginza</b> (~75 min). Check the screen says Higashi-ginza / Asakusa Line.<br>4. <b>Later or tired?</b> Limousine Bus counter in arrivals → <b>20:40</b> bus to stop 'Courtyard by Marriott Tokyo Ginza' (¥3,100–3,600, buy on the day).",
+    "see": "Get yen at an airport ATM while you wait.",
+    "tips": "",
     "ph": "narita",
     "lat": 35.7732,
     "lng": 140.38721,
     "r": 400,
-    "kind": "move"
+    "kind": "move",
+    "route": []
    },
    {
     "name": "🏨 Hotel Musse Ginza Meitetsu",
     "q": "Hotel Musse Ginza Meitetsu",
     "t": "~21:00",
     "mins": 20,
-    "how": "Higashi-ginza station or Courtyard Ginza bus stop → short walk (use the Walk button).",
-    "see": "Check-in until 24:00. Pay ~HK$59 tax at the desk. Breakfast included every morning.",
+    "how": "<b>From Higashi-ginza: Exit A1</b> (has a lift) → turn left to Showa-dori → right (south) ~250 m past the Courtyard Marriott → right into Hanatsubaki-dori → hotel ~120 m on the right (6 min).<br><b>From the bus stop:</b> south on Showa-dori 150 m → right into Hanatsubaki-dori (3 min).",
+    "see": "Check-in until 24:00. ~HK$59 tax at the desk. Breakfast buffet every morning – ask staff which dishes contain pork.",
     "tips": "",
     "ph": "hotel",
     "lat": 35.66787,
     "lng": 139.76356,
     "r": 100,
-    "kind": "move"
+    "kind": "move",
+    "route": []
    },
    {
     "name": "🔔 Tsukiji Hongwanji – New Year bell (optional)",
     "q": "Tsukiji Hongwanji",
     "t": "21:00–23:00",
     "mins": 40,
-    "how": "Walk ~10 min east from the hotel.",
-    "see": "Indian-style Buddhist temple. On New Year's Eve <b>anyone can ring the temple bell, 21:00–23:00</b>, free. Organ concert 22:00.",
-    "tips": "✅ Confirmed by the temple's 2026-27 notice.",
+    "how": "Walk east on Hanatsubaki-dori, cross Showa-dori, keep going east to Shin-Ohashi-dori. Enter by the main gate facing that road (10 min).",
+    "see": "Indian-style Buddhist temple. On New Year's Eve <b>anyone can ring the bell, 21:00–23:00</b>, free. Organ concert 22:00.",
+    "tips": "✅ Temple's 2026-27 notice.",
     "ph": "tsukijihongwanji",
     "lat": 35.6666,
     "lng": 139.77213,
     "r": 100,
-    "kind": "spot"
-   }
-  ],
-  "side": [
+    "kind": "spot",
+    "route": []
+   },
    {
-    "name": "Sushi Zanmai Tsukiji (main store, 24 h)",
-    "q": "Sushi Zanmai Honten Tsukiji",
-    "note": "✅ open 24 h, no booking"
+    "name": "🍽 Dinner ~21:30 (near the hotel)",
+    "q": "",
+    "t": "21:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Sushi Zanmai Tsukiji (main store)",
+      "food": "Sushi",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 24 h · 12 min walk",
+      "q": "Sushi Zanmai Honten Tsukiji",
+      "pick": true
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Khan Kebab Biryani (Hakuhinkan 6F)",
+      "food": "Pakistani biryani",
+      "lab": "🟡 Muslim-friendly (halal meat)",
+      "st": "⚠️ usually to 23:00 · 4 min",
+      "q": "Khan Kebab Biryani Ginza",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Kissa Miyazawa",
+      "food": "1970s Ginza coffee house, sandwiches",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually to 04:00 · 6 min",
+      "q": "喫茶 宮沢 銀座",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "GINZA CASITA (Celestine Hotel 14F)",
+      "food": "Seafood Italian",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ midnight menu · 5 min",
+      "q": "GINZA CASITA",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "5W-Tokyo Ginza Tsukiji (The Forme Ginza B1)",
+      "food": "Halal wagyu burger",
+      "lab": "🟢 halal-certified (own claim)",
+      "st": "⚠️ usually to 01:00 · 7 min",
+      "q": "5W Tokyo Ginza",
+      "pick": false
+     }
+    ]
    }
   ]
  },
  {
-  "id": "e1",
+  "id": "f1",
   "title": "Fri 1 Jan · Meiji Jingu, Omotesando, Shibuya",
-  "intro": "New Year's Day – most museums closed, so today is shrine, park and architecture outdoors. Shibuya Sky is closed today.",
+  "intro": "New Year's Day. Shibuya malls (Scramble Square, Hikarie, PARCO, Miyashita Park) are closed; Omotesando shops mostly closed – we're there for the buildings.",
   "stops": [
    {
-    "name": "⛩️ Meiji Jingu (first shrine visit)",
+    "name": "⛩️ Meiji Jingu",
     "q": "Meiji Jingu",
     "t": "08:00",
-    "mins": 120,
-    "how": "Ginza Line from Ginza → <b>Omotesando</b> (~15 min), change to Chiyoda Line 1 stop → <b>Meiji-jingumae</b>. Or walk 15 min from Omotesando. Enter by the south gate next to JR Harajuku.",
-    "see": "Huge wooden torii gate, forest path, wall of sake barrels, main hall. New Year crowds – go early and expect a queue at the main hall.",
-    "tips": "✅ Open from midnight to 18:30 on 1 Jan. Inner garden 8:00–16:30.",
+    "mins": 80,
+    "how": "Ginza Line <b>Ginza → Omotesando</b> (13 min) → change to Chiyoda Line, 1 stop → <b>Meiji-jingumae</b>. <b>Exit 2</b> → 1–2 min to Jingu Bridge and the first torii.",
+    "see": "First shrine visit of the year – Tokyo's biggest. Expect queues at the main hall.",
+    "tips": "✅ Open 0:00–18:30 on 1 Jan.",
     "ph": "meiji",
     "lat": 35.67611,
     "lng": 139.69917,
-    "r": 250,
-    "kind": "spot"
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "First torii at Jingu Bridge",
+      5,
+      3
+     ],
+     [
+      "Wall of sake barrels",
+      5,
+      3
+     ],
+     [
+      "Great torii (Otorii)",
+      5,
+      5
+     ],
+     [
+      "Main hall – queue, look at the cedar courtyard",
+      25,
+      0
+     ]
+    ]
    },
    {
     "name": "🌳 Yoyogi Park",
     "q": "Yoyogi Park",
-    "t": "10:30",
-    "mins": 40,
-    "how": "Next door – walk ~10 min from the shrine.",
+    "t": "09:45",
+    "mins": 25,
+    "how": "Walk back down the shrine approach (15 min) → past JR Harajuku → 3 min to the <b>Harajuku Gate</b>.",
     "see": "Quiet winter walk, fountain, big lawns.",
     "tips": "",
     "ph": "yoyogi",
     "lat": 35.67141,
     "lng": 139.69517,
     "r": 300,
-    "kind": "spot"
+    "kind": "spot",
+    "route": []
    },
    {
     "name": "🏛️ Omotesando architecture walk",
-    "q": "Omotesando Hills",
-    "t": "11:30",
-    "mins": 90,
-    "how": "Walk from Harajuku crossing down Omotesando avenue towards Aoyama.",
-    "see": "Look for, in order: <b>Tokyu Plaza Harajuku</b> mirrored entrance (at the Jingumae crossing) → <b>Omotesando Hills</b> (Tadao Ando) → <b>Tod's</b> (Toyo Ito, tree-branch concrete) → <b>Dior</b> (SANAA) → <b>Prada Aoyama</b> (glass bubble building, a side street at the end). Shops mostly closed today – that's fine, it's the buildings.",
+    "q": "Omokado Tokyu Plaza Omotesando",
+    "t": "10:30",
+    "mins": 150,
+    "how": "From Yoyogi Park Harajuku Gate walk 7 min to the Jingumae crossing.",
+    "see": "Seven famous buildings in walking order (shops may be closed – it's the buildings that matter).",
     "tips": "",
     "ph": "omotesando",
     "lat": 35.66721,
     "lng": 139.7089,
-    "r": 300,
-    "kind": "spot"
+    "r": 400,
+    "kind": "spot",
+    "route": [
+     [
+      "Omokado (Tokyu Plaza Omotesando) – mirrored kaleidoscope entrance",
+      15,
+      2
+     ],
+     [
+      "Harakado (Tokyu Plaza Harajuku, 2024) – facade; rooftop probably closed 1 Jan",
+      10,
+      4
+     ],
+     [
+      "Dior – SANAA layered-glass box",
+      5,
+      2
+     ],
+     [
+      "Omotesando Hills – Tadao Ando, long low facade",
+      15,
+      1
+     ],
+     [
+      "Louis Vuitton – stacked-trunk facade",
+      5,
+      2
+     ],
+     [
+      "Tod's – Toyo Ito's tree-branch concrete",
+      5,
+      8
+     ],
+     [
+      "Prada Aoyama – glass 'diamond' (turn left into Miyuki-dori)",
+      10,
+      0
+     ]
+    ]
    },
    {
-    "name": "🚦 Shibuya Crossing (dusk)",
+    "name": "🍽 Lunch 13:30 (Harajuku / Omotesando)",
+    "q": "",
+    "t": "13:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.66721,
+    "lng": 139.7089,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Eggs 'n Things Harajuku",
+      "food": "Hawaiian pancakes & eggs",
+      "lab": "⚪ pork-free dishes (menu has pork – order carefully)",
+      "st": "✅ 8:00–21:00",
+      "q": "Eggs n Things Harajuku",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "5W-Tokyo Harajuku (2F, Jingumae 1-8-25)",
+      "food": "Halal A5 wagyu steak/burger",
+      "lab": "🟢 halal-certified (own claim)",
+      "st": "⚠️ usually 11:00–22:00",
+      "q": "5W Tokyo Harajuku",
+      "pick": true
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Aoyama Flower Market GREEN HOUSE",
+      "food": "Café inside a plant glasshouse",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually 10:00–21:00 · Omotesando Exit A5",
+      "q": "Aoyama Flower Market Green House Minami Aoyama",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Forest Terrace Meiji Jingu 'Yoyogi'",
+      "food": "Japanese New Year set, forest view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open 1 Jan, lunch last order 14:30",
+      "q": "Forest Terrace Meiji Jingu",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Gonpachi NORI-TEMAKI Harajuku",
+      "food": "Hand-roll sushi counter",
+      "lab": "🟡 Muslim-friendly",
+      "st": "⚠️ usually 11:30–23:00",
+      "q": "Gonpachi Nori Temaki Harajuku",
+      "pick": false
+     }
+    ]
+   },
+   {
+    "name": "🚦 Shibuya Crossing",
     "q": "Shibuya Scramble Crossing",
-    "t": "16:00",
-    "mins": 45,
-    "how": "Ginza Line 1 stop Omotesando → Shibuya, or walk ~20 min.",
-    "see": "The famous scramble. Watch from above inside the station area, then cross it yourselves. Hachiko statue is beside it.",
-    "tips": "Back to the hotel: Ginza Line Shibuya → Ginza, direct.",
+    "t": "15:30",
+    "mins": 60,
+    "how": "Walk 5 min to Omotesando station → Ginza Line → <b>Shibuya</b> (3 min). Follow signs to the <b>Hachiko Exit</b>.",
+    "see": "The famous scramble.",
+    "tips": "Most viewing buildings are closed on 1 Jan.",
     "ph": "shibuyacross",
     "lat": 35.6595,
     "lng": 139.7005,
-    "r": 150,
-    "kind": "spot"
-   }
-  ],
-  "side": [
-   {
-    "name": "Ichiran ramen Shibuya",
-    "q": "Ichiran Shibuya",
-    "note": ""
+    "r": 200,
+    "kind": "spot",
+    "route": [
+     [
+      "Hachiko statue and square – watch the crossing from ground level",
+      10,
+      0
+     ],
+     [
+      "Cross the scramble yourselves (try the diagonal)",
+      10,
+      2
+     ],
+     [
+      "MAGNET by Shibuya109 rooftop 'Crossing View' – paid, ⚠️ check if open",
+      20,
+      0
+     ]
+    ]
    },
    {
-    "name": "Uobei Shibuya (touch-screen sushi)",
-    "q": "Uobei Shibuya Dogenzaka",
-    "note": ""
+    "name": "🍽 Dinner 17:00 (Shibuya)",
+    "q": "",
+    "t": "17:00",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.6595,
+    "lng": 139.7005,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "THE LEGIAN TOKYO (cocoti 12F)",
+      "food": "French, rooftop garden",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually from 17:30 · 1 min from Metro",
+      "q": "The Legian Tokyo Shibuya",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Hitsujimon Shibuya",
+      "food": "Lamb grill (jingisukan)",
+      "lab": "🟢 halal-certified (halal lamb, no pork)",
+      "st": "⚠️ usually 17:00–23:00 · 5 min",
+      "q": "Hitsujimon Shibuya",
+      "pick": true
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Starbucks Shibuya Tsutaya",
+      "food": "Glass corner above the crossing",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually to 23:00",
+      "q": "Starbucks Shibuya Tsutaya",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Coucagno 40F (Cerulean Tower Hotel)",
+      "food": "Italian New Year course",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open 1 Jan, seating 17:00 · 5 min",
+      "q": "Coucagno Cerulean Tower",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Uobei Shibuya Dogenzaka",
+      "food": "Touch-screen sushi",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually to 24:00 · 3 min",
+      "q": "Uobei Shibuya Dogenzaka",
+      "pick": false
+     }
+    ]
    },
    {
-    "name": "Genki Sushi Shibuya",
-    "q": "Genki Sushi Shibuya",
-    "note": ""
+    "name": "🏨 Back to the hotel",
+    "q": "Hotel Musse Ginza Meitetsu",
+    "t": "18:30",
+    "mins": 0,
+    "how": "Ginza Line <b>Shibuya → Ginza</b> (17 min, no change). <b>Exit A3</b> → south on Showa-dori → right into Hanatsubaki-dori (6 min).",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "r": 100,
+    "kind": "move",
+    "route": []
    }
   ]
  },
  {
-  "id": "e2",
+  "id": "f2",
   "title": "Sat 2 Jan · Ueno, Nezu, Yanaka, Asakusa",
-  "intro": "Ginza Line from Ginza → Ueno direct (~12 min). Finish in Asakusa and ride the same line straight back.",
+  "intro": "Museum → temples → old town → Senso-ji lit up at night.",
   "stops": [
    {
     "name": "🏯 Tokyo National Museum",
     "q": "Tokyo National Museum",
     "t": "09:30",
-    "mins": 150,
-    "how": "From Ueno station walk ~10 min through Ueno Park.",
-    "see": "Japan's oldest and biggest museum. Main hall (Japanese art: samurai armour, screens, kimono), then the <b>Gallery of Horyuji Treasures</b> – a calm modern building by Yoshio Taniguchi with a reflecting pool. Ticket ¥1,000.",
+    "mins": 120,
+    "how": "Ginza Line <b>Ginza → Ueno</b> (13 min). <b>Exit 7</b> → walk north through Ueno Park (15 min) to the main gate.",
+    "see": "Japan's oldest and biggest museum. Ticket ¥1,000.",
     "tips": "✅ Open 2 Jan, 9:30–20:00.",
     "ph": "tnm",
     "lat": 35.7189,
     "lng": 139.7764,
-    "r": 200,
-    "kind": "spot"
+    "r": 250,
+    "kind": "spot",
+    "route": [
+     [
+      "Honkan main hall – samurai armour, screens, kimono",
+      80,
+      2
+     ],
+     [
+      "Gallery of Horyuji Treasures – Taniguchi's calm modern building + reflecting pool",
+      30,
+      0
+     ]
+    ]
+   },
+   {
+    "name": "🍽 Early lunch 11:30 (Ueno)",
+    "q": "",
+    "t": "11:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.7189,
+    "lng": 139.7764,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "HALAL Chinese Aliya (Ueno Gate 4F)",
+      "food": "Chinese",
+      "lab": "🟡 Muslim-friendly (all-halal kitchen)",
+      "st": "⚠️ usually from 11:30 · by Ueno station",
+      "q": "阿丽娅 清真美食 上野",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Vege Herb Saga (B1)",
+      "food": "Indian vegetarian",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ lunch 11:15–14:30 · near Okachimachi",
+      "q": "Vege Herb Saga",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "EVERYONEs CAFE (Ueno Park)",
+      "food": "Glass-pavilion park café",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 10:00–21:00 · 6 min",
+      "q": "EVERYONEs CAFE Ueno",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Ueno Seiyoken (since 1872)",
+      "food": "Western/French, pond view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 11:00–17:00 · 5 min",
+      "q": "上野精養軒 本店",
+      "pick": true
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Oskar Kebab (Ameyoko)",
+      "food": "Turkish kebab",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ usually 9:00–22:00",
+      "q": "Oskar Kebab Ueno",
+      "pick": false
+     }
+    ]
    },
    {
     "name": "🌙 Kiyomizu Kannon-do",
     "q": "Kiyomizu Kannon-do Ueno",
-    "t": "12:15",
-    "mins": 20,
-    "how": "Walk ~10 min inside Ueno Park.",
-    "see": "Red temple on a platform. Look for the round 'moon pine' – frame Benten-do through it.",
+    "t": "12:45",
+    "mins": 10,
+    "how": "Walk ~8 min inside Ueno Park.",
+    "see": "Red temple on a platform. Frame Bentendo through the round 'moon pine'.",
     "tips": "✅ 9:00–17:00.",
     "ph": "kiyomizu",
     "lat": 35.71273,
     "lng": 139.77353,
     "r": 100,
-    "kind": "spot"
+    "kind": "spot",
+    "route": []
    },
    {
-    "name": "🪷 Shinobazu Pond & Bentendo",
+    "name": "🪷 Shinobazu Bentendo",
     "q": "Shinobazu Pond Bentendo",
-    "t": "12:40",
-    "mins": 30,
-    "how": "Down the steps from Kiyomizu.",
-    "see": "Octagonal temple on an island in the pond.",
-    "tips": "✅ 9:00–17:00. Lunch nearby (see side quests).",
+    "t": "13:00",
+    "mins": 15,
+    "how": "Down the steps, 4 min.",
+    "see": "Octagonal hall on the pond island.",
+    "tips": "✅ 9:00–17:00.",
     "ph": "benten",
     "lat": 35.71214,
     "lng": 139.77115,
     "r": 150,
-    "kind": "spot"
+    "kind": "spot",
+    "route": []
    },
    {
-    "name": "⛩️ Nezu Shrine – red torii tunnel",
+    "name": "⛩️ Nezu Shrine – torii tunnel",
     "q": "Nezu Shrine",
-    "t": "14:30",
-    "mins": 45,
-    "how": "Walk ~15–20 min west from the pond (or Chiyoda Line to Nezu).",
-    "see": "Tunnel of small red torii gates on the hillside, a beautiful lacquered gate and main hall (Important Cultural Property).",
-    "tips": "✅ Gates close 17:00 – be here by 15:00.",
+    "t": "13:30",
+    "mins": 40,
+    "how": "Walk ~15 min west.",
+    "see": "Enter by the bridge and two-storey gate on the south side. The <b>red torii tunnel</b> starts at the small Komagome Inari shrine on the west slope, 3 min inside.",
+    "tips": "✅ Gates close 17:00.",
     "ph": "nezu",
     "lat": 35.71997,
     "lng": 139.76066,
-    "r": 150,
-    "kind": "spot"
+    "r": 200,
+    "kind": "spot",
+    "route": []
    },
    {
     "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
     "q": "Yuyake Dandan",
-    "t": "16:00",
-    "mins": 60,
-    "how": "Walk ~20 min north through Yanaka, or Chiyoda Line 1 stop Nezu → Sendagi.",
-    "see": "Old wooden streets, small temples, Yanaka Cemetery. Be at the <b>Yuyake Dandan</b> steps for sunset (~16:40), looking down Yanaka Ginza.",
-    "tips": "Then walk to Nippori station (~3 min).",
+    "t": "14:45",
+    "mins": 110,
+    "how": "Walk ~12 min north into Yanaka.",
+    "see": "Old wooden streets, temples, cemetery – end at the sunset steps.",
+    "tips": "Sunset ~16:40.",
     "ph": "yuyake",
     "lat": 35.72765,
     "lng": 139.76717,
-    "r": 150,
-    "kind": "spot"
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "Yanaka Cemetery – quiet 19th-century cemetery",
+      20,
+      4
+     ],
+     [
+      "Tennoji temple – big bronze Buddha",
+      10,
+      10
+     ],
+     [
+      "Yanaka Ginza – retro shopping street (some shops closed)",
+      30,
+      0
+     ],
+     [
+      "Yuyake Dandan steps – watch the sunset down the street",
+      15,
+      0
+     ]
+    ]
+   },
+   {
+    "name": "🚇 Nippori → Asakusa",
+    "q": "Nippori Station",
+    "t": "16:55",
+    "mins": 20,
+    "how": "Walk 5 min to JR <b>Nippori, West Exit</b> → Yamanote Line to <b>Ueno</b> (2 stops) → Ginza Line to <b>Asakusa</b> (6 min). <b>Exit 1</b> → Kaminarimon gate 1 min.",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.72765,
+    "lng": 139.76717,
+    "r": 100,
+    "kind": "move",
+    "route": []
    },
    {
     "name": "🏮 Senso-ji lit up",
     "q": "Senso-ji",
     "t": "17:30",
     "mins": 75,
-    "how": "From Nippori: JR Yamanote to Ueno → Ginza Line to <b>Asakusa</b> (~25 min).",
-    "see": "Kaminarimon gate with the giant lantern, Nakamise street, Hozomon gate and five-storey pagoda – all lit after dark.",
-    "tips": "✅ Lights from sunset to 23:00. Main hall closes 19:30 – go there first.",
+    "how": "From Asakusa Exit 1, 1 min.",
+    "see": "Tokyo's oldest temple, lit after dark.",
+    "tips": "✅ Lit until 23:00. Main hall closes 19:30. One-way crowd control 1–3 Jan.",
     "ph": "sensoji",
     "lat": 35.71472,
     "lng": 139.79675,
-    "r": 200,
-    "kind": "spot"
+    "r": 250,
+    "kind": "spot",
+    "route": [
+     [
+      "Kaminarimon – giant red lantern gate",
+      5,
+      1
+     ],
+     [
+      "Nakamise street – snack and souvenir stalls",
+      20,
+      2
+     ],
+     [
+      "Hozomon gate",
+      5,
+      2
+     ],
+     [
+      "Main hall",
+      20,
+      3
+     ],
+     [
+      "Five-storey pagoda",
+      5,
+      0
+     ]
+    ]
    },
    {
-    "name": "🌉 Sumida River – Skytree view",
+    "name": "🌉 Azumabashi – Skytree view",
     "q": "Azumabashi Bridge",
     "t": "19:00",
-    "mins": 20,
-    "how": "Walk 5 min east from Kaminarimon.",
-    "see": "From Azumabashi bridge: Skytree lit up, and the Asahi building with the gold 'flame'.",
+    "mins": 10,
+    "how": "Walk ~8 min to the river.",
+    "see": "Red bridge, Skytree lit up, and the gold 'flame' building.",
     "tips": "",
     "ph": "azumabashi",
     "lat": 35.71011,
     "lng": 139.79893,
     "r": 150,
-    "kind": "spot"
-   }
-  ],
-  "side": [
-   {
-    "name": "Conveyor sushi near Ueno station (lunch)",
-    "q": "conveyor belt sushi near Ueno Station",
-    "note": ""
+    "kind": "spot",
+    "route": []
    },
    {
-    "name": "Ootoya set meals Ueno (lunch)",
-    "q": "Ootoya Ueno",
-    "note": ""
+    "name": "🍽 Dinner 19:30 (Asakusa)",
+    "q": "",
+    "t": "19:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.71472,
+    "lng": 139.79675,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Kura Sushi Asakusa ROX",
+      "food": "Conveyor sushi",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ to 23:00 · 3 min",
+      "q": "Kura Sushi Asakusa ROX",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Uosho",
+      "food": "Fugu (blowfish) set menus",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ usually 17:00–22:00 · 12 min",
+      "q": "魚昇 浅草",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Sometaro",
+      "food": "1937 wooden house, cook-your-own okonomiyaki (choose seafood/veg)",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ last entry 20:00 · 8 min",
+      "q": "Sometaro Asakusa",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Ninja Yakiniku (7F, Skytree view)",
+      "food": "Grilled Iga beef",
+      "lab": "🟢 halal-certified (halal beef)",
+      "st": "⚠️ usually 17:00–22:00 · 6 min",
+      "q": "忍者焼肉 浅草",
+      "pick": true
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "The Kebab Factory",
+      "food": "Kebab wrap",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ usually to 21:00 · 2 min",
+      "q": "The Kebab Factory Asakusa",
+      "pick": false
+     }
+    ]
    },
    {
-    "name": "Kura Sushi Asakusa ROX (dinner)",
-    "q": "Kura Sushi Asakusa ROX",
-    "note": "✅ 10:20–23:00"
+    "name": "🏨 Back to the hotel",
+    "q": "Hotel Musse Ginza Meitetsu",
+    "t": "21:00",
+    "mins": 0,
+    "how": "Asakusa <b>Exit 1</b> → Ginza Line → <b>Ginza</b> (17 min). <b>Exit A3</b> → hotel 6 min.",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "r": 100,
+    "kind": "move",
+    "route": []
    }
   ]
  },
  {
-  "id": "e3",
-  "title": "Sun 3 Jan · Zojoji, Mori Art, Ginza, Marunouchi",
-  "intro": "Morning Tokyo Tower area, afternoon back in Ginza on foot, sunset over Tokyo Station.",
+  "id": "f3",
+  "title": "Sun 3 Jan · Zojoji, Roppongi, Ginza, Marunouchi",
+  "intro": "Temple + Tokyo Tower, art + city view, Ginza architecture, sunset over Tokyo Station.",
   "stops": [
    {
-    "name": "🗼 Zojoji Temple + Tokyo Tower",
+    "name": "🗼 Zojoji + Tokyo Tower",
     "q": "Zojoji Temple",
     "t": "09:00",
     "mins": 60,
-    "how": "From Higashi-ginza: Toei Asakusa Line 2 stops → <b>Daimon</b> (~5 min), walk ~5 min.",
-    "see": "Big temple hall with Tokyo Tower right behind – the classic photo is from the courtyard. Rows of small Jizo statues with red caps behind the hall.",
-    "tips": "✅ Main hall 6:00–17:30. The big main gate passage is closed until 17:00 today – follow the side route.",
+    "how": "Walk to Higashi-ginza <b>Exit A1</b> (6 min) → Toei Asakusa Line → <b>Daimon</b> (2 stops). <b>Exit A6</b> → 2 min to the Daimon gate.",
+    "see": "Big temple with Tokyo Tower right behind.",
+    "tips": "✅ Main hall 6:00–17:30. Sangedatsumon walk-through closed until 17:00 – use the side entrances.",
     "ph": "zojoji",
     "lat": 35.65748,
     "lng": 139.74838,
-    "r": 150,
-    "kind": "spot"
+    "r": 200,
+    "kind": "spot",
+    "route": [
+     [
+      "Daimon gate",
+      2,
+      3
+     ],
+     [
+      "Sangedatsumon (1622) – go round by the side entrances",
+      4,
+      3
+     ],
+     [
+      "Main hall + the Tokyo Tower photo from the courtyard",
+      15,
+      3
+     ],
+     [
+      "Sentai Jizo – rows of small statues with pinwheels",
+      8,
+      3
+     ],
+     [
+      "Tokugawa mausoleum (opens 10:00, 1–5 Jan)",
+      15,
+      0
+     ]
+    ]
    },
    {
-    "name": "🎨 Mori Art Museum + Tokyo City View",
+    "name": "🎨 Roppongi Hills: City View + Mori Art Museum",
     "q": "Mori Art Museum",
     "t": "10:30",
-    "mins": 150,
-    "how": "Toei Oedo Line Akabanebashi → Roppongi (2 stops), or walk ~25 min past Tokyo Tower.",
-    "see": "Exhibition: <b>Mariko Mori</b> (31 Oct 2026 – 28 Mar 2027). Same ticket gives the 52F city view with Tokyo Tower.",
-    "tips": "✅ Open 10:00–22:00. Buy a timed ticket online. Alternative: Suntory Museum of Art (Lotus Sutra Buddhist art, 10:00–18:00).",
+    "mins": 165,
+    "how": "Walk 14 min to <b>Akabanebashi</b> → Toei Oedo Line → <b>Roppongi</b> (1 stop). <b>Exit 3</b> → 6 min to Roppongi Hills.",
+    "see": "Exhibition: <b>Mariko Mori</b> (to 28 Mar 2027). One ticket covers both floors.",
+    "tips": "✅ 10:00–22:00. Buy a timed ticket online.",
     "ph": "mori",
     "lat": 35.66029,
     "lng": 139.72958,
-    "r": 200,
-    "kind": "spot"
+    "r": 250,
+    "kind": "spot",
+    "route": [
+     [
+      "Museum Cone (2F) → ticket gate 3F → lift",
+      5,
+      0
+     ],
+     [
+      "Tokyo City View 52F – 360° view, Tokyo Tower",
+      35,
+      0
+     ],
+     [
+      "Mori Art Museum 53F – Mariko Mori",
+      60,
+      5
+     ],
+     [
+      "Maman – giant spider sculpture, 66 Plaza",
+      5,
+      3
+     ],
+     [
+      "Mohri Garden – Japanese pond garden",
+      10,
+      4
+     ],
+     [
+      "Keyakizaka street – Tokyo Tower view",
+      8,
+      0
+     ]
+    ]
    },
    {
-    "name": "🧊 Maison Hermès (glass blocks)",
+    "name": "🍽 Lunch 13:15 (Roppongi Hills)",
+    "q": "",
+    "t": "13:15",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are listed as open.",
+    "ph": "",
+    "lat": 35.66029,
+    "lng": 139.72958,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "DIYA (Hillside B1)",
+      "food": "North Indian",
+      "lab": "🟡 Muslim-friendly (halal menu)",
+      "st": "✅ 11:00–21:00 · 3 min",
+      "q": "Diya Roppongi Hills",
+      "pick": true
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Sumiyakiya (Nishi-Azabu)",
+      "food": "Beef yakiniku",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ usually lunch 11:30–15:00 · 14 min",
+      "q": "炭火焼肉 住八喜屋 西麻布",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Hills Café/Space (Hillside 2F)",
+      "food": "Glass-pavilion café",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open · 2 min",
+      "q": "Hills Cafe Space Roppongi Hills",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "THE SUN & THE MOON (Mori Tower 52F)",
+      "food": "French brasserie, city view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open · same tower",
+      "q": "The Sun & The Moon Roppongi",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Falafel Brothers Roppongi",
+      "food": "Falafel pita (plant-based)",
+      "lab": "🟡 Muslim-friendly",
+      "st": "⚠️ usually to 21:00 · 10 min",
+      "q": "Falafel Brothers Roppongi",
+      "pick": false
+     }
+    ]
+   },
+   {
+    "name": "🧊 Ginza architecture walk",
     "q": "Maison Hermes Ginza",
-    "t": "14:00",
-    "mins": 40,
-    "how": "Hibiya Line Roppongi → <b>Ginza</b> direct (~10 min).",
-    "see": "Renzo Piano's glass-block building – glows at dusk. Free art gallery 'Le Forum' on 8F: Ann Veronica Janssens exhibition.",
-    "tips": "✅ 11:00–19:00.",
+    "t": "14:30",
+    "mins": 105,
+    "how": "Walk to Roppongi <b>Exit 1C</b> → Hibiya Line → <b>Ginza</b> (8 min). <b>Exit B7</b> → straight into Maison Hermès.",
+    "see": "",
+    "tips": "✅ Hermès 11:00–19:00; GINZA SIX garden 7:00–23:00.",
     "ph": "hermes",
     "lat": 35.67196,
     "lng": 139.76339,
-    "r": 100,
-    "kind": "spot"
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "Maison Hermès – glass-block building; free Le Forum gallery 8F",
+      20,
+      5
+     ],
+     [
+      "Wako clock tower, Ginza 4-chome crossing",
+      5,
+      7
+     ],
+     [
+      "Kabukiza – theatre facade; free 5F rooftop garden ⚠️",
+      15,
+      7
+     ],
+     [
+      "GINZA SIX rooftop garden 13F – any lift to 13F",
+      15,
+      0
+     ]
+    ]
    },
    {
-    "name": "🎭 Kabukiza Theatre",
-    "q": "Kabukiza",
-    "t": "14:50",
-    "mins": 15,
-    "how": "Walk ~5 min.",
-    "see": "Traditional theatre facade (outside view).",
-    "tips": "",
-    "ph": "kabukiza",
-    "lat": 35.66966,
-    "lng": 139.76811,
-    "r": 100,
-    "kind": "spot"
-   },
-   {
-    "name": "🌿 GINZA SIX rooftop garden",
-    "q": "GINZA SIX",
-    "t": "15:10",
-    "mins": 30,
-    "how": "Walk ~5 min. Lift to the top floor.",
-    "see": "Free rooftop garden with Ginza views.",
-    "tips": "✅ 7:00–23:00.",
-    "ph": "ginzasix",
-    "lat": 35.66953,
-    "lng": 139.76405,
-    "r": 100,
-    "kind": "spot"
-   },
-   {
-    "name": "🚢 Tokyo International Forum",
-    "q": "Tokyo International Forum",
-    "t": "15:50",
-    "mins": 30,
-    "how": "Walk ~10 min north to Yurakucho.",
-    "see": "Glass hall shaped like a ship's hull – look up from the ground floor. Free.",
-    "tips": "⚠️ Usually open daily; no 2026-27 notice found.",
-    "ph": "tif",
-    "lat": 35.67679,
-    "lng": 139.76354,
-    "r": 100,
-    "kind": "spot"
-   },
-   {
-    "name": "🌇 KITTE rooftop garden – sunset",
+    "name": "🌇 KITTE garden – sunset",
     "q": "KITTE Marunouchi",
-    "t": "16:30",
-    "mins": 45,
-    "how": "Walk ~5 min.",
-    "see": "6F garden looking straight down on the red-brick <b>Tokyo Station</b> as its lights come on.",
+    "t": "16:20",
+    "mins": 30,
+    "how": "Walk ~15 min north (via Yurakucho). Enter KITTE 1F → lift to 6F.",
+    "see": "Garden looking straight down on the red-brick <b>Tokyo Station</b>. Sunset ~16:40, then the station lights come on.",
     "tips": "✅ 11:00–20:00.",
     "ph": "kitte",
     "lat": 35.67986,
     "lng": 139.76478,
     "r": 100,
-    "kind": "spot"
+    "kind": "spot",
+    "route": []
    },
    {
-    "name": "🌉 Nijubashi Bridge",
+    "name": "🌉 Tokyo Station → Nijubashi → Forum",
     "q": "Nijubashi Bridge Imperial Palace",
-    "t": "17:30",
-    "mins": 30,
-    "how": "Walk ~15 min west along Gyoko-dori.",
-    "see": "The Imperial Palace bridge with the moat and a watchtower.",
-    "tips": "✅ Outer garden open 24 h. Back: walk ~25 min, or Marunouchi Line Tokyo → Ginza.",
+    "t": "17:00",
+    "mins": 60,
+    "how": "From KITTE walk 3 min to Marunouchi Ekimae Plaza.",
+    "see": "",
+    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily.",
     "ph": "nijubashi",
     "lat": 35.68022,
     "lng": 139.7536,
-    "r": 200,
-    "kind": "spot"
-   }
-  ],
-  "side": [
-   {
-    "name": "Roppongi Hills restaurants (lunch)",
-    "q": "Roppongi Hills restaurants",
-    "note": ""
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "Marunouchi Ekimae Plaza – lit red-brick station",
+      10,
+      15
+     ],
+     [
+      "Nijubashi bridge from the palace plaza",
+      10,
+      15
+     ],
+     [
+      "Tokyo International Forum glass hall – enter Yurakucho side, look up",
+      15,
+      0
+     ]
+    ]
    },
    {
-    "name": "Sushi Zanmai Ginza (dinner)",
-    "q": "Sushi Zanmai Ginza",
-    "note": ""
+    "name": "🍽 Dinner 19:30 (Yurakucho / Ginza)",
+    "q": "",
+    "t": "19:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "Tired? Rest at the hotel first – it's 10 min away. ✖ GINZA THE EMPEROR is closed 1–6 Jan.",
+    "ph": "",
+    "lat": 35.67679,
+    "lng": 139.76354,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Tendon Ginza Itsuki (Ginza Inz 1, 2F)",
+      "food": "Tempura rice bowl",
+      "lab": "🟢 halal-certified (no pork/alcohol)",
+      "st": "⚠️ usually to 22:00 · 14 seats, walk-in",
+      "q": "天丼専門 銀座いつき",
+      "pick": true
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Bangera's Kitchen (Ginza Inz 2, 2F)",
+      "food": "South Indian, Michelin Bib Gourmand",
+      "lab": "🟡 Muslim-friendly (halal food)",
+      "st": "✅ open 3 Jan to 23:00 · book",
+      "q": "Bangera's Kitchen Ginza",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Godaime Wagyu Tokyo (The Forme Ginza B1)",
+      "food": "Modern wagyu steakhouse",
+      "lab": "🟡 Muslim-friendly (alcohol-free kitchen)",
+      "st": "⚠️ usually to 23:00",
+      "q": "Godaime Wagyu Tokyo Ginza",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "ARKANA TOKYO (KITTE 6F)",
+      "food": "French, Tokyo Station view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open · only if you eat at 17:30",
+      "q": "Arkana Tokyo KITTE",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Hangry Joe's (Kanda)",
+      "food": "Nashville fried chicken",
+      "lab": "🟢 halal-certified",
+      "st": "⚠️ usually to 21:00 · 1 stop",
+      "q": "Hangry Joe's Tokyo",
+      "pick": false
+     }
+    ]
    },
    {
-    "name": "Ootoya Ginza (dinner)",
-    "q": "Ootoya Ginza",
-    "note": ""
+    "name": "🏨 Back to the hotel",
+    "q": "Hotel Musse Ginza Meitetsu",
+    "t": "21:00",
+    "mins": 0,
+    "how": "Walk ~10 min, or Marunouchi Line Tokyo → <b>Ginza Exit A3</b>.",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "r": 100,
+    "kind": "move",
+    "route": []
    }
   ]
  },
  {
-  "id": "e4",
+  "id": "f4",
   "title": "Mon 4 Jan · Hamarikyu → Kawaguchiko",
-  "intro": "Garden after breakfast, then bus to Fuji. Stay: Fuji Lake Hotel (4–6 Jan), dinner + breakfast included.",
+  "intro": "Garden, bus to Fuji, kimono art museum, Fuji at sunset. Fuji Lake Hotel 4–6 Jan (dinner + breakfast).",
   "stops": [
    {
     "name": "🍵 Hamarikyu Gardens",
     "q": "Hamarikyu Gardens",
     "t": "09:00",
     "mins": 60,
-    "how": "Walk ~15–20 min from the hotel.",
-    "see": "Tea house on a tidal pond with the Shiodome towers behind – old and new in one photo. 300-year-old pine.",
-    "tips": "⚠️ 9:00–17:00 (closed only 29 Dec–1 Jan; no 2026-27 notice). Back to the hotel by 10:10, check out by 11:00.",
+    "how": "Walk 8 min south to the <b>Otemon gate</b> (north gate). ¥300.",
+    "see": "Tidal garden with the Shiodome towers behind.",
+    "tips": "⚠️ 9:00–17:00 (closed only 29 Dec–1 Jan). Back at the hotel by 10:15.",
     "ph": "hamarikyu",
     "lat": 35.66018,
     "lng": 139.76382,
     "r": 300,
-    "kind": "spot"
+    "kind": "spot",
+    "route": [
+     [
+      "Otemon gate – take an English map",
+      5,
+      3
+     ],
+     [
+      "Shioiri tidal pond",
+      10,
+      3
+     ],
+     [
+      "Nakajima tea house – matcha optional",
+      15,
+      5
+     ],
+     [
+      "300-year-old pine",
+      5,
+      5
+     ],
+     [
+      "South lawn – Shiodome skyline view",
+      8,
+      10
+     ]
+    ]
    },
    {
-    "name": "🚌 Transfer: Tokyo Station → Kawaguchiko",
-    "q": "Tokyo Station Yaesu South Exit highway bus stop",
-    "t": "10:50",
-    "mins": 130,
-    "how": "1. Taxi from the hotel (~10 min) to <b>Tokyo Station Yaesu South Exit highway bus stop</b>.<br>2. Fujikyu bus <b>11:10 → Kawaguchiko Station 13:17</b> (backup 12:10 → 14:17). Usually platform 8 – check the signs.<br>3. Show the web ticket in the browser (screenshots not accepted). Suitcases go under the bus.",
-    "see": "Book on Fujiyama Connect / JapanBusOnline. ¥2,300 each.",
-    "tips": "There are two Tokyo Station bus points – yours is Yaesu SOUTH.",
+    "name": "🍱 Bus food – Tokyo Station (buy by 10:55)",
+    "q": "",
+    "t": "10:40",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "No confirmed halal bento in Tokyo Station – seafood bento is the safe choice.",
     "ph": "",
     "lat": 35.6797,
     "lng": 139.76828,
-    "r": 200,
-    "kind": "move"
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Ekibenya Matsuri (inside the ticket gates)",
+      "food": "150+ bento – read labels",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 5:30–22:00",
+      "q": "駅弁屋 祭 東京駅",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Zenmai (South Passage, inside gates)",
+      "food": "Used to sell halal bento",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ halal bento not confirmed",
+      "q": "膳まい 東京駅",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "sakana bacca GRANSTA",
+      "food": "Fresh-fish bento & sushi",
+      "lab": "⚪ pork-free dishes (seafood only)",
+      "st": "✅ from 8:00",
+      "q": "sakana bacca グランスタ東京",
+      "pick": true
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "YAESU TERRACE (Tokyo Midtown Yaesu 5F)",
+      "food": "Free terrace to eat, faces the station",
+      "lab": "—",
+      "st": "✅ 9:00–22:00",
+      "q": "Tokyo Midtown Yaesu",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Precious Deli (Yaesu North, outside gates)",
+      "food": "Onigiri, sandwiches",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 6:30–22:30",
+      "q": "Precious Deli Tokyo Yaesu",
+      "pick": false
+     }
+    ]
    },
    {
-    "name": "🚉 Kawaguchiko Station",
-    "q": "Kawaguchiko Station",
-    "t": "13:17",
-    "mins": 20,
-    "how": "Bus arrives here.",
-    "see": "Call the hotel <b>0555-72-2209</b> for the free shuttle (10:00–17:00) and leave your bags (check-in from 15:00). Ask the desk to <b>book a taxi for 6 Jan ~8:15</b>.",
+    "name": "🚌 Tokyo Station → Kawaguchiko",
+    "q": "Tokyo Station Yaesu South Exit highway bus terminal",
+    "t": "10:50",
+    "mins": 130,
+    "how": "1. Taxi from the hotel: say <b>'Yaesu minami-guchi'</b> (Yaesu South Exit), ~12 min.<br>2. Fujikyu bus <b>11:10 → Kawaguchiko Station 13:17</b> (backup 12:10). Official site says platform <b>8</b>, some timetables say <b>5</b> – follow the board.<br>3. Web ticket in the browser (no screenshots). Suitcases under the bus.",
+    "see": "",
+    "tips": "¥2,300 each. Two Tokyo Station bus points – yours is Yaesu SOUTH.",
+    "ph": "",
+    "lat": 35.6797,
+    "lng": 139.76828,
+    "r": 250,
+    "kind": "move",
+    "route": []
+   },
+   {
+    "name": "🍽 Late lunch 13:30 (Kawaguchiko Station)",
+    "q": "",
+    "t": "13:30",
+    "mins": 60,
+    "how": "",
+    "see": "",
     "tips": "",
-    "ph": "kawaguchikostn",
+    "ph": "",
     "lat": 35.49835,
     "lng": 138.76861,
-    "r": 200,
-    "kind": "move"
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Idaten Bettei",
+      "food": "Tempura / Japanese set",
+      "lab": "🟢 halal-certified (certified to Oct 2027)",
+      "st": "✅ 11:00–22:00 · 3 min",
+      "q": "いだ天別邸 河口湖",
+      "pick": true
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "Halal Food & Cafe",
+      "food": "South Asian",
+      "lab": "🟡 Muslim-friendly",
+      "st": "⚠️ daytime · 5 min taxi",
+      "q": "Halal Food & Cafe Fujikawaguchiko",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Hoto Fudo Higashikoiji (white 'cloud' building)",
+      "food": "Vegetable miso hoto noodles",
+      "lab": "⚪ pork-free dishes (ask about the broth)",
+      "st": "✅ 11:00–20:00 · taxi 8 min",
+      "q": "ほうとう不動 東恋路店",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Brand New Day Coffee & Pizzeria (Oishi)",
+      "food": "Pizza, Fuji view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 9:30–18:00 · good as a coffee stop at Oishi later",
+      "q": "Brand New Day Coffee Pizzeria Kawaguchiko",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Alladin Indian Restaurant",
+      "food": "Curry, biryani",
+      "lab": "🟡 Muslim-friendly (halal meat)",
+      "st": "✅ 11:00–15:00 · 3 min",
+      "q": "Alladin Indian Restaurant Kawaguchiko",
+      "pick": false
+     }
+    ]
+   },
+   {
+    "name": "🧳 Drop bags at Fuji Lake Hotel",
+    "q": "Fuji Lake Hotel",
+    "t": "14:15",
+    "mins": 20,
+    "how": "Call <b>0555-72-2209</b> for the free shuttle (10:00–17:00). Leave your bags, then walk back to the station (~9 min).",
+    "see": "Ask the desk to <b>book a taxi for 6 Jan at 8:15</b>.",
+    "tips": "",
+    "ph": "",
+    "lat": 35.50417,
+    "lng": 138.76639,
+    "r": 100,
+    "kind": "move",
+    "route": []
    },
    {
     "name": "👘 Itchiku Kubota Art Museum",
     "q": "Itchiku Kubota Art Museum",
-    "t": "14:30",
+    "t": "14:45",
     "mins": 75,
-    "how": "Red Line sightseeing bus from Kawaguchiko Station (check the time at the bus stop).",
-    "see": "Kimono art painted like landscapes, inside stone buildings and a garden that look Gaudí-inspired.",
-    "tips": "✅ Open today (Mon) 10:00–16:30, last entry 16:00. It's closed on Tue 5 Jan.",
+    "how": "<b>Red Line</b> sightseeing bus from stop 1 in front of Kawaguchiko Station → 'Itchiku Kubota Bijutsukan' (21 min) → 3 min walk.",
+    "see": "Kimono painted like landscapes, in stone buildings with a forest garden.",
+    "tips": "✅ Open Mon 4 Jan, last entry 16:00 (closed Tue).",
     "ph": "kubota",
     "lat": 35.52736,
     "lng": 138.75976,
-    "r": 100,
-    "kind": "spot"
+    "r": 200,
+    "kind": "spot",
+    "route": [
+     [
+      "Pyramid main hall – Itchiku's kimono collection",
+      25,
+      2
+     ],
+     [
+      "Rock & forest garden",
+      10,
+      1
+     ],
+     [
+      "Tea house with garden view",
+      10,
+      0
+     ]
+    ]
    },
    {
     "name": "🗻 Oishi Park – Fuji at sunset",
     "q": "Oishi Park Kawaguchiko",
     "t": "15:50",
     "mins": 60,
-    "how": "Walk ~20 min along the lake, or Red Line 1 stop.",
-    "see": "Fuji across the lake, best as the sun goes down (~16:45).",
-    "tips": "✅ Open 24 h. Bus back: 17:57 (last 18:27) → station, then taxi to the hotel. Dinner must start before 19:30.",
+    "how": "Walk 13 min along the lake (or Red Line 2 stops).",
+    "see": "Fuji across the lake as the sun goes down (~16:45).",
+    "tips": "✅ Open 24 h. Bus back 17:27 / 17:57 (last 18:27) from 'Kawaguchiko Shizen Seikatsukan'.",
     "ph": "oishi",
     "lat": 35.52329,
     "lng": 138.74654,
-    "r": 250,
-    "kind": "spot"
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "Lakeside promenade – Fuji across the water",
+      10,
+      2
+     ],
+     [
+      "Flower beds framing Fuji (bare in winter)",
+      8,
+      1
+     ],
+     [
+      "Natural Living Center terrace – the photo spot",
+      15,
+      0
+     ]
+    ]
    },
    {
     "name": "♨️ Fuji Lake Hotel",
     "q": "Fuji Lake Hotel",
     "t": "18:45",
     "mins": 0,
-    "how": "Taxi from Kawaguchiko Station (~5 min).",
-    "see": "Buffet dinner (start before 19:30), then your private hot spring bath. Pay ~¥600 hot spring tax.",
+    "how": "Red Line to Kawaguchiko Station → taxi (~5 min).",
+    "see": "Buffet dinner must <b>start before 19:30</b>. Private hot spring bath. ~¥600 hot spring tax.",
     "tips": "",
     "ph": "",
     "lat": 35.50417,
     "lng": 138.76639,
     "r": 100,
-    "kind": "move"
-   }
-  ],
-  "side": [
-   {
-    "name": "Hoto Fudo (local hoto noodle stew)",
-    "q": "Hoto Fudo Higashi Koiji",
-    "note": ""
+    "kind": "move",
+    "route": []
    }
   ]
  },
  {
-  "id": "e5",
+  "id": "f5",
   "title": "Tue 5 Jan · Fuji day",
-  "intro": "Fuji is clearest in the morning, so the pagoda comes first.",
+  "intro": "Fuji is clearest in the morning – pagoda first.",
   "stops": [
    {
-    "name": "⛩️ Chureito Pagoda + Fuji",
+    "name": "⛩️ Chureito Pagoda",
     "q": "Chureito Pagoda Arakurayama Sengen Park",
-    "t": "08:00",
-    "mins": 100,
-    "how": "Walk ~10 min to Kawaguchiko Station → Fujikyu train <b>8:03 → Shimoyoshida 8:17</b> (next 9:00). Walk ~10 min, then ~400 steps up.",
-    "see": "Five-storey red pagoda with Fuji behind – the classic Japan photo, from the viewing deck above the pagoda.",
+    "t": "07:45",
+    "mins": 130,
+    "how": "Breakfast 7:00 → walk to Kawaguchiko Station → Fujikyu train <b>8:03 → Shimoyoshida 8:17</b> (next 9:00). One exit – turn left and follow the signs to Arakurayama Sengen Park (~10–15 min).",
+    "see": "The classic Fuji + pagoda photo.",
     "tips": "✅ Open 24 h.",
     "ph": "chureito",
     "lat": 35.50107,
     "lng": 138.80189,
-    "r": 250,
-    "kind": "spot"
+    "r": 300,
+    "kind": "spot",
+    "route": [
+     [
+      "Arakura Sengen shrine",
+      10,
+      2
+     ],
+     [
+      "398 steps up (Sakuya-hime steps)",
+      15,
+      1
+     ],
+     [
+      "Chureito Pagoda",
+      10,
+      2
+     ],
+     [
+      "Observation deck – the postcard view",
+      20,
+      0
+     ]
+    ]
    },
    {
     "name": "🚡 Kachi Kachi Ropeway",
     "q": "Mt Fuji Panoramic Ropeway Kawaguchiko",
-    "t": "11:00",
-    "mins": 90,
-    "how": "Train back to Kawaguchiko, then walk ~15 min or bus.",
-    "see": "Cable car up Mt Tenjo: lake + Fuji view, rabbit-and-raccoon folk-tale statues at the top.",
-    "tips": "✅ Operating 5 Jan. 9:00, last ride up 16:20.",
+    "t": "10:30",
+    "mins": 60,
+    "how": "Train back to Kawaguchiko → walk 13 min (or Red Line to 'Yuransen/Ropeway Iriguchi' + 3 min).",
+    "see": "3-min cable car up Mt Tenjo.",
+    "tips": "✅ Operating. Last ride up 16:20.",
     "ph": "ropeway",
     "lat": 35.50378,
     "lng": 138.77441,
-    "r": 200,
-    "kind": "spot"
+    "r": 250,
+    "kind": "spot",
+    "route": [
+     [
+      "Fujimi deck – Fuji + lake",
+      20,
+      2
+     ],
+     [
+      "Tanuki teahouse",
+      15,
+      2
+     ],
+     [
+      "Usagi rabbit shrine",
+      5,
+      0
+     ]
+    ]
+   },
+   {
+    "name": "🍽 Early lunch 11:45 (station area)",
+    "q": "",
+    "t": "11:45",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "Tanuki teahouse at the ropeway top has dango and soft-serve as a snack.",
+    "ph": "",
+    "lat": 35.49835,
+    "lng": 138.76861,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Hoto Fudo (station front)",
+      "food": "Vegetable miso hoto",
+      "lab": "⚪ pork-free dishes (ask about the broth)",
+      "st": "⚠️ usually 11:00–19:00 · 2 min",
+      "q": "ほうとう不動 河口湖駅北店",
+      "pick": false
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "T&T Fujiyama Halal Restaurant",
+      "food": "Halal hoto, fried chicken",
+      "lab": "🟡 Muslim-friendly",
+      "st": "⚠️ daytime · taxi 15 min",
+      "q": "T&T Fujiyama Halal Restaurant",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "Lake Bake",
+      "food": "Old-house bakery café",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open Tue 10:00–17:00 · near Oishi",
+      "q": "Lake Bake Kawaguchiko",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Idaten Bettei",
+      "food": "Tempura / Japanese set",
+      "lab": "🟢 halal-certified",
+      "st": "✅ 11:00–22:00 · 3 min",
+      "q": "いだ天別邸 河口湖",
+      "pick": true
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "APPLE PIE lab",
+      "food": "Hot apple pie",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 10:00–17:00 · 4 min",
+      "q": "Apple Pie Lab Kawaguchiko",
+      "pick": false
+     }
+    ]
    },
    {
     "name": "🛖 Saiko Iyashi-no-Sato Nenba",
     "q": "Saiko Iyashi no Sato Nenba",
-    "t": "14:00",
-    "mins": 120,
-    "how": "Green Line sightseeing bus from Kawaguchiko Station (check the time at the stop).",
-    "see": "Restored village of thatched-roof houses with Fuji behind – crafts and small museums inside.",
-    "tips": "✅ 9:30–16:30 (last entry 16:00). <b>Last bus back 17:40</b> → station 18:15.",
+    "t": "13:10",
+    "mins": 180,
+    "how": "<b>Green Line</b> bus from stop 1, Kawaguchiko Station (13:10) → 'Saiko Iyashi-no-Sato Nenba' (40 min).",
+    "see": "Thatched-roof village with Fuji behind.",
+    "tips": "✅ 9:30–16:30. Bus back 16:40 (<b>last 17:40</b>).",
     "ph": "nenba",
     "lat": 35.50523,
     "lng": 138.66152,
-    "r": 200,
-    "kind": "spot"
+    "r": 250,
+    "kind": "spot",
+    "route": [
+     [
+      "Thatched gateway & bridge – Fuji behind the roofs",
+      5,
+      2
+     ],
+     [
+      "Pond and waterwheel",
+      8,
+      5
+     ],
+     [
+      "Fuji-view slope at the top of the village",
+      10,
+      5
+     ],
+     [
+      "Craft houses – pottery, washi, incense",
+      20,
+      0
+     ]
+    ]
    },
    {
     "name": "♨️ Back to Fuji Lake Hotel",
     "q": "Fuji Lake Hotel",
-    "t": "18:30",
+    "t": "17:30",
     "mins": 0,
-    "how": "Taxi or walk ~10 min from the station.",
+    "how": "Green Line to the station → walk ~9 min or taxi.",
     "see": "Dinner before 19:30, hot spring.",
     "tips": "",
     "ph": "",
     "lat": 35.50417,
     "lng": 138.76639,
     "r": 100,
-    "kind": "move"
-   }
-  ],
-  "side": [
-   {
-    "name": "Hoto Fudo Higashi Koiji (lunch)",
-    "q": "Hoto Fudo Higashi Koiji",
-    "note": "⚠️ usually 11:00–20:00"
+    "kind": "move",
+    "route": []
    }
   ]
  },
  {
-  "id": "e6",
+  "id": "f6",
   "title": "Wed 6 Jan · Home",
   "intro": "Flight UO871 Narita T2 16:55. Be at the airport by 13:55.",
   "stops": [
    {
-    "name": "🚕 Taxi → Kawaguchiko Station",
+    "name": "🚕 Taxi → 8:40 bus",
     "q": "Kawaguchiko Station",
     "t": "08:15",
     "mins": 25,
-    "how": "Breakfast from 7:00, check out, taxi booked by the front desk at ~8:15.",
-    "see": "Fujikyu bus <b>8:40 → Busta Shinjuku 10:25</b> (backup 7:40). Web ticket in browser – no screenshots.",
-    "tips": "✅ 8:40 bus confirmed on the official booking site for 6 Jan.",
+    "how": "Breakfast 7:00, check out, taxi at 8:15 (booked by the desk).",
+    "see": "Fujikyu bus <b>8:40 → Busta Shinjuku 10:25</b> (backup 7:40). Web ticket in the browser.",
+    "tips": "✅ Confirmed on the official booking site.",
     "ph": "kawaguchikostn",
     "lat": 35.49835,
     "lng": 138.76861,
-    "r": 200,
-    "kind": "move"
+    "r": 250,
+    "kind": "move",
+    "route": []
    },
    {
-    "name": "🚄 Transfer: Busta Shinjuku → Narita Express",
+    "name": "🚄 Busta Shinjuku → Narita Express",
     "q": "Busta Shinjuku",
     "t": "10:25",
     "mins": 60,
-    "how": "1. Bus arrives at Busta Shinjuku (above JR Shinjuku).<br>2. Go down to the JR <b>New South Gate</b> (~2 min).<br>3. Buy Narita Express (N'EX) tickets at a JR machine or counter.<br>4. Take the first N'EX you can – <b>11:38 at the latest</b> → Narita T2 12:54.",
+    "how": "1. The bus arrives on <b>3F</b>.<br>2. Go down to the 2F deck → JR <b>New South Gate</b> (2–3 min).<br>3. Buy N'EX tickets at a JR machine.<br>4. <b>Platform 5 or 6</b> (mostly 5). Latest train <b>11:38 → T2 12:54</b>.",
     "see": "",
     "tips": "",
     "ph": "busta",
     "lat": 35.68814,
     "lng": 139.70079,
-    "r": 200,
-    "kind": "move"
+    "r": 250,
+    "kind": "move",
+    "route": []
    },
    {
-    "name": "✈️ Narita Airport T2",
+    "name": "✈️ Narita T2",
     "q": "Narita Airport Terminal 2",
     "t": "12:54",
     "mins": 0,
-    "how": "N'EX arrives under Terminal 2.",
-    "see": "HK Express check-in. Flight UO871 16:55.",
+    "how": "From the B1 platform go up to <b>3F departures</b>.",
+    "see": "HK Express check-in (reported counter C – check the screens).",
     "tips": "",
     "ph": "nex",
     "lat": 35.7732,
     "lng": 140.38721,
-    "r": 400,
-    "kind": "move"
+    "r": 500,
+    "kind": "move",
+    "route": []
+   },
+   {
+    "name": "🍽 Lunch 13:15 (Narita T2)",
+    "q": "",
+    "t": "13:15",
+    "mins": 60,
+    "how": "",
+    "see": "",
+    "tips": "",
+    "ph": "",
+    "lat": 35.7732,
+    "lng": 140.38721,
+    "r": 300,
+    "kind": "meal",
+    "route": [],
+    "meal": [
+     {
+      "cat": "1 Popular",
+      "name": "Sojibo (4F)",
+      "food": "Soba noodles",
+      "lab": "🟢 halal-certified",
+      "st": "✅ 7:00–21:00",
+      "q": "そじ坊 成田空港 第2ターミナル",
+      "pick": true
+     },
+     {
+      "cat": "2 Hidden gem",
+      "name": "La Toque (4F)",
+      "food": "Japanese curry",
+      "lab": "🟢 halal-certified (certified kitchen)",
+      "st": "✅ 7:30–20:30",
+      "q": "La Toque Narita Terminal 2",
+      "pick": false
+     },
+     {
+      "cat": "3 Cool design",
+      "name": "CAFE & DINING N's COURT (4F)",
+      "food": "Café",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅",
+      "q": "N's Court Narita Terminal 2",
+      "pick": false
+     },
+     {
+      "cat": "4 Nice view",
+      "name": "Sushi Kyotatsu (2F, after security)",
+      "food": "Sushi with runway view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 7:30–22:30",
+      "q": "すし京辰 成田空港",
+      "pick": false
+     },
+     {
+      "cat": "5 Easy grab",
+      "name": "Soraben Kobo (2F)",
+      "food": "Airport bento",
+      "lab": "🟡 Muslim-friendly (some items)",
+      "st": "⚠️",
+      "q": "空弁工房 成田空港 第2ターミナル",
+      "pick": false
+     }
+    ]
    }
-  ],
-  "side": []
+  ]
  }
 ];
