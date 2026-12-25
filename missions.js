@@ -1,4 +1,4 @@
-// Japan Quest itinerary v4 (25 Dec 2026): Japanese food focus. ✅ official 2026-27 notice; ⚠️ usual hours only.
+// Japan Quest itinerary v5 (25 Dec 2026): Japanese food focus + how-to-ride guides. ✅ official 2026-27 notice; ⚠️ usual hours only.
 const DAYS=[
  {
   "id": "f0",
@@ -18,7 +18,11 @@ const DAYS=[
     "lng": 140.38721,
     "r": 400,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "T1",
+     "T1b"
+    ]
    },
    {
     "name": "🏨 Hotel Musse Ginza Meitetsu",
@@ -33,7 +37,8 @@ const DAYS=[
     "lng": 139.76356,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🔔 Tsukiji Hongwanji – New Year bell (optional)",
@@ -48,7 +53,8 @@ const DAYS=[
     "lng": 139.77213,
     "r": 100,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🍽 Dinner ~21:30 (near the hotel)",
@@ -110,7 +116,8 @@ const DAYS=[
       "q": "第一ホテル東京 トラックス",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    }
   ]
  },
@@ -153,6 +160,9 @@ const DAYS=[
       25,
       0
      ]
+    ],
+    "ride": [
+     "T2"
     ]
    },
    {
@@ -168,7 +178,8 @@ const DAYS=[
     "lng": 139.69517,
     "r": 300,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🏛️ Omotesando architecture walk",
@@ -219,7 +230,8 @@ const DAYS=[
       10,
       0
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🍽 Lunch 13:30 (Harajuku / Omotesando)",
@@ -281,7 +293,8 @@ const DAYS=[
       "q": "Gonpachi Nori Temaki Harajuku",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🚦 Shibuya Crossing",
@@ -312,6 +325,9 @@ const DAYS=[
       20,
       0
      ]
+    ],
+    "ride": [
+     "T3"
     ]
    },
    {
@@ -374,7 +390,8 @@ const DAYS=[
       "q": "Uobei Shibuya Dogenzaka",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🏨 Back to the hotel",
@@ -389,7 +406,10 @@ const DAYS=[
     "lng": 139.76356,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "T4"
+    ]
    }
   ]
  },
@@ -422,6 +442,9 @@ const DAYS=[
       30,
       0
      ]
+    ],
+    "ride": [
+     "T5"
     ]
    },
    {
@@ -484,7 +507,8 @@ const DAYS=[
       "q": "牛かつもと村 上野の森さくらテラス店",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🌙 Kiyomizu Kannon-do",
@@ -499,7 +523,8 @@ const DAYS=[
     "lng": 139.77353,
     "r": 100,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🪷 Shinobazu Bentendo",
@@ -514,7 +539,8 @@ const DAYS=[
     "lng": 139.77115,
     "r": 150,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "⛩️ Nezu Shrine – torii tunnel",
@@ -529,7 +555,8 @@ const DAYS=[
     "lng": 139.76066,
     "r": 200,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
@@ -565,7 +592,8 @@ const DAYS=[
       15,
       0
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🚇 Nippori → Asakusa",
@@ -580,7 +608,10 @@ const DAYS=[
     "lng": 139.76717,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "T6"
+    ]
    },
    {
     "name": "🏮 Senso-ji lit up",
@@ -621,7 +652,8 @@ const DAYS=[
       5,
       0
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🌉 Azumabashi – Skytree view",
@@ -636,7 +668,8 @@ const DAYS=[
     "lng": 139.79893,
     "r": 150,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🍽 Dinner 19:30 (Asakusa)",
@@ -698,7 +731,8 @@ const DAYS=[
       "q": "牛カツ京都勝牛 浅草オレンジ通り店",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🏨 Back to the hotel",
@@ -713,7 +747,10 @@ const DAYS=[
     "lng": 139.76356,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "T7"
+    ]
    }
   ]
  },
@@ -761,6 +798,9 @@ const DAYS=[
       15,
       0
      ]
+    ],
+    "ride": [
+     "T8"
     ]
    },
    {
@@ -807,6 +847,9 @@ const DAYS=[
       8,
       0
      ]
+    ],
+    "ride": [
+     "T9"
     ]
    },
    {
@@ -869,7 +912,8 @@ const DAYS=[
       "q": "手打ち蕎麦 欅 六本木ヒルズ",
       "pick": true
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🧊 Ginza architecture walk",
@@ -905,6 +949,9 @@ const DAYS=[
       15,
       0
      ]
+    ],
+    "ride": [
+     "T10"
     ]
    },
    {
@@ -920,7 +967,8 @@ const DAYS=[
     "lng": 139.76478,
     "r": 100,
     "kind": "spot",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🌉 Tokyo Station → Nijubashi → Forum",
@@ -951,7 +999,8 @@ const DAYS=[
       15,
       0
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🍽 Dinner 19:30 (Yurakucho / Ginza)",
@@ -1013,7 +1062,8 @@ const DAYS=[
       "q": "信州松本ヒカリヤ KITTE",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🏨 Back to the hotel",
@@ -1028,7 +1078,10 @@ const DAYS=[
     "lng": 139.76356,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "T11"
+    ]
    }
   ]
  },
@@ -1076,7 +1129,8 @@ const DAYS=[
       8,
       10
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🍱 Bus food – Tokyo Station (buy by 10:55)",
@@ -1138,14 +1192,15 @@ const DAYS=[
       "q": "Precious Deli Tokyo Yaesu",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🚌 Tokyo Station → Kawaguchiko",
     "q": "Tokyo Station Yaesu South Exit highway bus terminal",
     "t": "10:50",
     "mins": 130,
-    "how": "1. Taxi from the hotel: say <b>'Yaesu minami-guchi'</b> (Yaesu South Exit), ~12 min.<br>2. Fujikyu bus <b>11:10 → Kawaguchiko Station 13:17</b> (backup 12:10). Official site says platform <b>8</b>, some timetables say <b>5</b> – follow the board.<br>3. Web ticket in the browser (no screenshots). Suitcases under the bus.",
+    "how": "1. Taxi from the hotel: say <b>'Yaesu minami-guchi'</b> (Yaesu South Exit), ~12 min.<br>2. Fujikyu bus <b>11:10 → Kawaguchiko Station 13:17</b> (backup 12:10). Platform <b>8</b> (JR bus map), but it can change – check the board.<br>3. Web ticket in the browser (no screenshots). Suitcases under the bus.",
     "see": "",
     "tips": "¥2,300 each. Two Tokyo Station bus points – yours is Yaesu SOUTH.",
     "ph": "",
@@ -1153,7 +1208,11 @@ const DAYS=[
     "lng": 139.76828,
     "r": 250,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "K1",
+     "K2"
+    ]
    },
    {
     "name": "🍽 Late lunch 13:30 (Kawaguchiko Station)",
@@ -1215,14 +1274,15 @@ const DAYS=[
       "q": "冨士天ぷら いだ天 河口湖本店",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🧳 Drop bags at Fuji Lake Hotel",
     "q": "Fuji Lake Hotel",
     "t": "14:15",
     "mins": 20,
-    "how": "Call <b>0555-72-2209</b> for the free shuttle (10:00–17:00). Leave your bags, then walk back to the station (~9 min).",
+    "how": "Call <b>0555-72-2209</b>, then wait at <b>bus stop 10</b> (hotel shuttles) – van marked 富士レークホテル. Free, 5–10 min. Leave your bags, come back on the shuttle or walk (~10 min).",
     "see": "Ask the desk to <b>book a taxi for 6 Jan at 8:15</b>.",
     "tips": "",
     "ph": "",
@@ -1230,14 +1290,17 @@ const DAYS=[
     "lng": 138.76639,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "K3"
+    ]
    },
    {
     "name": "👘 Itchiku Kubota Art Museum",
     "q": "Itchiku Kubota Art Museum",
     "t": "14:45",
     "mins": 75,
-    "how": "<b>Red Line</b> sightseeing bus from stop 1 in front of Kawaguchiko Station → 'Itchiku Kubota Bijutsukan' (21 min) → 3 min walk.",
+    "how": "Buy the <b>2-Day bus pass (¥2,000)</b> at the bus window in Kawaguchiko Station – covers all Red/Green line rides 4–5 Jan. Then <b>Red Line</b> from <b>stop 1</b> → stop 17 'Kubota Itchiku Bijutsukan' (21 min) → 3 min walk.",
     "see": "Kimono painted like landscapes, in stone buildings with a forest garden.",
     "tips": "✅ Open Mon 4 Jan, last entry 16:00 (closed Tue).",
     "ph": "kubota",
@@ -1261,6 +1324,9 @@ const DAYS=[
       10,
       0
      ]
+    ],
+    "ride": [
+     "K4"
     ]
    },
    {
@@ -1292,7 +1358,8 @@ const DAYS=[
       15,
       0
      ]
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "♨️ Fuji Lake Hotel",
@@ -1307,7 +1374,10 @@ const DAYS=[
     "lng": 138.76639,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "K5"
+    ]
    }
   ]
  },
@@ -1321,7 +1391,7 @@ const DAYS=[
     "q": "Chureito Pagoda Arakurayama Sengen Park",
     "t": "07:45",
     "mins": 130,
-    "how": "Breakfast 7:00 → walk to Kawaguchiko Station → Fujikyu train <b>8:03 → Shimoyoshida 8:17</b> (next 9:00). One exit – turn left and follow the signs to Arakurayama Sengen Park (~10–15 min).",
+    "how": "Breakfast 7:00 → walk to Kawaguchiko Station → Fujikyu train <b>8:03 → Shimoyoshida ~8:15 (tap Suica, ¥305)</b> (next 9:00). One exit – turn left and follow the signs to Arakurayama Sengen Park (~10–15 min).",
     "see": "The classic Fuji + pagoda photo.",
     "tips": "✅ Open 24 h.",
     "ph": "chureito",
@@ -1350,6 +1420,9 @@ const DAYS=[
       20,
       0
      ]
+    ],
+    "ride": [
+     "K6"
     ]
    },
    {
@@ -1381,6 +1454,9 @@ const DAYS=[
       5,
       0
      ]
+    ],
+    "ride": [
+     "K7"
     ]
    },
    {
@@ -1443,7 +1519,8 @@ const DAYS=[
       "q": "Apple Pie Lab Kawaguchiko",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    },
    {
     "name": "🛖 Saiko Iyashi-no-Sato Nenba",
@@ -1479,6 +1556,9 @@ const DAYS=[
       20,
       0
      ]
+    ],
+    "ride": [
+     "K8"
     ]
    },
    {
@@ -1494,7 +1574,8 @@ const DAYS=[
     "lng": 138.76639,
     "r": 100,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": []
    }
   ]
  },
@@ -1509,21 +1590,24 @@ const DAYS=[
     "t": "08:15",
     "mins": 25,
     "how": "Breakfast 7:00, check out, taxi at 8:15 (booked by the desk).",
-    "see": "Fujikyu bus <b>8:40 → Busta Shinjuku 10:25</b> (backup 7:40). Web ticket in the browser.",
+    "see": "Fujikyu bus <b>8:40 → Busta Shinjuku 10:25</b> from <b>bus stop 3</b> (backup 7:40). Web ticket in the browser.",
     "tips": "✅ Confirmed on the official booking site.",
     "ph": "kawaguchikostn",
     "lat": 35.49835,
     "lng": 138.76861,
     "r": 250,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "K10"
+    ]
    },
    {
     "name": "🚄 Busta Shinjuku → Narita Express",
     "q": "Busta Shinjuku",
     "t": "10:25",
     "mins": 60,
-    "how": "1. The bus arrives on <b>3F</b>.<br>2. Go down to the 2F deck → JR <b>New South Gate</b> (2–3 min).<br>3. Buy N'EX tickets at a JR machine.<br>4. <b>Platform 5 or 6</b> (mostly 5). Latest train <b>11:38 → T2 12:54</b>.",
+    "how": "1. The bus arrives on <b>3F</b> (don't go up to 4F).<br>2. 3F links straight to JR <b>New South Gate</b> (新南改札), 2 min.<br>3. Buy the N'EX ticket (¥3,330) at a reserved-seat machine – Suica alone is NOT valid.<br>4. <b>Platform 5 or 6</b>. Latest train <b>11:38 → T2 12:54</b>. Get off at 空港第2ビル (Terminal 2), one stop before the end.",
     "see": "",
     "tips": "",
     "ph": "busta",
@@ -1531,7 +1615,10 @@ const DAYS=[
     "lng": 139.70079,
     "r": 250,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": [
+     "K11"
+    ]
    },
    {
     "name": "✈️ Narita T2",
@@ -1546,7 +1633,8 @@ const DAYS=[
     "lng": 140.38721,
     "r": 500,
     "kind": "move",
-    "route": []
+    "route": [],
+    "ride": []
    },
    {
     "name": "🍽 Lunch 13:15 (Narita T2)",
@@ -1608,7 +1696,8 @@ const DAYS=[
       "q": "空弁工房 成田空港 第2ターミナル",
       "pick": false
      }
-    ]
+    ],
+    "ride": []
    }
   ]
  }
