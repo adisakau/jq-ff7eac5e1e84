@@ -1,4 +1,4 @@
-// Japan Quest itinerary v5 (25 Dec 2026): Japanese food focus + how-to-ride guides. ✅ official 2026-27 notice; ⚠️ usual hours only.
+// Japan Quest itinerary v6 (25 Dec 2026): restaurant photos/orders + phrases. ✅ official 2026-27 notice; ⚠️ usual hours only.
 const DAYS=[
  {
   "id": "f0",
@@ -101,7 +101,7 @@ const DAYS=[
      {
       "cat": "4 Nice view",
       "name": "Ginza Saisai (4F)",
-      "food": "Creative Japanese / sukiyaki – no view open this late, but a nice room",
+      "food": "Creative Japanese / sukiyaki – ask to swap the prosciutto starter",
       "lab": "⚪ pork-free dishes",
       "st": "✅ 31 Dec to 23:00 · 7 min · book",
       "q": "銀座 際際",
@@ -878,11 +878,11 @@ const DAYS=[
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Sumiyakiya (Nishi-Azabu)",
-      "food": "Beef yakiniku",
-      "lab": "🟢 halal-certified",
-      "st": "⚠️ usually lunch 11:30–15:00 · 14 min",
-      "q": "炭火焼肉 住八喜屋 西麻布",
+      "name": "Kyoto Ichinoden (West Walk 5F)",
+      "food": "Kyoto home-style set meals (obanzai), miso-marinated fish",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 3 Jan 11:00–21:00 · in the Hills",
+      "q": "京都一の傳 六本木ヒルズ",
       "pick": false
      },
      {
@@ -1689,11 +1689,11 @@ const DAYS=[
      },
      {
       "cat": "5 Easy grab",
-      "name": "Soraben Kobo (2F)",
-      "food": "Airport bento",
-      "lab": "🟡 Muslim-friendly (some items)",
-      "st": "⚠️",
-      "q": "空弁工房 成田空港 第2ターミナル",
+      "name": "Otaki soba / Tayutafu udon (2F JAPAN FOOD HALL, after security)",
+      "food": "Stone-ground soba & udon",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ ~7:30–22:00",
+      "q": "大瀧 成田空港 JAPAN FOOD HALL",
       "pick": false
      }
     ],

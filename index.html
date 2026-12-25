@@ -24,7 +24,7 @@ button.alt{background:#3b3b6b}#map{height:240px;border-radius:10px;margin:8px 0}
 <div id="show" onclick="this.style.display='none'"></div>
 <div id="lb" onclick="this.style.display='none'"><img id="lbi"><div id="lbc"></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="missions.js"></script><script src="photos.js"></script><script src="rides.js"></script>
+<script src="missions.js"></script><script src="photos.js"></script><script src="rides.js"></script><script src="rest.js"></script>
 <script>
 let S=JSON.parse(localStorage.getItem("jq3")||'{"done":{}}');const save=()=>localStorage.setItem("jq3",JSON.stringify(S));
 const app=document.getElementById("app");let map,me,watch;
@@ -57,13 +57,34 @@ function side(i,k){window.open("https://www.google.com/maps/search/?api=1&query=
 function nav(i,j,m){window.open(gm(DAYS[i].stops[j].q,m));}
 function lb(k,n){const p=PH[k][n];document.getElementById("lbi").src=p[0];
 document.getElementById("lbc").innerHTML=`📷 ${p[2]} · ${p[3]} · <a style="color:#9cf" href="${p[1]}" target="_blank" onclick="event.stopPropagation()">source</a>`;document.getElementById("lb").style.display="flex";}
+
+const MEAL_PHRASES=[
+["2人です。","Futari desu.","We are 2 people. (show fingers ✌️)"],
+["英語のメニューはありますか？","Eigo no menyū wa arimasu ka?","Do you have an English menu?"],
+["写真付きのメニューはありますか？","Shashin-tsuki no menyū wa arimasu ka?","Do you have a menu with pictures?"],
+["予約していません。待てますか？","Yoyaku shite imasen. Matemasu ka?","We have no reservation. Can we wait?"],
+["豚肉が食べられません。豚肉なしの料理はどれですか？","Butaniku ga taberaremasen. Butaniku nashi no ryōri wa dore desu ka?","We can't eat pork. Which dishes have no pork?"],
+["これに豚肉は入っていますか？","Kore ni butaniku wa haitte imasu ka?","Does this contain pork?"],
+["これをください。","Kore o kudasai.","This one, please. (point at menu)"],
+["お水をください。","Omizu o kudasai.","Water, please."],
+["お会計をお願いします。","Okaikei o onegaishimasu.","The bill, please."],
+["カードで払えますか？","Kādo de haraemasu ka?","Can we pay by card?"],
+["ごちそうさまでした。","Gochisōsama deshita.","Thank you for the meal. (say when leaving)"]];
+function phraseHTML(){return `<div class="ride"><b>🙋 Phrases for staff</b> <small>(tap to show big)</small>${MEAL_PHRASES.map(g=>`<div class="sg" onclick='showCard(${JSON.stringify(g[0])},${JSON.stringify(g[1])},${JSON.stringify(g[2])})'><span class="jp" style="font-size:17px">${g[0]}</span><span>${g[1]}<small>${g[2]}</small></span></div>`).join("")}</div>`;}
+function restHTML(o,i,j,k){const r=(typeof REST!=="undefined")?REST[o.q]:null;if(!r)return "";let h="";
+if(r.photos&&r.photos.length)h+=`<div class="gal">${r.photos.map((p,n)=>`<img src="${p[0]}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" onclick='showImg(${JSON.stringify(p[0])},${JSON.stringify(p[1])},${JSON.stringify(p[2])})'>`).join("")}</div>`;
+if(r.order&&r.order.length)h+=`<small><b>👍 Recommended order</b> (tap to show staff)</small>${r.order.map(g=>`<div class="sg" onclick='showCard(${JSON.stringify(g[0]+"をください。")},${JSON.stringify(g[1]+" o kudasai.")},${JSON.stringify(g[2])})'><span class="jp" style="font-size:16px">${g[0]}</span><span>${g[2]}<small>${g[1]}${g[3]?" · "+g[3]:""}</small></span></div>`).join("")}`;
+if(r.avoid)h+=`<small>🚫 Contains pork: ${r.avoid}</small><br>`;if(r.tip)h+=`<small>💡 ${r.tip}</small><br>`;
+if(r.english_menu==="yes")h+=`<small>🇬🇧 English menu available</small><br>`;
+if(r.menu)h+=`<button class="alt" onclick="window.open('${r.menu}')">📋 Menu</button>`;return h;}
+function showImg(u,kind,src){document.getElementById("lbi").src=u;document.getElementById("lbc").innerHTML=`${kind} · <a style="color:#9cf" href="${src}" target="_blank" onclick="event.stopPropagation()">source</a>`;document.getElementById("lb").style.display="flex";}
 function meal(i,j){const s=DAYS[i].stops[j];
 app.innerHTML=`<div class="card"><button class="alt" onclick="day(${i})">← Back</button><h3>${s.name}</h3>
 <small>Off-peak time. 🟢 halal-certified · 🟡 Muslim-friendly · ⚪ pork-free dishes. ⭐ = suggested pick. ✅ open that day · ⚠️ usual hours, check a day before.</small>
 ${s.tips?`<div class="tip">${s.tips}</div>`:""}
-${s.meal.map((o,k)=>`<div class="opt ${o.pick?'pick':''}"><small>${o.cat}${o.pick?' ⭐':''}</small><br><b>${o.name}</b><br>${o.food}<br><small>${o.lab}<br>${o.st}</small><br>
+${s.meal.map((o,k)=>`<div class="opt ${o.pick?'pick':''}"><small>${o.cat}${o.pick?' ⭐':''}</small><br><b>${o.name}</b><br>${o.food}<br><small>${o.lab}<br>${o.st}</small><br>${restHTML(o,i,j,k)}
 <button onclick="window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(DAYS[${i}].stops[${j}].meal[${k}].q))">📍 Map</button></div>`).join("")}
-<button onclick="finish(${i},${j})">✔ Ate here</button></div>`;window.scrollTo(0,0);}
+${phraseHTML()}<button onclick="finish(${i},${j})">✔ Ate here</button></div>`;window.scrollTo(0,0);}
 function stop(i,j){stopGps();const d=DAYS[i],s=d.stops[j],ph=PH[s.ph]||[];if(s.kind=='meal')return meal(i,j);
 app.innerHTML=`<div class="card"><button class="alt" onclick="day(${i})">← Back</button><h3>${s.name}</h3>
 <span class="t">${s.t}</span>${s.mins?` · ~${s.mins} min here`:""}
@@ -84,11 +105,11 @@ function finish(i,j){S.done[key(DAYS[i],j)]=1;save();stopGps();day(i);}
 function resetAll(){if(confirm("Clear all progress?")){S={done:{}};save();home();}}
 function tileUrls(lat,lng){const out=[];for(const z of [16]){const n=2**z,x=Math.floor((lng+180)/360*n),r=lat*Math.PI/180,
 y=Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n);for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++)out.push(`https://tile.openstreetmap.org/${z}/${x+dx}/${y+dy}.png`);}return out;}
-async function saveOffline(btn){const urls=new Set();Object.values(PH).forEach(a=>a.forEach(p=>urls.add(p[0])));
+async function saveOffline(btn){const urls=new Set();Object.values(PH).forEach(a=>a.forEach(p=>urls.add(p[0])));if(typeof REST!=='undefined')Object.values(REST).forEach(r=>(r.photos||[]).forEach(p=>urls.add(p[0])));
 DAYS.forEach(d=>d.stops.forEach(s=>tileUrls(s.lat,s.lng).forEach(u=>urls.add(u))));
 const c=await caches.open("jq-media");const list=[...urls];let ok=0,fail=0;
 for(let n=0;n<list.length;n++){btn.textContent=`Saving ${n+1}/${list.length}…`;
-try{if(!(await c.match(list[n]))){const r=await fetch(list[n],{mode:"cors"});await c.put(list[n],r);}ok++;}catch(e){fail++;}}
+try{if(!(await c.match(list[n]))){let r;try{r=await fetch(list[n],{mode:"cors"})}catch(e){r=await fetch(list[n],{mode:"no-cors"})}await c.put(list[n],r);}ok++;}catch(e){fail++;}}
 btn.textContent=fail?`Saved ${ok}, ${fail} failed – tap to retry`:`✅ All ${ok} saved`;}
 home();if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
 </script></body></html>
