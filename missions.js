@@ -1,4 +1,4 @@
-// Japan Quest itinerary v3 (25 Dec 2026). ✅ official 2026-27 notice; ⚠️ usual hours only.
+// Japan Quest itinerary v4 (25 Dec 2026): Japanese food focus. ✅ official 2026-27 notice; ⚠️ usual hours only.
 const DAYS=[
  {
   "id": "f0",
@@ -76,17 +76,17 @@ const DAYS=[
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Khan Kebab Biryani (Hakuhinkan 6F)",
-      "food": "Pakistani biryani",
-      "lab": "🟡 Muslim-friendly (halal meat)",
-      "st": "⚠️ usually to 23:00 · 4 min",
-      "q": "Khan Kebab Biryani Ginza",
+      "name": "Yakiniku Ushio Ginza (3F, private rooms)",
+      "food": "A5 wagyu grill (yakiniku)",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually to 23:00 · 3 min · call 03-6264-2229",
+      "q": "焼肉 うしお 銀座",
       "pick": false
      },
      {
       "cat": "3 Cool design",
       "name": "Kissa Miyazawa",
-      "food": "1970s Ginza coffee house, sandwiches",
+      "food": "1970s Ginza coffee house (kissaten)",
       "lab": "⚪ pork-free dishes",
       "st": "⚠️ usually to 04:00 · 6 min",
       "q": "喫茶 宮沢 銀座",
@@ -94,20 +94,20 @@ const DAYS=[
      },
      {
       "cat": "4 Nice view",
-      "name": "GINZA CASITA (Celestine Hotel 14F)",
-      "food": "Seafood Italian",
+      "name": "Ginza Saisai (4F)",
+      "food": "Creative Japanese / sukiyaki – no view open this late, but a nice room",
       "lab": "⚪ pork-free dishes",
-      "st": "⚠️ midnight menu · 5 min",
-      "q": "GINZA CASITA",
+      "st": "✅ 31 Dec to 23:00 · 7 min · book",
+      "q": "銀座 際際",
       "pick": false
      },
      {
       "cat": "5 Easy grab",
-      "name": "5W-Tokyo Ginza Tsukiji (The Forme Ginza B1)",
-      "food": "Halal wagyu burger",
-      "lab": "🟢 halal-certified (own claim)",
-      "st": "⚠️ usually to 01:00 · 7 min",
-      "q": "5W Tokyo Ginza",
+      "name": "Café 'Tracks', Dai-ichi Hotel Tokyo 2F",
+      "food": "Hotel café, light meals, train view",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open to 05:00 · 9 min",
+      "q": "第一ホテル東京 トラックス",
       "pick": false
      }
     ]
@@ -238,21 +238,21 @@ const DAYS=[
     "meal": [
      {
       "cat": "1 Popular",
-      "name": "Eggs 'n Things Harajuku",
-      "food": "Hawaiian pancakes & eggs",
-      "lab": "⚪ pork-free dishes (menu has pork – order carefully)",
-      "st": "✅ 8:00–21:00",
-      "q": "Eggs n Things Harajuku",
-      "pick": false
+      "name": "Harajuku Sakuratei",
+      "food": "Cook-your-own okonomiyaki – order seafood/veg (pork is a topping)",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open every day over New Year (shorter hours) · 9 min",
+      "q": "原宿 さくら亭",
+      "pick": true
      },
      {
       "cat": "2 Hidden gem",
-      "name": "5W-Tokyo Harajuku (2F, Jingumae 1-8-25)",
-      "food": "Halal A5 wagyu steak/burger",
-      "lab": "🟢 halal-certified (own claim)",
-      "st": "⚠️ usually 11:00–22:00",
-      "q": "5W Tokyo Harajuku",
-      "pick": true
+      "name": "Café Mori no Terrace (Meiji Jingu forest)",
+      "food": "Japanese café in the shrine woods",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 1–6 Jan from 9:00",
+      "q": "フォレストテラス明治神宮 杜のテラス",
+      "pick": false
      },
      {
       "cat": "3 Cool design",
@@ -268,14 +268,14 @@ const DAYS=[
       "name": "Forest Terrace Meiji Jingu 'Yoyogi'",
       "food": "Japanese New Year set, forest view",
       "lab": "⚪ pork-free dishes",
-      "st": "✅ open 1 Jan, lunch last order 14:30",
-      "q": "Forest Terrace Meiji Jingu",
+      "st": "✅ 1–6 Jan, lunch last order 14:30 · book",
+      "q": "フォレストテラス明治神宮 よよぎ",
       "pick": false
      },
      {
       "cat": "5 Easy grab",
       "name": "Gonpachi NORI-TEMAKI Harajuku",
-      "food": "Hand-roll sushi counter",
+      "food": "Hand-roll counter",
       "lab": "🟡 Muslim-friendly",
       "st": "⚠️ usually 11:30–23:00",
       "q": "Gonpachi Nori Temaki Harajuku",
@@ -331,17 +331,17 @@ const DAYS=[
     "meal": [
      {
       "cat": "1 Popular",
-      "name": "THE LEGIAN TOKYO (cocoti 12F)",
-      "food": "French, rooftop garden",
+      "name": "Sakuragaoka, Cerulean Tower Hotel 2F",
+      "food": "Japanese kaiseki & tempura",
       "lab": "⚪ pork-free dishes",
-      "st": "⚠️ usually from 17:30 · 1 min from Metro",
-      "q": "The Legian Tokyo Shibuya",
+      "st": "⚠️ hotel open 1 Jan; phone to book dinner · 5 min",
+      "q": "セルリアンタワー 桜丘",
       "pick": false
      },
      {
       "cat": "2 Hidden gem",
       "name": "Hitsujimon Shibuya",
-      "food": "Lamb grill (jingisukan)",
+      "food": "Hokkaido-style lamb grill (jingisukan)",
       "lab": "🟢 halal-certified (halal lamb, no pork)",
       "st": "⚠️ usually 17:00–23:00 · 5 min",
       "q": "Hitsujimon Shibuya",
@@ -349,20 +349,20 @@ const DAYS=[
      },
      {
       "cat": "3 Cool design",
-      "name": "Starbucks Shibuya Tsutaya",
-      "food": "Glass corner above the crossing",
+      "name": "Kissa Hakuen Coffee (3F, by the station)",
+      "food": "Stained-glass Showa coffee house – coffee, parfait (skip Napolitan/omurice: pork)",
       "lab": "⚪ pork-free dishes",
-      "st": "⚠️ usually to 23:00",
-      "q": "Starbucks Shibuya Tsutaya",
+      "st": "⚠️ usually 11:00–05:00 · 2 min",
+      "q": "喫茶 白煙珈琲店 渋谷駅前店",
       "pick": false
      },
      {
       "cat": "4 Nice view",
-      "name": "Coucagno 40F (Cerulean Tower Hotel)",
-      "food": "Italian New Year course",
+      "name": "(none open on 1 Jan) → Wa-café yusoshi, Shibuya Tobu Hotel B1",
+      "food": "Japanese café / set meals",
       "lab": "⚪ pork-free dishes",
-      "st": "✅ open 1 Jan, seating 17:00 · 5 min",
-      "q": "Coucagno Cerulean Tower",
+      "st": "⚠️ usually 11:00–21:00 · 8 min",
+      "q": "和カフェ yusoshi 渋谷",
       "pick": false
      },
      {
@@ -441,20 +441,20 @@ const DAYS=[
     "meal": [
      {
       "cat": "1 Popular",
-      "name": "HALAL Chinese Aliya (Ueno Gate 4F)",
-      "food": "Chinese",
-      "lab": "🟡 Muslim-friendly (all-halal kitchen)",
-      "st": "⚠️ usually from 11:30 · by Ueno station",
-      "q": "阿丽娅 清真美食 上野",
-      "pick": false
+      "name": "Inshotei (Ueno Park, since 1875)",
+      "food": "Kaiseki, tofu, kamameshi – New Year menu",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 2 Jan lunch only 11:00–15:00 · 6 min",
+      "q": "韻松亭 上野",
+      "pick": true
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Vege Herb Saga (B1)",
-      "food": "Indian vegetarian",
-      "lab": "🟢 halal-certified",
-      "st": "⚠️ lunch 11:15–14:30 · near Okachimachi",
-      "q": "Vege Herb Saga",
+      "name": "Izuei Honten",
+      "food": "Unagi (grilled eel) since Edo times",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usual hours · 3 min from Keisei-Ueno",
+      "q": "伊豆榮 本店 上野",
       "pick": false
      },
      {
@@ -469,19 +469,19 @@ const DAYS=[
      {
       "cat": "4 Nice view",
       "name": "Ueno Seiyoken (since 1872)",
-      "food": "Western/French, pond view",
+      "food": "Japanese-Western (yoshoku), pond view",
       "lab": "⚪ pork-free dishes",
       "st": "✅ 11:00–17:00 · 5 min",
       "q": "上野精養軒 本店",
-      "pick": true
+      "pick": false
      },
      {
       "cat": "5 Easy grab",
-      "name": "Oskar Kebab (Ameyoko)",
-      "food": "Turkish kebab",
-      "lab": "🟢 halal-certified",
-      "st": "⚠️ usually 9:00–22:00",
-      "q": "Oskar Kebab Ueno",
+      "name": "Gyukatsu Motomura (Sakura Terrace B1)",
+      "food": "Beef cutlet set (beef, not pork)",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 2 Jan 11:00–22:00 · by Ueno Park exit",
+      "q": "牛かつもと村 上野の森さくらテラス店",
       "pick": false
      }
     ]
@@ -691,11 +691,11 @@ const DAYS=[
      },
      {
       "cat": "5 Easy grab",
-      "name": "The Kebab Factory",
-      "food": "Kebab wrap",
-      "lab": "🟢 halal-certified",
-      "st": "⚠️ usually to 21:00 · 2 min",
-      "q": "The Kebab Factory Asakusa",
+      "name": "Kyoto Katsugyu Asakusa Orange-dori",
+      "food": "Beef cutlet set",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ normal hours 10:30–22:30 · 3 min",
+      "q": "牛カツ京都勝牛 浅草オレンジ通り店",
       "pick": false
      }
     ]
@@ -816,7 +816,7 @@ const DAYS=[
     "mins": 60,
     "how": "",
     "see": "",
-    "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are listed as open.",
+    "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are on the open list.",
     "ph": "",
     "lat": 35.66029,
     "lng": 139.72958,
@@ -826,12 +826,12 @@ const DAYS=[
     "meal": [
      {
       "cat": "1 Popular",
-      "name": "DIYA (Hillside B1)",
-      "food": "North Indian",
-      "lab": "🟡 Muslim-friendly (halal menu)",
-      "st": "✅ 11:00–21:00 · 3 min",
-      "q": "Diya Roppongi Hills",
-      "pick": true
+      "name": "Kaneko Hannosuke (North Tower B1)",
+      "food": "Tempura rice bowl (tendon)",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 3 Jan 11:00–21:00 · in the Hills",
+      "q": "天ぷらめし 金子半之助 六本木ヒルズ",
+      "pick": false
      },
      {
       "cat": "2 Hidden gem",
@@ -844,30 +844,30 @@ const DAYS=[
      },
      {
       "cat": "3 Cool design",
-      "name": "Hills Café/Space (Hillside 2F)",
-      "food": "Glass-pavilion café",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ open · 2 min",
-      "q": "Hills Cafe Space Roppongi Hills",
+      "name": "Toraya Karyo, Tokyo Midtown B1",
+      "food": "480-year-old wagashi house – anmitsu, kuzukiri, matcha",
+      "lab": "⚪ pork-free dishes (sweets)",
+      "st": "✅ 3 Jan 11:00–19:00 · 8 min",
+      "q": "虎屋菓寮 東京ミッドタウン店",
       "pick": false
      },
      {
       "cat": "4 Nice view",
-      "name": "THE SUN & THE MOON (Mori Tower 52F)",
-      "food": "French brasserie, city view",
+      "name": "Hinokizaka, Ritz-Carlton 45F 💸",
+      "food": "Kaiseki/tempura, city view – ~¥23,000 pp splurge",
       "lab": "⚪ pork-free dishes",
-      "st": "✅ open · same tower",
-      "q": "The Sun & The Moon Roppongi",
+      "st": "✅ New Year lunch, last order 14:30 · 8 min · book",
+      "q": "ひのきざか リッツカールトン東京",
       "pick": false
      },
      {
       "cat": "5 Easy grab",
-      "name": "Falafel Brothers Roppongi",
-      "food": "Falafel pita (plant-based)",
-      "lab": "🟡 Muslim-friendly",
-      "st": "⚠️ usually to 21:00 · 10 min",
-      "q": "Falafel Brothers Roppongi",
-      "pick": false
+      "name": "Teuchi Soba Keyaki (West Walk 5F)",
+      "food": "Handmade soba",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 3 Jan 11:00–21:00 · in the Hills",
+      "q": "手打ち蕎麦 欅 六本木ヒルズ",
+      "pick": true
      }
     ]
    },
@@ -960,7 +960,7 @@ const DAYS=[
     "mins": 60,
     "how": "",
     "see": "",
-    "tips": "Tired? Rest at the hotel first – it's 10 min away. ✖ GINZA THE EMPEROR is closed 1–6 Jan.",
+    "tips": "Tired? Rest at the hotel first – it's 10 min away.",
     "ph": "",
     "lat": 35.67679,
     "lng": 139.76354,
@@ -979,11 +979,11 @@ const DAYS=[
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Bangera's Kitchen (Ginza Inz 2, 2F)",
-      "food": "South Indian, Michelin Bib Gourmand",
-      "lab": "🟡 Muslim-friendly (halal food)",
-      "st": "✅ open 3 Jan to 23:00 · book",
-      "q": "Bangera's Kitchen Ginza",
+      "name": "Wagyu Yakiniku Ginza Hassan (Nishi-Ginza 2F, new Dec 2026)",
+      "food": "Kobe beef yakiniku",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ 3 Jan 11:30–23:00 · 3 min from Yurakucho",
+      "q": "和牛焼肉 銀座八山",
       "pick": false
      },
      {
@@ -997,20 +997,20 @@ const DAYS=[
      },
      {
       "cat": "4 Nice view",
-      "name": "ARKANA TOKYO (KITTE 6F)",
-      "food": "French, Tokyo Station view",
+      "name": "Uosho Ginpei (KITTE 6F)",
+      "food": "Sea bream rice, tempura – Tokyo Station view",
       "lab": "⚪ pork-free dishes",
-      "st": "✅ open · only if you eat at 17:30",
-      "q": "Arkana Tokyo KITTE",
+      "st": "⚠️ KITTE open; call 03-6256-0860 for last order",
+      "q": "魚匠 銀平 丸の内店",
       "pick": false
      },
      {
       "cat": "5 Easy grab",
-      "name": "Hangry Joe's (Kanda)",
-      "food": "Nashville fried chicken",
-      "lab": "🟢 halal-certified",
-      "st": "⚠️ usually to 21:00 · 1 stop",
-      "q": "Hangry Joe's Tokyo",
+      "name": "Shinshu Matsumoto Hikariya (KITTE 5F)",
+      "food": "100% buckwheat soba",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually to 21:00",
+      "q": "信州松本ヒカリヤ KITTE",
       "pick": false
      }
     ]
@@ -1105,7 +1105,7 @@ const DAYS=[
      {
       "cat": "2 Hidden gem",
       "name": "Zenmai (South Passage, inside gates)",
-      "food": "Used to sell halal bento",
+      "food": "Bento shop (once sold halal bento)",
       "lab": "⚪ pork-free dishes",
       "st": "⚠️ halal bento not confirmed",
       "q": "膳まい 東京駅",
@@ -1177,16 +1177,16 @@ const DAYS=[
       "lab": "🟢 halal-certified (certified to Oct 2027)",
       "st": "✅ 11:00–22:00 · 3 min",
       "q": "いだ天別邸 河口湖",
-      "pick": true
+      "pick": false
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Halal Food & Cafe",
-      "food": "South Asian",
-      "lab": "🟡 Muslim-friendly",
-      "st": "⚠️ daytime · 5 min taxi",
-      "q": "Halal Food & Cafe Fujikawaguchiko",
-      "pick": false
+      "name": "Sanrokuen",
+      "food": "Fireside grill (irori) + hoto in a 150-year-old thatched farmhouse",
+      "lab": "⚪ pork-free dishes",
+      "st": "✅ open (closed 1 Jan only) · taxi 4 min",
+      "q": "山麓園 河口湖",
+      "pick": true
      },
      {
       "cat": "3 Cool design",
@@ -1199,20 +1199,20 @@ const DAYS=[
      },
      {
       "cat": "4 Nice view",
-      "name": "Brand New Day Coffee & Pizzeria (Oishi)",
-      "food": "Pizza, Fuji view",
+      "name": "Fujisan-view Café, Natural Living Center (Oishi Park)",
+      "food": "Japanese café, Fuji across the lake – best as your Oishi stop later",
       "lab": "⚪ pork-free dishes",
-      "st": "✅ 9:30–18:00 · good as a coffee stop at Oishi later",
-      "q": "Brand New Day Coffee Pizzeria Kawaguchiko",
+      "st": "✅ 9:15–16:15",
+      "q": "河口湖自然生活館",
       "pick": false
      },
      {
       "cat": "5 Easy grab",
-      "name": "Alladin Indian Restaurant",
-      "food": "Curry, biryani",
-      "lab": "🟡 Muslim-friendly (halal meat)",
-      "st": "✅ 11:00–15:00 · 3 min",
-      "q": "Alladin Indian Restaurant Kawaguchiko",
+      "name": "Fuji Tempura Idaten (main store)",
+      "food": "Tempura & Yoshida udon bowls",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ usually 10:00–22:00 · 3 min",
+      "q": "冨士天ぷら いだ天 河口湖本店",
       "pick": false
      }
     ]
@@ -1583,11 +1583,11 @@ const DAYS=[
      },
      {
       "cat": "3 Cool design",
-      "name": "CAFE & DINING N's COURT (4F)",
-      "food": "Café",
+      "name": "Kanno Coffee (2F JAPAN FOOD HALL, after security)",
+      "food": "Japanese coffee house, apron view",
       "lab": "⚪ pork-free dishes",
-      "st": "✅",
-      "q": "N's Court Narita Terminal 2",
+      "st": "✅ 7:30–22:00",
+      "q": "神乃珈琲 成田空港第2ターミナル店",
       "pick": false
      },
      {
