@@ -42,10 +42,51 @@ ${r.show?`<button onclick='showCard(${JSON.stringify(r.show.jp)},${JSON.stringif
 ${r.unverified&&r.unverified.length?`<p><small>⚠️ Not confirmed: ${r.unverified.join(" · ")}</small></p>`:""}</div>`}).join("");}
 function basics(){stopGps();const ids=(typeof RIDES_BASICS!=="undefined")?RIDES_BASICS:[];
 app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><h3>🚃 Transport basics & phrases</h3>${rideHTML(ids)}</div>`;window.scrollTo(0,0);}
+
+const TODO=[
+["📌 Book now (today/tomorrow)",[
+["Bus 4 Jan 11:10 Tokyo Station Yaesu South → Kawaguchiko (2 seats, ¥2,300 each) – Fujiyama Connect / JapanBusOnline","https://www.fujiyamaconnect.jp/"],
+["Bus 6 Jan 8:40 Kawaguchiko → Busta Shinjuku (2 seats, web fare from ¥2,000)","https://www.fujiyamaconnect.jp/"],
+["Mori Art Museum + Tokyo City View timed tickets, 3 Jan ~10:30","https://www.mori.art.museum/en/"],
+["Optional: book the restaurants you want (e.g. Ginza Saisai 31 Dec – ask to swap the prosciutto starter; Forest Terrace 'Yoyogi' 1 Jan; Hinokizaka 3 Jan)",""]]],
+["📄 Documents",[
+["Visit Japan Web filled in – one QR code each (immigration + customs)","https://www.vjw.digital.go.jp/"],
+["Passports with you (Thai + HK)",""],
+["Hotel vouchers saved on both phones (Hotel Musse Ginza Meitetsu; Fuji Lake Hotel)",""],
+["Bus web tickets open in the browser – logged in, not screenshots",""],
+["HK Express: online check-in and baggage allowance checked (UO646 31 Dec, UO871 6 Jan)","https://www.hkexpress.com/"],
+["Travel insurance",""]]],
+["📱 Phones",[
+["Install this app on both phones and tap 'Save photos for offline' on Wi-Fi",""],
+["Google Maps: download offline maps for Tokyo and Kawaguchiko",""],
+["Docomo SIM card packed (+ SIM pin tool). Insert/activate after landing, not in HK",""],
+["Both phones charged; power bank in hand luggage (not in checked bags or bus hold)",""],
+["Google Translate app with Japanese downloaded for offline + camera translate",""]]],
+["💴 Money",[
+["Cash yen for Welcome Suica top-ups (cash only), rural buses and small shops – e.g. ¥30,000–40,000",""],
+["Card that works abroad (taxis, hotels, Narita Express machine)",""],
+["Plan to buy 2 Welcome Suica cards at Narita T2 station on arrival",""],
+["Kawaguchiko 2-Day bus pass ¥2,000 each – buy at the station bus window on 4 Jan",""]]],
+["🧳 Packing",[
+["Warm clothes: Tokyo ~2–10°C, Kawaguchiko can be below 0°C mornings – coat, gloves, hat, layers",""],
+["Comfortable walking shoes (lots of steps: 398 at Chureito)",""],
+["Plug adapter: Japan uses Type A (2 flat pins), 100 V",""],
+["Small bag for the day; hotel buffet/onsen – no extra towels needed",""]]],
+["📞 Day before each day",[
+["Check ⚠️ restaurants for that day are open (Instagram / Google Maps / call)",""],
+["Check weather and Fuji visibility for 4–5 Jan (clearest in the morning)",""],
+["31 Dec: decide train 19:18 vs Limousine 20:40 based on when you clear customs",""],
+["4 Jan: ask Fuji Lake Hotel front desk to book the 6 Jan 8:15 taxi",""]]]];
+function todoView(){stopGps();S.todo=S.todo||{};let n=0,t=0;
+app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><h3>✅ Before the trip</h3><small id="tc"></small>`+
+TODO.map((g,a)=>`<p><b>${g[0]}</b></p>`+g[1].map((x,b)=>{const k=a+"_"+b;t++;if(S.todo[k])n++;
+return `<label style="display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #3b3b6b"><input type="checkbox" style="width:22px;height:22px;flex:none" ${S.todo[k]?"checked":""} onchange="S.todo['${k}']=this.checked?1:0;save();todoCount()"><span>${x[0]}${x[1]?` <a style="color:#9cf" href="${x[1]}" target="_blank">open</a>`:""}</span></label>`}).join("")).join("")+`</div>`;
+todoCount();window.scrollTo(0,0);}
+function todoCount(){let n=0,t=0;TODO.forEach((g,a)=>g[1].forEach((x,b)=>{t++;if((S.todo||{})[a+"_"+b])n++}));const e=document.getElementById("tc");if(e)e.textContent=`${n} of ${t} done (saved on this phone)`;}
 function home(){stopGps();xp();
 app.innerHTML=DAYS.map((d,i)=>{const t=d.stops.length,c=d.stops.filter((s,j)=>S.done[key(d,j)]).length;
 return `<div class="card" onclick="day(${i})"><b>${d.title}</b><br><small>${c}/${t} missions</small></div>`}).join("")+
-`<div class="card" onclick="basics()"><b>🚃 Transport basics & phrases</b><br><small>IC cards, buses, trains, Japanese phrases to show staff</small></div><div class="card"><b>📥 Before you fly</b><br><small>Save all photos (and the small map around each stop) on this phone so they work without signal. Use Wi-Fi. Also download offline Google Maps for Tokyo and Kawaguchiko.</small><br>
+`<div class="card" onclick="todoView()"><b>✅ Before the trip – to-do list</b><br><small>Bookings, documents, phones, money, packing</small></div><div class="card" onclick="basics()"><b>🚃 Transport basics & phrases</b><br><small>IC cards, buses, trains, Japanese phrases to show staff</small></div><div class="card"><b>📥 Before you fly</b><br><small>Save all photos (and the small map around each stop) on this phone so they work without signal. Use Wi-Fi. Also download offline Google Maps for Tokyo and Kawaguchiko.</small><br>
 <button onclick="saveOffline(this)">Save photos for offline</button><button class="alt" onclick="resetAll()">Reset progress</button></div>`;}
 function day(i){stopGps();xp();const d=DAYS[i];const next=d.stops.findIndex((s,j)=>!S.done[key(d,j)]);
 app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><b> ${d.title}</b><br><small>${d.intro||""}</small></div>`+
