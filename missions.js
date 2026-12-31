@@ -1,4 +1,4 @@
-// Japan Quest itinerary v6 (25 Dec 2026): restaurant photos/orders + phrases. ✅ official 2026-27 notice; ⚠️ usual hours only.
+// Japan trip itinerary v7 (1 Jan 2027): live weather + Tsukiji Hongwanji rescheduled. Stop 'k' keys keep saved progress.
 const DAYS=[
  {
   "id": "f0",
@@ -22,7 +22,8 @@ const DAYS=[
     "ride": [
      "T1",
      "T1b"
-    ]
+    ],
+    "k": "f0_0"
    },
    {
     "name": "🏨 Hotel Musse Ginza Meitetsu",
@@ -38,7 +39,8 @@ const DAYS=[
     "r": 100,
     "kind": "move",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f0_1"
    },
    {
     "name": "🔔 Tsukiji Hongwanji – New Year bell (optional)",
@@ -54,7 +56,8 @@ const DAYS=[
     "r": 100,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f0_2"
    },
    {
     "name": "🍽 Dinner ~21:30 (near the hotel)",
@@ -117,9 +120,16 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f0_3"
    }
-  ]
+  ],
+  "wx": [
+   35.67,
+   139.765
+  ],
+  "date": "2026-12-31",
+  "wxname": "Tokyo"
  },
  {
   "id": "f1",
@@ -163,7 +173,8 @@ const DAYS=[
     ],
     "ride": [
      "T2"
-    ]
+    ],
+    "k": "f1_0"
    },
    {
     "name": "🌳 Yoyogi Park",
@@ -179,7 +190,8 @@ const DAYS=[
     "r": 300,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f1_1"
    },
    {
     "name": "🏛️ Omotesando architecture walk",
@@ -231,7 +243,8 @@ const DAYS=[
       0
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f1_2"
    },
    {
     "name": "🍽 Lunch 13:30 (Harajuku / Omotesando)",
@@ -294,7 +307,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f1_3"
    },
    {
     "name": "🚦 Shibuya Crossing",
@@ -328,7 +342,8 @@ const DAYS=[
     ],
     "ride": [
      "T3"
-    ]
+    ],
+    "k": "f1_4"
    },
    {
     "name": "🍽 Dinner 17:00 (Shibuya)",
@@ -391,7 +406,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f1_5"
    },
    {
     "name": "🏨 Back to the hotel",
@@ -409,9 +425,33 @@ const DAYS=[
     "route": [],
     "ride": [
      "T4"
-    ]
+    ],
+    "k": "f1_6"
+   },
+   {
+    "name": "🛕 Tsukiji Hongwanji (missed on 31 Dec)",
+    "q": "Tsukiji Hongwanji",
+    "t": "~19:15 (optional)",
+    "mins": 25,
+    "how": "After dinner, back at Ginza (Exit A3), walk ~10 min east past the hotel: along Hanatsubaki-dori, cross Showa-dori, keep going east to Shin-Ohashi-dori. The main gate faces that road.",
+    "see": "Indian-style Buddhist temple from 1934 by architect Chuta Ito – stone domes, animal carvings on the stairs, and a pipe organ inside the main hall.",
+    "tips": "⚠️ Grounds usually open until 21:00; the main hall closes 16:00, so tonight it's an outside view of the lit facade. If you're tired, do it on 4 Jan morning instead.",
+    "ph": "tsukijihongwanji",
+    "lat": 35.6666,
+    "lng": 139.77213,
+    "r": 100,
+    "kind": "spot",
+    "route": [],
+    "ride": [],
+    "k": "f1_tsukiji"
    }
-  ]
+  ],
+  "wx": [
+   35.67,
+   139.7
+  ],
+  "date": "2027-01-01",
+  "wxname": "Tokyo"
  },
  {
   "id": "f2",
@@ -445,7 +485,8 @@ const DAYS=[
     ],
     "ride": [
      "T5"
-    ]
+    ],
+    "k": "f2_0"
    },
    {
     "name": "🍽 Early lunch 11:30 (Ueno)",
@@ -508,7 +549,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f2_1"
    },
    {
     "name": "🌙 Kiyomizu Kannon-do",
@@ -524,7 +566,8 @@ const DAYS=[
     "r": 100,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f2_2"
    },
    {
     "name": "🪷 Shinobazu Bentendo",
@@ -540,7 +583,8 @@ const DAYS=[
     "r": 150,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f2_3"
    },
    {
     "name": "⛩️ Nezu Shrine – torii tunnel",
@@ -556,7 +600,8 @@ const DAYS=[
     "r": 200,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f2_4"
    },
    {
     "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
@@ -593,7 +638,8 @@ const DAYS=[
       0
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f2_5"
    },
    {
     "name": "🚇 Nippori → Asakusa",
@@ -611,7 +657,8 @@ const DAYS=[
     "route": [],
     "ride": [
      "T6"
-    ]
+    ],
+    "k": "f2_6"
    },
    {
     "name": "🏮 Senso-ji lit up",
@@ -653,7 +700,8 @@ const DAYS=[
       0
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f2_7"
    },
    {
     "name": "🌉 Azumabashi – Skytree view",
@@ -669,7 +717,8 @@ const DAYS=[
     "r": 150,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f2_8"
    },
    {
     "name": "🍽 Dinner 19:30 (Asakusa)",
@@ -732,7 +781,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f2_9"
    },
    {
     "name": "🏨 Back to the hotel",
@@ -750,9 +800,16 @@ const DAYS=[
     "route": [],
     "ride": [
      "T7"
-    ]
+    ],
+    "k": "f2_10"
    }
-  ]
+  ],
+  "wx": [
+   35.715,
+   139.775
+  ],
+  "date": "2027-01-02",
+  "wxname": "Tokyo"
  },
  {
   "id": "f3",
@@ -801,7 +858,8 @@ const DAYS=[
     ],
     "ride": [
      "T8"
-    ]
+    ],
+    "k": "f3_0"
    },
    {
     "name": "🎨 Roppongi Hills: City View + Mori Art Museum",
@@ -850,7 +908,8 @@ const DAYS=[
     ],
     "ride": [
      "T9"
-    ]
+    ],
+    "k": "f3_1"
    },
    {
     "name": "🍽 Lunch 13:15 (Roppongi Hills)",
@@ -913,7 +972,8 @@ const DAYS=[
       "pick": true
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f3_2"
    },
    {
     "name": "🧊 Ginza architecture walk",
@@ -952,7 +1012,8 @@ const DAYS=[
     ],
     "ride": [
      "T10"
-    ]
+    ],
+    "k": "f3_3"
    },
    {
     "name": "🌇 KITTE garden – sunset",
@@ -968,7 +1029,8 @@ const DAYS=[
     "r": 100,
     "kind": "spot",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f3_4"
    },
    {
     "name": "🌉 Tokyo Station → Nijubashi → Forum",
@@ -1000,7 +1062,8 @@ const DAYS=[
       0
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f3_5"
    },
    {
     "name": "🍽 Dinner 19:30 (Yurakucho / Ginza)",
@@ -1063,7 +1126,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f3_6"
    },
    {
     "name": "🏨 Back to the hotel",
@@ -1081,15 +1145,39 @@ const DAYS=[
     "route": [],
     "ride": [
      "T11"
-    ]
+    ],
+    "k": "f3_7"
    }
-  ]
+  ],
+  "wx": [
+   35.67,
+   139.75
+  ],
+  "date": "2027-01-03",
+  "wxname": "Tokyo"
  },
  {
   "id": "f4",
   "title": "Mon 4 Jan · Hamarikyu → Kawaguchiko",
   "intro": "Garden, bus to Fuji, kimono art museum, Fuji at sunset. Fuji Lake Hotel 4–6 Jan (dinner + breakfast).",
   "stops": [
+   {
+    "name": "🛕 Tsukiji Hongwanji (missed on 31 Dec)",
+    "q": "Tsukiji Hongwanji",
+    "t": "08:15",
+    "mins": 25,
+    "how": "Walk ~10 min east from the hotel (Hanatsubaki-dori → cross Showa-dori → Shin-Ohashi-dori). Then walk ~15 min south to Hamarikyu's Otemon gate.",
+    "see": "Indian-style Buddhist temple from 1934 by architect Chuta Ito – stone domes, animal carvings on the stairs, and a pipe organ inside the main hall.",
+    "tips": "⚠️ Main hall usually 6:00–16:00 – go inside to see the hall and organ. Skip it if you already went on 1 Jan night.",
+    "ph": "tsukijihongwanji",
+    "lat": 35.6666,
+    "lng": 139.77213,
+    "r": 100,
+    "kind": "spot",
+    "route": [],
+    "ride": [],
+    "k": "f4_tsukiji"
+   },
    {
     "name": "🍵 Hamarikyu Gardens",
     "q": "Hamarikyu Gardens",
@@ -1130,7 +1218,8 @@ const DAYS=[
       10
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f4_0"
    },
    {
     "name": "🍱 Bus food – Tokyo Station (buy by 10:55)",
@@ -1193,7 +1282,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f4_1"
    },
    {
     "name": "🚌 Tokyo Station → Kawaguchiko",
@@ -1212,7 +1302,8 @@ const DAYS=[
     "ride": [
      "K1",
      "K2"
-    ]
+    ],
+    "k": "f4_2"
    },
    {
     "name": "🍽 Late lunch 13:30 (Kawaguchiko Station)",
@@ -1275,7 +1366,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f4_3"
    },
    {
     "name": "🧳 Drop bags at Fuji Lake Hotel",
@@ -1293,7 +1385,8 @@ const DAYS=[
     "route": [],
     "ride": [
      "K3"
-    ]
+    ],
+    "k": "f4_4"
    },
    {
     "name": "👘 Itchiku Kubota Art Museum",
@@ -1327,7 +1420,8 @@ const DAYS=[
     ],
     "ride": [
      "K4"
-    ]
+    ],
+    "k": "f4_5"
    },
    {
     "name": "🗻 Oishi Park – Fuji at sunset",
@@ -1359,7 +1453,8 @@ const DAYS=[
       0
      ]
     ],
-    "ride": []
+    "ride": [],
+    "k": "f4_6"
    },
    {
     "name": "♨️ Fuji Lake Hotel",
@@ -1377,9 +1472,16 @@ const DAYS=[
     "route": [],
     "ride": [
      "K5"
-    ]
+    ],
+    "k": "f4_7"
    }
-  ]
+  ],
+  "wx": [
+   35.5,
+   138.77
+  ],
+  "date": "2027-01-04",
+  "wxname": "Kawaguchiko"
  },
  {
   "id": "f5",
@@ -1423,7 +1525,8 @@ const DAYS=[
     ],
     "ride": [
      "K6"
-    ]
+    ],
+    "k": "f5_0"
    },
    {
     "name": "🚡 Kachi Kachi Ropeway",
@@ -1457,7 +1560,8 @@ const DAYS=[
     ],
     "ride": [
      "K7"
-    ]
+    ],
+    "k": "f5_1"
    },
    {
     "name": "🍽 Early lunch 11:45 (station area)",
@@ -1520,7 +1624,8 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f5_2"
    },
    {
     "name": "🛖 Saiko Iyashi-no-Sato Nenba",
@@ -1559,7 +1664,8 @@ const DAYS=[
     ],
     "ride": [
      "K8"
-    ]
+    ],
+    "k": "f5_3"
    },
    {
     "name": "♨️ Back to Fuji Lake Hotel",
@@ -1575,9 +1681,16 @@ const DAYS=[
     "r": 100,
     "kind": "move",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f5_4"
    }
-  ]
+  ],
+  "wx": [
+   35.5,
+   138.77
+  ],
+  "date": "2027-01-05",
+  "wxname": "Kawaguchiko"
  },
  {
   "id": "f6",
@@ -1600,7 +1713,8 @@ const DAYS=[
     "route": [],
     "ride": [
      "K10"
-    ]
+    ],
+    "k": "f6_0"
    },
    {
     "name": "🚄 Busta Shinjuku → Narita Express",
@@ -1618,7 +1732,8 @@ const DAYS=[
     "route": [],
     "ride": [
      "K11"
-    ]
+    ],
+    "k": "f6_1"
    },
    {
     "name": "✈️ Narita T2",
@@ -1634,7 +1749,8 @@ const DAYS=[
     "r": 500,
     "kind": "move",
     "route": [],
-    "ride": []
+    "ride": [],
+    "k": "f6_2"
    },
    {
     "name": "🍽 Lunch 13:15 (Narita T2)",
@@ -1697,8 +1813,15 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": []
+    "ride": [],
+    "k": "f6_3"
    }
-  ]
+  ],
+  "wx": [
+   35.5,
+   138.77
+  ],
+  "date": "2027-01-06",
+  "wxname": "Kawaguchiko"
  }
 ];

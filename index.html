@@ -29,7 +29,7 @@ button.alt{background:#3b3b6b}#map{height:240px;border-radius:10px;margin:8px 0}
 let S=JSON.parse(localStorage.getItem("jq3")||'{"done":{}}');const save=()=>localStorage.setItem("jq3",JSON.stringify(S));
 const app=document.getElementById("app");let map,me,watch;
 const gm=(q,mode)=>"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q)+"&travelmode="+mode;
-const key=(d,j)=>d.id+"_"+j;
+const key=(d,j)=>d.stops[j].k||(d.id+"_"+j);
 function xp(){document.getElementById("xp").textContent="⭐ "+Object.keys(S.done).length*100+" XP";}
 function stopGps(){if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null;}me=null;}
 
@@ -88,12 +88,21 @@ app.innerHTML=DAYS.map((d,i)=>{const t=d.stops.length,c=d.stops.filter((s,j)=>S.
 return `<div class="card" onclick="day(${i})"><b>${d.title}</b><br><small>${c}/${t} missions</small></div>`}).join("")+
 `<div class="card" onclick="todoView()"><b>✅ Before the trip – to-do list</b><br><small>Bookings, documents, phones, money, packing</small></div><div class="card" onclick="basics()"><b>🚃 Transport basics & phrases</b><br><small>IC cards, buses, trains, Japanese phrases to show staff</small></div><div class="card"><b>📥 Before you fly</b><br><small>Save all photos (and the small map around each stop) on this phone so they work without signal. Use Wi-Fi. Also download offline Google Maps for Tokyo and Kawaguchiko.</small><br>
 <button onclick="saveOffline(this)">Save photos for offline</button><button class="alt" onclick="resetAll()">Reset progress</button></div>`;}
+
+const WXI=c=>c==0?"☀️":c<=2?"🌤️":c==3?"☁️":c<=48?"🌫️":c<=67?"🌧️":c<=77?"🌨️":c<=82?"🌦️":c<=86?"🌨️":"⛈️";
+async function weather(d){const el=document.getElementById("wx");if(!el||!d.wx)return;
+try{const u=`https://api.open-meteo.com/v1/forecast?latitude=${d.wx[0]}&longitude=${d.wx[1]}&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunset&timezone=Asia%2FTokyo&start_date=${d.date}&end_date=${d.date}`;
+const r=await (await fetch(u)).json();const h=r.hourly,dy=r.daily;let cells="";
+for(let n=0;n<h.time.length;n++){const hr=+h.time[n].slice(11,13);if(hr<7||hr>21||hr%2==0)continue;
+cells+=`<div style="text-align:center;min-width:44px"><small>${hr}:00</small><br>${WXI(h.weather_code[n])}<br><b>${Math.round(h.temperature_2m[n])}°</b><br><small style="color:#9cf">${h.precipitation_probability[n]}%</small></div>`;}
+el.innerHTML=`<b>🌦️ Weather – ${d.wxname}</b> <small>${Math.round(dy.temperature_2m_min[0])}–${Math.round(dy.temperature_2m_max[0])}°C · rain chance up to ${dy.precipitation_probability_max[0]}% · sunset ${dy.sunset[0].slice(11)}</small><div style="display:flex;overflow-x:auto;gap:6px;margin-top:6px">${cells}</div><small style="opacity:.6">Blue = chance of rain. Live forecast (Open-Meteo).</small>`;}
+catch(e){el.innerHTML="<small>🌦️ Weather unavailable (offline?)</small>";}}
 function day(i){stopGps();xp();const d=DAYS[i];const next=d.stops.findIndex((s,j)=>!S.done[key(d,j)]);
-app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><b> ${d.title}</b><br><small>${d.intro||""}</small></div>`+
+app.innerHTML=`<div class="card"><button class="alt" onclick="home()">← Days</button><b> ${d.title}</b><br><small>${d.intro||""}</small><div id="wx" style="margin-top:8px"><small>🌦️ Loading weather…</small></div></div>`+
 d.stops.map((s,j)=>{const p=(PH[s.ph]||[])[0];return `<div class="card ${S.done[key(d,j)]?'done':''} ${s.kind=='move'?'move':''} ${s.kind=='meal'?'meal':''}" onclick="stop(${i},${j})">
 ${p?`<img class="thumb" src="${p[0]}" loading="lazy">`:""}<b>${S.done[key(d,j)]?'✅':(j==next?'🎯':'🔒')} ${s.name}</b><br><small><span class="t">${s.t}</span>${s.mins?` · ~${s.mins} min`:""}</small></div>`}).join("")+
 "";
-window.scrollTo(0,0);}
+window.scrollTo(0,0);weather(d);}
 function side(i,k){window.open("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(DAYS[i].side[k].q));}
 function nav(i,j,m){window.open(gm(DAYS[i].stops[j].q,m));}
 function lb(k,n){const p=PH[k][n];document.getElementById("lbi").src=p[0];
