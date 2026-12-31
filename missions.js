@@ -1,4 +1,4 @@
-// Japan trip itinerary v7 (1 Jan 2027): live weather + Tsukiji Hongwanji rescheduled. Stop 'k' keys keep saved progress.
+// Japan trip itinerary v8 (1 Jan 2027): live weather + Tsukiji Hongwanji rescheduled. Stop 'k' keys keep saved progress.
 const DAYS=[
  {
   "id": "f0",
@@ -129,7 +129,13 @@ const DAYS=[
    139.765
   ],
   "date": "2026-12-31",
-  "wxname": "Tokyo"
+  "wxname": "Tokyo",
+  "log": [
+   "🚆 Took the Keisei Access Express bound for Haneda Airport (found it on the platform). Got off at Higashi-ginza as planned.",
+   "🌧️ Walked to Hotel Musse Ginza Meitetsu in the rain.",
+   "🔔 Skipped the Tsukiji Hongwanji bell (moved to 1 Jan night / 4 Jan morning).",
+   "🍣 Sushi Zanmai was too crowded, so we ate at <b>Sushidokoro Unitora</b> (すし処 うにとら) instead – a quiet sushi place in a small passage-alley nearby. 1F, 4-10-16 Tsukiji. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/hHKWQ3gZqwuv4XS27\" target=\"_blank\">map</a>"
+  ]
  },
  {
   "id": "f1",
