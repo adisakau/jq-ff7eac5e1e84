@@ -859,11 +859,26 @@ const DAYS=[
     "k": "f2_9"
    },
    {
+    "k": "f2_kanda",
+    "kind": "spot",
+    "name": "⛩️ Kanda Myojin at night (optional)",
+    "t": "20:40",
+    "mins": 30,
+    "ph": "",
+    "lat": 35.70205,
+    "lng": 139.76795,
+    "how": "After dinner: Asakusa → Ginza Line toward 渋谷 (Shibuya) → <b>Suehirocho</b> (末広町, 5 stops, ~9 min). Walk ~7 min west past Kanda Myojin's Zuishin-mon gate. Go in through the gate.",
+    "see": "Tokyo's big shrine for luck in work, business and money – bright vermilion gate and hall, busy with New Year visitors.",
+    "tips": "⚠️ Grounds open 24 h; the amulet counter closes ~20:30 on 2 Jan (from your list, not checked officially). Lighting at night not confirmed. After, walk back to Suehirocho – same Ginza Line takes you straight to Ginza.",
+    "ride": [],
+    "route": []
+   },
+   {
     "name": "🏨 Back to the hotel",
     "q": "Hotel Musse Ginza Meitetsu",
-    "t": "21:00",
+    "t": "21:30",
     "mins": 0,
-    "how": "Asakusa <b>Exit 1</b> → Ginza Line → <b>Ginza</b> (17 min). <b>Exit A3</b> → hotel 6 min.",
+    "how": "From Kanda Myojin walk 7 min to <b>Suehirocho</b> → Ginza Line toward 渋谷 → <b>Ginza</b> (~10 min, no change). <b>Exit A3</b> → hotel 6 min. (If you skip Kanda: Asakusa → Ginza direct, 17 min.)",
     "see": "",
     "tips": "",
     "ph": "",
