@@ -465,7 +465,7 @@ const DAYS=[
  },
  {
   "id": "f2",
-  "title": "Sat 2 Jan · Ueno museums, Hongo architecture, Nezu, Yanaka, Asakusa",
+  "title": "Sat 2 Jan · Ueno museums, Iwasaki mansion, Nezu, Yanaka, Asakusa",
   "intro": "Museums and architecture heading west from Ueno, Yanaka at sunset, Senso-ji lit up at night.",
   "stops": [
    {
@@ -613,7 +613,7 @@ const DAYS=[
     "kind": "spot",
     "name": "🏰 Kyu-Iwasaki-tei Gardens",
     "t": "14:00",
-    "mins": 50,
+    "mins": 60,
     "ph": "",
     "lat": 35.70996,
     "lng": 139.76965,
@@ -640,42 +640,11 @@ const DAYS=[
     ]
    },
    {
-    "k": "f2_utokyo",
-    "kind": "spot",
-    "name": "🎓 University of Tokyo, Hongo campus",
-    "t": "15:00",
-    "mins": 40,
-    "ph": "",
-    "lat": 35.71348,
-    "lng": 139.76224,
-    "how": "From Kyu-Iwasaki-tei walk ~10 min west and enter by the Tatsuoka Gate / Ikenohata Gate, then head to Yasuda Auditorium.",
-    "see": "Japan's top university: Yasuda Auditorium (1925), Gothic-style brick buildings by Yoshikazu Uchida, ginkgo avenue, and quiet Sanshiro Pond.",
-    "tips": "⚠️ New Year campus access not checked – outside areas are normally open to visitors; buildings are closed. The Red Gate (Akamon) is shut for repairs. Photos for personal use only (university rule).",
-    "ride": [],
-    "route": [
-     [
-      "Yasuda Auditorium",
-      10,
-      0
-     ],
-     [
-      "Ginkgo avenue to the Main Gate",
-      10,
-      0
-     ],
-     [
-      "Sanshiro Pond (Ikutoku-en)",
-      15,
-      0
-     ]
-    ]
-   },
-   {
     "name": "⛩️ Nezu Shrine – torii tunnel",
     "q": "Nezu Shrine",
-    "t": "15:45",
+    "t": "15:20",
     "mins": 40,
-    "how": "From the campus leave by the Yayoi / Nezu side, ~8 min walk to Nezu Shrine.",
+    "how": "From Kyu-Iwasaki-tei walk ~20 min north (Shinobazu-dori), or Chiyoda Line Yushima → <b>Nezu</b> (1 stop, ¥180 IC), Exit 1, then 5 min.",
     "see": "Enter by the bridge and two-storey gate on the south side. The <b>red torii tunnel</b> starts at the small Komagome Inari shrine on the west slope, 3 min inside.",
     "tips": "✅ Gates close 17:00.",
     "ph": "nezu",
@@ -688,11 +657,32 @@ const DAYS=[
     "k": "f2_4"
    },
    {
+    "k": "f2_hebi",
+    "kind": "spot",
+    "name": "🐍 Hebimichi – 'snake lane' street walk",
+    "t": "16:00",
+    "mins": 20,
+    "ph": "",
+    "lat": 35.72335,
+    "lng": 139.76485,
+    "how": "From Nezu Shrine walk ~5 min north-east to the start of the lane (near Nezu 2-chome).",
+    "see": "A narrow lane that winds like a snake along an old buried stream, between Nezu and Sendagi – small wooden houses, potted plants, tiny shops. One of old Tokyo's best street walks.",
+    "tips": "Free, always open – a street, not a venue. It comes out near Yanaka Ginza.",
+    "ride": [],
+    "route": [
+     [
+      "Walk the whole lane north (~600 m)",
+      15,
+      5
+     ]
+    ]
+   },
+   {
     "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
     "q": "Yuyake Dandan",
-    "t": "16:15",
-    "mins": 70,
-    "how": "From Nezu Shrine walk ~15 min north along Shinobazu-dori to Yanaka Ginza.",
+    "t": "16:20",
+    "mins": 65,
+    "how": "From the end of Hebimichi walk ~5 min east to Yanaka Ginza.",
     "see": "Old wooden streets, temples, cemetery – end at the sunset steps.",
     "tips": "Sunset ~16:40 – be at the Yuyake Dandan steps (top of Yanaka Ginza) by 16:30. Then walk through the cemetery at dusk to Tennoji, right by Nippori Station.",
     "ph": "yuyake",
