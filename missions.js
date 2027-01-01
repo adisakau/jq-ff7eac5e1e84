@@ -458,7 +458,8 @@ const DAYS=[
   "wxname": "Tokyo",
   "log": [
    "⛩️ Meiji Jingu and 🌳 Yoyogi Park in the morning.",
-   "😴 Back to the hotel to rest; skipped lunch. Omotesando moved to the afternoon."
+   "😴 Back to the hotel to rest; skipped lunch. Omotesando moved to the afternoon.",
+   "🍜 Dinner at <b>Kitchaan Harajuku</b> (soba / matcha), 1-17-5 Jingumae – near Harajuku, instead of the planned Shibuya places. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/M14KfvXqWV69CjpW7\" target=\"_blank\">map</a>"
   ]
  },
  {
