@@ -465,8 +465,8 @@ const DAYS=[
  },
  {
   "id": "f2",
-  "title": "Sat 2 Jan · Ueno, Nezu, Yanaka, Asakusa",
-  "intro": "Museum → temples → old town → Senso-ji lit up at night.",
+  "title": "Sat 2 Jan · Ueno museums, Hongo architecture, Nezu, Yanaka, Asakusa",
+  "intro": "Museums and architecture heading west from Ueno, Yanaka at sunset, Senso-ji lit up at night.",
   "stops": [
    {
     "k": "f2_bf",
@@ -514,9 +514,40 @@ const DAYS=[
     "k": "f2_0"
    },
    {
-    "name": "🍽 Early lunch 11:30 (Ueno)",
+    "k": "f2_nmwa",
+    "kind": "spot",
+    "name": "🏛️ National Museum of Western Art (Le Corbusier)",
+    "t": "11:40",
+    "mins": 60,
+    "ph": "",
+    "lat": 35.71536,
+    "lng": 139.77576,
+    "how": "From the TNM main gate walk ~8 min south through Ueno Park (past the fountain). It's right by JR Ueno Park Exit.",
+    "see": "Le Corbusier's only building in East Asia (1959), a UNESCO World Heritage site. Free forecourt with Rodin's <i>The Thinker</i> and <i>The Gates of Hell</i>. Opposite: <b>Tokyo Bunka Kaikan</b> (Kunio Maekawa, 1961) – look at the huge curved concrete roof edge.",
+    "tips": "✅ Reopens 2 Jan (museum official). Inside is optional – the building itself is the star: the 19th-century hall with its central column and skylight.",
+    "ride": [],
+    "route": [
+     [
+      "Forecourt – Rodin sculptures, pilotis (raised columns)",
+      10,
+      0
+     ],
+     [
+      "Inside: 19th-Century Hall – central column + triangle skylight (optional ticket)",
+      35,
+      0
+     ],
+     [
+      "Tokyo Bunka Kaikan facade, across the path",
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "🍽 Late lunch 12:45 (Ueno)",
     "q": "",
-    "t": "11:30",
+    "t": "12:45",
     "mins": 60,
     "how": "",
     "see": "",
@@ -578,45 +609,73 @@ const DAYS=[
     "k": "f2_1"
    },
    {
-    "name": "🌙 Kiyomizu Kannon-do",
-    "q": "Kiyomizu Kannon-do Ueno",
-    "t": "12:45",
-    "mins": 10,
-    "how": "Walk ~8 min inside Ueno Park.",
-    "see": "Red temple on a platform. Frame Bentendo through the round 'moon pine'.",
-    "tips": "✅ 9:00–17:00.",
-    "ph": "kiyomizu",
-    "lat": 35.71273,
-    "lng": 139.77353,
-    "r": 100,
+    "k": "f2_iwasaki",
     "kind": "spot",
-    "route": [],
+    "name": "🏰 Kyu-Iwasaki-tei Gardens",
+    "t": "14:00",
+    "mins": 50,
+    "ph": "",
+    "lat": 35.70996,
+    "lng": 139.76965,
+    "how": "Walk ~15 min south-west: down past Shinobazu Pond's east side, then up the slope on Muenzaka. Entrance on the south side.",
+    "see": "Mitsubishi family mansion (1896) by Josiah Conder – a Western-style wooden house joined to a Japanese house. New Year flower displays inside on 2–3 Jan.",
+    "tips": "✅ Open 2 Jan 9:00–17:00 (Tokyo Park official). Take shoes off in the Japanese wing.",
     "ride": [],
-    "k": "f2_2"
+    "route": [
+     [
+      "Western house – Jacobean woodwork, verandas",
+      20,
+      0
+     ],
+     [
+      "Japanese hall wing – tatami rooms",
+      15,
+      1
+     ],
+     [
+      "Billiard room – Swiss-chalet style",
+      5,
+      1
+     ]
+    ]
    },
    {
-    "name": "🪷 Shinobazu Bentendo",
-    "q": "Shinobazu Pond Bentendo",
-    "t": "13:00",
-    "mins": 15,
-    "how": "Down the steps, 4 min.",
-    "see": "Octagonal hall on the pond island.",
-    "tips": "✅ 9:00–17:00.",
-    "ph": "benten",
-    "lat": 35.71214,
-    "lng": 139.77115,
-    "r": 150,
+    "k": "f2_utokyo",
     "kind": "spot",
-    "route": [],
+    "name": "🎓 University of Tokyo, Hongo campus",
+    "t": "15:00",
+    "mins": 40,
+    "ph": "",
+    "lat": 35.71348,
+    "lng": 139.76224,
+    "how": "From Kyu-Iwasaki-tei walk ~10 min west and enter by the Tatsuoka Gate / Ikenohata Gate, then head to Yasuda Auditorium.",
+    "see": "Japan's top university: Yasuda Auditorium (1925), Gothic-style brick buildings by Yoshikazu Uchida, ginkgo avenue, and quiet Sanshiro Pond.",
+    "tips": "⚠️ New Year campus access not checked – outside areas are normally open to visitors; buildings are closed. The Red Gate (Akamon) is shut for repairs. Photos for personal use only (university rule).",
     "ride": [],
-    "k": "f2_3"
+    "route": [
+     [
+      "Yasuda Auditorium",
+      10,
+      0
+     ],
+     [
+      "Ginkgo avenue to the Main Gate",
+      10,
+      0
+     ],
+     [
+      "Sanshiro Pond (Ikutoku-en)",
+      15,
+      0
+     ]
+    ]
    },
    {
     "name": "⛩️ Nezu Shrine – torii tunnel",
     "q": "Nezu Shrine",
-    "t": "13:30",
+    "t": "15:45",
     "mins": 40,
-    "how": "Walk ~15 min west.",
+    "how": "From the campus leave by the Yayoi / Nezu side, ~8 min walk to Nezu Shrine.",
     "see": "Enter by the bridge and two-storey gate on the south side. The <b>red torii tunnel</b> starts at the small Komagome Inari shrine on the west slope, 3 min inside.",
     "tips": "✅ Gates close 17:00.",
     "ph": "nezu",
@@ -631,27 +690,17 @@ const DAYS=[
    {
     "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
     "q": "Yuyake Dandan",
-    "t": "14:45",
-    "mins": 110,
-    "how": "Walk ~12 min north into Yanaka.",
+    "t": "16:15",
+    "mins": 70,
+    "how": "From Nezu Shrine walk ~15 min north along Shinobazu-dori to Yanaka Ginza.",
     "see": "Old wooden streets, temples, cemetery – end at the sunset steps.",
-    "tips": "Sunset ~16:40.",
+    "tips": "Sunset ~16:40 – be at the Yuyake Dandan steps (top of Yanaka Ginza) by 16:30. Then walk through the cemetery at dusk to Tennoji, right by Nippori Station.",
     "ph": "yuyake",
     "lat": 35.72765,
     "lng": 139.76717,
     "r": 300,
     "kind": "spot",
     "route": [
-     [
-      "Yanaka Cemetery – quiet 19th-century cemetery",
-      20,
-      4
-     ],
-     [
-      "Tennoji temple – big bronze Buddha",
-      10,
-      10
-     ],
      [
       "Yanaka Ginza – retro shopping street (some shops closed)",
       30,
@@ -661,6 +710,16 @@ const DAYS=[
       "Yuyake Dandan steps – watch the sunset down the street",
       15,
       0
+     ],
+     [
+      "Yanaka Cemetery – quiet 19th-century cemetery",
+      20,
+      4
+     ],
+     [
+      "Tennoji temple – big bronze Buddha",
+      10,
+      10
      ]
     ],
     "ride": [],
@@ -669,7 +728,7 @@ const DAYS=[
    {
     "name": "🚇 Nippori → Asakusa",
     "q": "Nippori Station",
-    "t": "16:55",
+    "t": "17:25",
     "mins": 20,
     "how": "Walk 5 min to JR <b>Nippori, West Exit</b> → Yamanote Line to <b>Ueno</b> (2 stops) → Ginza Line to <b>Asakusa</b> (6 min). <b>Exit 1</b> → Kaminarimon gate 1 min.",
     "see": "",
@@ -688,7 +747,7 @@ const DAYS=[
    {
     "name": "🏮 Senso-ji lit up",
     "q": "Senso-ji",
-    "t": "17:30",
+    "t": "17:55",
     "mins": 75,
     "how": "From Asakusa Exit 1, 1 min.",
     "see": "Tokyo's oldest temple, lit after dark.",
@@ -731,7 +790,7 @@ const DAYS=[
    {
     "name": "🌉 Azumabashi – Skytree view",
     "q": "Azumabashi Bridge",
-    "t": "19:00",
+    "t": "19:10",
     "mins": 10,
     "how": "Walk ~8 min to the river.",
     "see": "Red bridge, Skytree lit up, and the gold 'flame' building.",
