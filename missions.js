@@ -863,11 +863,26 @@ const DAYS=[
     "k": "f3_0"
    },
    {
+    "k": "f3_bf",
+    "kind": "spot",
+    "name": "🍳 Hotel breakfast",
+    "t": "08:35",
+    "mins": 60,
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "how": "Daimon <b>Exit A6</b> → Toei Asakusa Line toward 押上 (Oshiage) → <b>Higashi-ginza</b> (2 stops, ¥180 IC) → <b>Exit A1</b> → 6 min walk to the hotel.",
+    "see": "Breakfast at Hotel Musse Ginza Meitetsu (already paid).",
+    "tips": "⚠️ Check the breakfast hours at the front desk (last entry time).",
+    "ride": [],
+    "route": []
+   },
+   {
     "name": "🧊 Ginza architecture walk",
     "q": "Maison Hermes Ginza",
-    "t": "09:00",
+    "t": "09:45",
     "mins": 105,
-    "how": "From Daimon <b>Exit A6</b>, Toei Asakusa Line toward 押上 (Oshiage) → <b>Higashi-ginza</b> (2 stops, ¥180 IC). <b>Exit 3</b> comes out right at Kabukiza.",
+    "how": "From the hotel walk ~4 min to Kabukiza (next to Higashi-ginza Exit 3).",
     "see": "",
     "tips": "Early Sunday Ginza = empty streets for photos; shops open ~10:30–11:00. ✅ Maison Hermès reopens 3 Jan 11:00–19:00 – the free Le Forum gallery (8F, lift on the Sony-dori side) has Ann Veronica Janssens' light-and-mist show until 11 Jan. Reach Hermès at 11:00.",
     "ph": "hermes",
