@@ -202,11 +202,11 @@ const DAYS=[
    {
     "name": "🏛️ Omotesando architecture walk",
     "q": "Omokado Tokyu Plaza Omotesando",
-    "t": "10:30",
-    "mins": 150,
-    "how": "From Yoyogi Park Harajuku Gate walk 7 min to the Jingumae crossing.",
+    "t": "14:30",
+    "mins": 105,
+    "how": "From the hotel walk 6 min to Ginza <b>Exit A3</b> → Ginza Line toward 渋谷 (Shibuya) → <b>Omotesando</b> (13 min, no change, ¥180 IC). <b>Exit A5</b> → Prada is 3 min down Miyuki-dori.",
     "see": "Seven famous buildings in walking order (shops may be closed – it's the buildings that matter).",
-    "tips": "",
+    "tips": "Walk from Prada back to Omotesando crossing, then up the avenue towards Harajuku – ends at the Jingumae crossing (~16:15). Shops mostly closed today – it's about the buildings.",
     "ph": "omotesando",
     "lat": 35.66721,
     "lng": 139.7089,
@@ -214,24 +214,14 @@ const DAYS=[
     "kind": "spot",
     "route": [
      [
-      "Omokado (Tokyu Plaza Omotesando) – mirrored kaleidoscope entrance",
-      15,
-      2
-     ],
-     [
-      "Harakado (Tokyu Plaza Harajuku, 2024) – facade; rooftop probably closed 1 Jan",
+      "Prada Aoyama – glass 'diamond' (turn left into Miyuki-dori)",
       10,
-      4
+      0
      ],
      [
       "Dior – SANAA layered-glass box",
       5,
       2
-     ],
-     [
-      "Omotesando Hills – Tadao Ando, long low facade",
-      15,
-      1
      ],
      [
       "Louis Vuitton – stacked-trunk facade",
@@ -244,20 +234,30 @@ const DAYS=[
       8
      ],
      [
-      "Prada Aoyama – glass 'diamond' (turn left into Miyuki-dori)",
+      "Omotesando Hills – Tadao Ando, long low facade",
+      15,
+      1
+     ],
+     [
+      "Harakado (Tokyu Plaza Harajuku, 2024) – facade; rooftop probably closed 1 Jan",
       10,
-      0
+      4
+     ],
+     [
+      "Omokado (Tokyu Plaza Omotesando) – mirrored kaleidoscope entrance",
+      15,
+      2
      ]
     ],
     "ride": [],
     "k": "f1_2"
    },
    {
-    "name": "🍽 Lunch 13:30 (Harajuku / Omotesando)",
+    "name": "☕ Snack break (optional – lunch skipped)",
     "q": "",
-    "t": "13:30",
-    "mins": 60,
-    "how": "",
+    "t": "16:15",
+    "mins": 30,
+    "how": "Near the Jingumae crossing, if you're hungry before dinner.",
     "see": "",
     "tips": "",
     "ph": "",
@@ -319,11 +319,11 @@ const DAYS=[
    {
     "name": "🚦 Shibuya Crossing",
     "q": "Shibuya Scramble Crossing",
-    "t": "15:30",
+    "t": "16:45",
     "mins": 60,
-    "how": "Walk 5 min to Omotesando station → Ginza Line → <b>Shibuya</b> (3 min). Follow signs to the <b>Hachiko Exit</b>.",
+    "how": "From the Jingumae crossing: Meiji-jingumae station → Fukutoshin Line toward 渋谷 (Shibuya) → <b>Shibuya</b> (1 stop, ¥180 IC), follow <b>ハチ公口 Hachiko Exit</b> signs. Or walk ~15 min down Cat Street.",
     "see": "The famous scramble.",
-    "tips": "Most viewing buildings are closed on 1 Jan.",
+    "tips": "🌆 Sunset ~16:38 – you arrive at dusk as the screens light up. Best time for the crossing.",
     "ph": "shibuyacross",
     "lat": 35.6595,
     "lng": 139.7005,
@@ -346,15 +346,13 @@ const DAYS=[
       0
      ]
     ],
-    "ride": [
-     "T3"
-    ],
+    "ride": [],
     "k": "f1_4"
    },
    {
-    "name": "🍽 Dinner 17:00 (Shibuya)",
+    "name": "🍽 Dinner 17:30 (Shibuya)",
     "q": "",
-    "t": "17:00",
+    "t": "17:30",
     "mins": 60,
     "how": "",
     "see": "",
@@ -418,7 +416,7 @@ const DAYS=[
    {
     "name": "🏨 Back to the hotel",
     "q": "Hotel Musse Ginza Meitetsu",
-    "t": "18:30",
+    "t": "19:00",
     "mins": 0,
     "how": "Ginza Line <b>Shibuya → Ginza</b> (17 min, no change). <b>Exit A3</b> → south on Showa-dori → right into Hanatsubaki-dori (6 min).",
     "see": "",
@@ -437,11 +435,11 @@ const DAYS=[
    {
     "name": "🛕 Tsukiji Hongwanji (missed on 31 Dec)",
     "q": "Tsukiji Hongwanji",
-    "t": "~19:15 (optional)",
+    "t": "~19:30 (optional)",
     "mins": 25,
     "how": "After dinner, back at Ginza (Exit A3), walk ~10 min east past the hotel: along Hanatsubaki-dori, cross Showa-dori, keep going east to Shin-Ohashi-dori. The main gate faces that road.",
     "see": "Indian-style Buddhist temple from 1934 by architect Chuta Ito – stone domes, animal carvings on the stairs, and a pipe organ inside the main hall.",
-    "tips": "⚠️ Grounds usually open until 21:00; the main hall closes 16:00, so tonight it's an outside view of the lit facade. If you're tired, do it on 4 Jan morning instead.",
+    "tips": "If you're tired, skip it – it's also planned for 4 Jan morning (main hall open then).",
     "ph": "tsukijihongwanji",
     "lat": 35.6666,
     "lng": 139.77213,
@@ -457,7 +455,11 @@ const DAYS=[
    139.7
   ],
   "date": "2027-01-01",
-  "wxname": "Tokyo"
+  "wxname": "Tokyo",
+  "log": [
+   "⛩️ Meiji Jingu and 🌳 Yoyogi Park in the morning.",
+   "😴 Back to the hotel to rest; skipped lunch. Omotesando moved to the afternoon."
+  ]
  },
  {
   "id": "f2",
