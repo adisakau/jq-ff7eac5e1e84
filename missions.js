@@ -465,6 +465,21 @@ const DAYS=[
   "intro": "Museum → temples → old town → Senso-ji lit up at night.",
   "stops": [
    {
+    "k": "f2_bf",
+    "kind": "spot",
+    "name": "🍳 Hotel breakfast",
+    "t": "08:15",
+    "mins": 45,
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "how": "At Hotel Musse Ginza Meitetsu (already paid).",
+    "see": "",
+    "tips": "✅ 7:00–11:00. Leave the hotel by ~9:05 to reach the museum at 9:30 opening.",
+    "ride": [],
+    "route": []
+   },
+   {
     "name": "🏯 Tokyo National Museum",
     "q": "Tokyo National Museum",
     "t": "09:30",
@@ -1170,6 +1185,21 @@ const DAYS=[
   "title": "Mon 4 Jan · Hamarikyu → Kawaguchiko",
   "intro": "Garden, bus to Fuji, kimono art museum, Fuji at sunset. Fuji Lake Hotel 4–6 Jan (dinner + breakfast).",
   "stops": [
+   {
+    "k": "f4_bf",
+    "kind": "spot",
+    "name": "🍳 Hotel breakfast",
+    "t": "07:15",
+    "mins": 45,
+    "ph": "",
+    "lat": 35.66787,
+    "lng": 139.76356,
+    "how": "At Hotel Musse Ginza Meitetsu (already paid).",
+    "see": "",
+    "tips": "✅ 7:00–11:00. Eat early today – the bus leaves 11:10. Pack first so you can check out straight after.",
+    "ride": [],
+    "route": []
+   },
    {
     "name": "🛕 Tsukiji Hongwanji (missed on 31 Dec)",
     "q": "Tsukiji Hongwanji",
