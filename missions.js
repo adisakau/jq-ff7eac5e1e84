@@ -829,7 +829,7 @@ const DAYS=[
     "mins": 60,
     "how": "Walk to Higashi-ginza <b>Exit A1</b> (6 min) → Toei Asakusa Line → <b>Daimon</b> (2 stops). <b>Exit A6</b> → 2 min to the Daimon gate.",
     "see": "Big temple with Tokyo Tower right behind.",
-    "tips": "🌅 Sunrise 6:51 – soft golden light on Tokyo Tower behind the gate, almost nobody there. ⚠️ Early grounds hours not checked for New Year (usually open from early morning). Tokugawa mausoleum (10:00) is skipped.",
+    "tips": "🌅 Sunrise 6:51 – soft golden light on Tokyo Tower, almost nobody there. ✅ Main hall open 6:00–17:30 from 2 Jan (Zojoji official). ⚠️ The big Sangedatsumon gate is under renovation and closed to walk through until 3 Jan 17:00 – use the side entrances. Tokugawa mausoleum (10:00) skipped.",
     "ph": "zojoji",
     "lat": 35.65748,
     "lng": 139.74838,
@@ -869,7 +869,7 @@ const DAYS=[
     "mins": 105,
     "how": "From Daimon <b>Exit A6</b>, Toei Asakusa Line toward 押上 (Oshiage) → <b>Higashi-ginza</b> (2 stops, ¥180 IC). <b>Exit 3</b> comes out right at Kabukiza.",
     "see": "",
-    "tips": "Early Sunday Ginza = empty streets for photos. Shops open ~11:00, so most are facades only. ⚠️ GINZA SIX rooftop and Hermès Le Forum (usually 11:00) hours not checked for 3 Jan – end at Hermès around 11:00 to peek inside.",
+    "tips": "Early Sunday Ginza = empty streets for photos; shops open ~10:30–11:00. ✅ Maison Hermès reopens 3 Jan 11:00–19:00 – the free Le Forum gallery (8F, lift on the Sony-dori side) has Ann Veronica Janssens' light-and-mist show until 11 Jan. Reach Hermès at 11:00.",
     "ph": "hermes",
     "lat": 35.67196,
     "lng": 139.76339,
@@ -877,12 +877,12 @@ const DAYS=[
     "kind": "spot",
     "route": [
      [
-      "Kabukiza – theatre facade; free 5F rooftop garden ⚠️",
+      "Kabukiza – theatre facade (rooftop garden only opens 10:30, skip it)",
       15,
       7
      ],
      [
-      "GINZA SIX rooftop garden 13F – any lift to 13F",
+      "GINZA SIX rooftop garden 13F – open 7:00–23:00 ✅ (part is a skating rink)",
       15,
       0
      ],
@@ -903,7 +903,7 @@ const DAYS=[
    {
     "name": "🏙️ KITTE garden – Tokyo Station view",
     "q": "KITTE Marunouchi",
-    "t": "11:15",
+    "t": "11:30",
     "mins": 30,
     "how": "From Maison Hermès walk ~12 min north along Sotobori-dori (past Yurakucho). Enter KITTE 1F → lift to 6F.",
     "see": "Garden looking straight down on the red-brick <b>Tokyo Station</b>. Sunset ~16:40, then the station lights come on.",
@@ -920,7 +920,7 @@ const DAYS=[
    {
     "name": "🌉 Tokyo Station → Nijubashi → Forum",
     "q": "Nijubashi Bridge Imperial Palace",
-    "t": "11:45",
+    "t": "12:00",
     "mins": 60,
     "how": "From KITTE walk 3 min to Marunouchi Ekimae Plaza, then straight down Gyoko-dori to the palace (10 min), then south ~15 min to Tokyo International Forum.",
     "see": "",
@@ -1021,7 +1021,7 @@ const DAYS=[
     "mins": 105,
     "how": "Before 15:45: free wander – Maman spider (66 Plaza), Mohri Garden, Keyakizaka street. Then Museum Cone 2F → ticket gate 3F → lift to 52F. Buy the <b>Tokyo City View</b> ticket (Mori Art Museum skipped).",
     "see": "Exhibition: <b>Mariko Mori</b> (to 28 Mar 2027). One ticket covers both floors.",
-    "tips": "🌇 Sunset ~16:40. Stay until ~17:30 for the night lights. ✅ Open 10:00–22:00 on 3 Jan. Sunday sunset is busy – buy a timed ticket online if offered.",
+    "tips": "🌇 Sunset ~16:40. Stay until ~17:30 for the night lights. ✅ 3 Jan 10:00–22:00 (last entry 21:30). Tickets are timed (日時指定) – buy online for ~15:45; a Mori Art Museum + City View set also exists if you change your mind.",
     "ph": "mori",
     "lat": 35.66029,
     "lng": 139.72958,
