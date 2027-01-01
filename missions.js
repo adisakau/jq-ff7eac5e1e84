@@ -873,7 +873,7 @@ const DAYS=[
     "lng": 139.76356,
     "how": "Daimon <b>Exit A6</b> → Toei Asakusa Line toward 押上 (Oshiage) → <b>Higashi-ginza</b> (2 stops, ¥180 IC) → <b>Exit A1</b> → 6 min walk to the hotel.",
     "see": "Breakfast at Hotel Musse Ginza Meitetsu (already paid).",
-    "tips": "⚠️ Check the breakfast hours at the front desk (last entry time).",
+    "tips": "✅ Breakfast 7:00–11:00 – no rush.",
     "ride": [],
     "route": []
    },
