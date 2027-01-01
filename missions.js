@@ -1,4 +1,4 @@
-// Japan trip itinerary v8 (1 Jan 2027): live weather + Tsukiji Hongwanji rescheduled. Stop 'k' keys keep saved progress.
+// Japan trip itinerary v9 (1 Jan 2027): live weather + Tsukiji Hongwanji rescheduled. Stop 'k' keys keep saved progress.
 const DAYS=[
  {
   "id": "f0",
@@ -819,17 +819,17 @@ const DAYS=[
  },
  {
   "id": "f3",
-  "title": "Sun 3 Jan · Zojoji, Roppongi, Ginza, Marunouchi",
-  "intro": "Temple + Tokyo Tower, art + city view, Ginza architecture, sunset over Tokyo Station.",
+  "title": "Sun 3 Jan · Zojoji sunrise, Ginza, Marunouchi, Roppongi sunset",
+  "intro": "Golden-light temple, quiet Ginza, Tokyo Station, then Tokyo City View at sunset. One direction all day.",
   "stops": [
    {
     "name": "🗼 Zojoji + Tokyo Tower",
     "q": "Zojoji Temple",
-    "t": "09:00",
+    "t": "07:15",
     "mins": 60,
     "how": "Walk to Higashi-ginza <b>Exit A1</b> (6 min) → Toei Asakusa Line → <b>Daimon</b> (2 stops). <b>Exit A6</b> → 2 min to the Daimon gate.",
     "see": "Big temple with Tokyo Tower right behind.",
-    "tips": "✅ Main hall 6:00–17:30. Sangedatsumon walk-through closed until 17:00 – use the side entrances.",
+    "tips": "🌅 Sunrise 6:51 – soft golden light on Tokyo Tower behind the gate, almost nobody there. ⚠️ Early grounds hours not checked for New Year (usually open from early morning). Tokugawa mausoleum (10:00) is skipped.",
     "ph": "zojoji",
     "lat": 35.65748,
     "lng": 139.74838,
@@ -855,11 +855,6 @@ const DAYS=[
       "Sentai Jizo – rows of small statues with pinwheels",
       8,
       3
-     ],
-     [
-      "Tokugawa mausoleum (opens 10:00, 1–5 Jan)",
-      15,
-      0
      ]
     ],
     "ride": [
@@ -868,61 +863,99 @@ const DAYS=[
     "k": "f3_0"
    },
    {
-    "name": "🎨 Roppongi Hills: City View + Mori Art Museum",
-    "q": "Mori Art Museum",
-    "t": "10:30",
-    "mins": 165,
-    "how": "Walk 14 min to <b>Akabanebashi</b> → Toei Oedo Line → <b>Roppongi</b> (1 stop). <b>Exit 3</b> → 6 min to Roppongi Hills.",
-    "see": "Exhibition: <b>Mariko Mori</b> (to 28 Mar 2027). One ticket covers both floors.",
-    "tips": "✅ 10:00–22:00. Buy a timed ticket online.",
-    "ph": "mori",
-    "lat": 35.66029,
-    "lng": 139.72958,
-    "r": 250,
+    "name": "🧊 Ginza architecture walk",
+    "q": "Maison Hermes Ginza",
+    "t": "09:00",
+    "mins": 105,
+    "how": "From Daimon <b>Exit A6</b>, Toei Asakusa Line toward 押上 (Oshiage) → <b>Higashi-ginza</b> (2 stops, ¥180 IC). <b>Exit 3</b> comes out right at Kabukiza.",
+    "see": "",
+    "tips": "Early Sunday Ginza = empty streets for photos. Shops open ~11:00, so most are facades only. ⚠️ GINZA SIX rooftop and Hermès Le Forum (usually 11:00) hours not checked for 3 Jan – end at Hermès around 11:00 to peek inside.",
+    "ph": "hermes",
+    "lat": 35.67196,
+    "lng": 139.76339,
+    "r": 300,
     "kind": "spot",
     "route": [
      [
-      "Museum Cone (2F) → ticket gate 3F → lift",
+      "Kabukiza – theatre facade; free 5F rooftop garden ⚠️",
+      15,
+      7
+     ],
+     [
+      "GINZA SIX rooftop garden 13F – any lift to 13F",
+      15,
+      0
+     ],
+     [
+      "Wako clock tower, Ginza 4-chome crossing",
       5,
-      0
+      7
      ],
      [
-      "Tokyo City View 52F – 360° view, Tokyo Tower",
-      35,
-      0
-     ],
-     [
-      "Mori Art Museum 53F – Mariko Mori",
-      60,
+      "Maison Hermès – glass-block building; free Le Forum gallery 8F",
+      20,
       5
-     ],
+     ]
+    ],
+    "ride": [],
+    "k": "f3_3"
+   },
+   {
+    "name": "🏙️ KITTE garden – Tokyo Station view",
+    "q": "KITTE Marunouchi",
+    "t": "11:15",
+    "mins": 30,
+    "how": "From Maison Hermès walk ~12 min north along Sotobori-dori (past Yurakucho). Enter KITTE 1F → lift to 6F.",
+    "see": "Garden looking straight down on the red-brick <b>Tokyo Station</b>. Sunset ~16:40, then the station lights come on.",
+    "tips": "✅ 3 Jan open 11:00–20:00 (KITTE official notice). Free. May close in bad weather.",
+    "ph": "kitte",
+    "lat": 35.67986,
+    "lng": 139.76478,
+    "r": 100,
+    "kind": "spot",
+    "route": [],
+    "ride": [],
+    "k": "f3_4"
+   },
+   {
+    "name": "🌉 Tokyo Station → Nijubashi → Forum",
+    "q": "Nijubashi Bridge Imperial Palace",
+    "t": "11:45",
+    "mins": 60,
+    "how": "From KITTE walk 3 min to Marunouchi Ekimae Plaza, then straight down Gyoko-dori to the palace (10 min), then south ~15 min to Tokyo International Forum.",
+    "see": "",
+    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily.",
+    "ph": "nijubashi",
+    "lat": 35.68022,
+    "lng": 139.7536,
+    "r": 300,
+    "kind": "spot",
+    "route": [
      [
-      "Maman – giant spider sculpture, 66 Plaza",
-      5,
-      3
-     ],
-     [
-      "Mohri Garden – Japanese pond garden",
+      "Marunouchi Ekimae Plaza – lit red-brick station",
       10,
-      4
+      15
      ],
      [
-      "Keyakizaka street – Tokyo Tower view",
-      8,
+      "Nijubashi bridge from the palace plaza",
+      10,
+      15
+     ],
+     [
+      "Tokyo International Forum glass hall – enter Yurakucho side, look up",
+      15,
       0
      ]
     ],
-    "ride": [
-     "T9"
-    ],
-    "k": "f3_1"
+    "ride": [],
+    "k": "f3_5"
    },
    {
-    "name": "🍽 Lunch 13:15 (Roppongi Hills)",
+    "name": "🍽 Lunch 13:30 (Roppongi Hills)",
     "q": "",
-    "t": "13:15",
+    "t": "13:30",
     "mins": 60,
-    "how": "",
+    "how": "From the Forum walk 4 min to <b>Hibiya</b> Station → Hibiya Line (日比谷線) toward 中目黒 Naka-meguro → <b>Roppongi</b> (4 stops, ~8 min, ¥180 IC). <b>Exit 1C</b> → straight into Roppongi Hills.",
     "see": "",
     "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are on the open list.",
     "ph": "",
@@ -982,101 +1015,54 @@ const DAYS=[
     "k": "f3_2"
    },
    {
-    "name": "🧊 Ginza architecture walk",
-    "q": "Maison Hermes Ginza",
-    "t": "14:30",
+    "name": "🌇 Tokyo City View – sunset",
+    "q": "Mori Art Museum",
+    "t": "15:45",
     "mins": 105,
-    "how": "Walk to Roppongi <b>Exit 1C</b> → Hibiya Line → <b>Ginza</b> (8 min). <b>Exit B7</b> → straight into Maison Hermès.",
-    "see": "",
-    "tips": "✅ Hermès 11:00–19:00; GINZA SIX garden 7:00–23:00.",
-    "ph": "hermes",
-    "lat": 35.67196,
-    "lng": 139.76339,
-    "r": 300,
+    "how": "Before 15:45: free wander – Maman spider (66 Plaza), Mohri Garden, Keyakizaka street. Then Museum Cone 2F → ticket gate 3F → lift to 52F. Buy the <b>Tokyo City View</b> ticket (Mori Art Museum skipped).",
+    "see": "Exhibition: <b>Mariko Mori</b> (to 28 Mar 2027). One ticket covers both floors.",
+    "tips": "🌇 Sunset ~16:40. Stay until ~17:30 for the night lights. ✅ Open 10:00–22:00 on 3 Jan. Sunday sunset is busy – buy a timed ticket online if offered.",
+    "ph": "mori",
+    "lat": 35.66029,
+    "lng": 139.72958,
+    "r": 250,
     "kind": "spot",
     "route": [
      [
-      "Maison Hermès – glass-block building; free Le Forum gallery 8F",
-      20,
-      5
-     ],
-     [
-      "Wako clock tower, Ginza 4-chome crossing",
+      "Maman – giant spider sculpture, 66 Plaza",
       5,
-      7
+      3
      ],
      [
-      "Kabukiza – theatre facade; free 5F rooftop garden ⚠️",
-      15,
-      7
+      "Mohri Garden – Japanese pond garden",
+      10,
+      4
      ],
      [
-      "GINZA SIX rooftop garden 13F – any lift to 13F",
-      15,
+      "Keyakizaka street – Tokyo Tower view",
+      8,
       0
-     ]
-    ],
-    "ride": [
-     "T10"
-    ],
-    "k": "f3_3"
-   },
-   {
-    "name": "🌇 KITTE garden – sunset",
-    "q": "KITTE Marunouchi",
-    "t": "16:20",
-    "mins": 30,
-    "how": "Walk ~15 min north (via Yurakucho). Enter KITTE 1F → lift to 6F.",
-    "see": "Garden looking straight down on the red-brick <b>Tokyo Station</b>. Sunset ~16:40, then the station lights come on.",
-    "tips": "✅ 11:00–20:00.",
-    "ph": "kitte",
-    "lat": 35.67986,
-    "lng": 139.76478,
-    "r": 100,
-    "kind": "spot",
-    "route": [],
-    "ride": [],
-    "k": "f3_4"
-   },
-   {
-    "name": "🌉 Tokyo Station → Nijubashi → Forum",
-    "q": "Nijubashi Bridge Imperial Palace",
-    "t": "17:00",
-    "mins": 60,
-    "how": "From KITTE walk 3 min to Marunouchi Ekimae Plaza.",
-    "see": "",
-    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily.",
-    "ph": "nijubashi",
-    "lat": 35.68022,
-    "lng": 139.7536,
-    "r": 300,
-    "kind": "spot",
-    "route": [
-     [
-      "Marunouchi Ekimae Plaza – lit red-brick station",
-      10,
-      15
      ],
      [
-      "Nijubashi bridge from the palace plaza",
-      10,
-      15
+      "Museum Cone (2F) → ticket gate 3F → lift",
+      5,
+      0
      ],
      [
-      "Tokyo International Forum glass hall – enter Yurakucho side, look up",
-      15,
+      "Tokyo City View 52F – 360° view, Tokyo Tower",
+      35,
       0
      ]
     ],
     "ride": [],
-    "k": "f3_5"
+    "k": "f3_1"
    },
    {
-    "name": "🍽 Dinner 19:30 (Yurakucho / Ginza)",
+    "name": "🍽 Dinner 18:30 (Ginza)",
     "q": "",
-    "t": "19:30",
+    "t": "18:30",
     "mins": 60,
-    "how": "",
+    "how": "Hibiya Line Roppongi → <b>Ginza</b> (direct, ~10 min). Two options (Uosho Ginpei, Hikariya) are in KITTE – stay on to <b>Hibiya</b> and walk 10 min instead.",
     "see": "",
     "tips": "Tired? Rest at the hotel first – it's 10 min away.",
     "ph": "",
@@ -1132,7 +1118,9 @@ const DAYS=[
       "pick": false
      }
     ],
-    "ride": [],
+    "ride": [
+     "T10"
+    ],
     "k": "f3_6"
    },
    {
@@ -1140,7 +1128,7 @@ const DAYS=[
     "q": "Hotel Musse Ginza Meitetsu",
     "t": "21:00",
     "mins": 0,
-    "how": "Walk ~10 min, or Marunouchi Line Tokyo → <b>Ginza Exit A3</b>.",
+    "how": "Walk ~10 min from Ginza, or from KITTE: Marunouchi Line Tokyo → <b>Ginza Exit A3</b>.",
     "see": "",
     "tips": "",
     "ph": "",
