@@ -1341,7 +1341,7 @@ const RIDES={
 "Singles for your plan: 4 Jan Red Line station→Itchiku ¥440, Itchiku→Oishi about ¥130, Oishi→station ¥570 = about ¥1,140. 5 Jan Red Line to the ropeway (stop 9) and back ¥180×2 = ¥360, Green Line Nenba return ¥810×2 = ¥1,620. Total singles about ¥3,120.",
 "2-Day Pass ¥2,000 saves about ¥1,100 and removes the exact-change problem.",
 "1-Day Passes only: 4 Jan ¥1,500 is worse than ¥1,140 of singles (lose ¥360); 5 Jan ¥1,500 is better than ¥1,980 of singles (save ¥480). Mix = ¥2,640 — still ¥640 more than the 2-Day Pass.",
-"Verdict: buy the 2-Day Pass at the station window on arrival (4 Jan) — valid 4–5 Jan, covers every sightseeing bus in this plan.",
+"Verdict (updated 1 Jan): you have Suica money left over that can't be refunded, so SKIP the pass and tap Suica on every bus (~¥3,100 each over 2 days). The pass only makes sense if your Suica runs low.",
 "Also sold: 河口湖周遊パス ¥3,300 (adult, 2 days) = 2-Day Pass + ropeway round trip + one lake boat ride. Ropeway ¥1,200 + boat ~¥1,000 + pass ¥2,000 = ¥4,200 of value; worth it only if you actually take the boat.",
 "The ropeway's Fujikyu Rail & Rope Coupon ¥2,700 (2 days, ropeway round trip + unlimited Fujikyu Railway) is online-only — not worth it for one ¥310 train ride."
 ],

@@ -1485,7 +1485,7 @@ const DAYS=[
     "q": "Itchiku Kubota Art Museum",
     "t": "14:45",
     "mins": 75,
-    "how": "Buy the <b>2-Day bus pass (¥2,000)</b> at the bus window in Kawaguchiko Station – covers all Red/Green line rides 4–5 Jan. Then <b>Red Line</b> from <b>stop 1</b> → stop 17 'Kubota Itchiku Bijutsukan' (21 min) → 3 min walk.",
+    "how": "<b>Pay each bus ride with Suica</b> (tap on at the middle door, tap off at the front) – uses up your leftover Suica money instead of buying the ¥2,000 pass with cash. Station → Itchiku Kubota ¥440. Then <b>Red Line</b> from <b>stop 1</b> → stop 17 'Kubota Itchiku Bijutsukan' (21 min) → 3 min walk.",
     "see": "Kimono painted like landscapes, in stone buildings with a forest garden.",
     "tips": "✅ Open Mon 4 Jan, last entry 16:00 (closed Tue).",
     "ph": "kubota",
