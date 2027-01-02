@@ -815,7 +815,7 @@ const DAYS=[
     "mins": 60,
     "how": "From KITTE walk to Marunouchi Ekimae Plaza, then straight down Gyoko-dori to the palace (10 min), then south ~15 min to Tokyo International Forum.",
     "see": "",
-    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily. Leave the Forum by ~12:30.",
+    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily. Leave the Forum by ~12:30. ⚠️ Forum glass hall New Year access not confirmed – the outside and plaza are always open.",
     "ph": "nijubashi",
     "lat": 35.68022,
     "lng": 139.7536,
@@ -1042,8 +1042,8 @@ const DAYS=[
       "cat": "1 Popular",
       "name": "Sobamae Yamato (Tower Plaza 3F)",
       "food": "Hand-made soba + small dishes, bonsai interior",
-      "lab": "⚪ pork-free dishes",
-      "st": "⚠️ 3 Jan hours not checked",
+      "lab": "⚪ pork-free dishes – 🚫 avoid 豚しゃぶ (pork shabu) and こってりつけそば",
+      "st": "⚠️ usual dinner 17:30–23:00 (food LO 21:30); building says restaurants to 21:00 on 3 Jan",
       "q": "蕎麦前 山都 麻布台ヒルズ",
       "pick": true
      },
@@ -1061,7 +1061,7 @@ const DAYS=[
       "name": "Tendon Ginza Itsuki (back in Ginza)",
       "food": "Tempura rice bowl – if Azabudai is full",
       "lab": "🟢 halal-certified (no pork/alcohol)",
-      "st": "⚠️ usually to 22:00 · Hibiya Line → Ginza",
+      "st": "✅ open over New Year (operator notice) · usually 11:00–22:00, LO 21:30",
       "q": "天丼専門 銀座いつき",
       "pick": false
      }
