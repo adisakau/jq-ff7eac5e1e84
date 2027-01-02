@@ -724,7 +724,9 @@ const DAYS=[
   "log": [
    "🏯 Tokyo National Museum, stayed until 14:00. Skipped Western Art museum, Kyu-Iwasaki-tei, Nezu and Yanaka to take it easy.",
    "🚇 Arrived Asakusa by Ginza Line, came out at Exit 2.",
-   "🍽 Ate at <b>Kaminarimon Maruka</b> (雷門 満留賀), 1-1-5 Asakusa – next to Kaminarimon. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/jfv93P5DQ8cLeib59\" target=\"_blank\">map</a>"
+   "🍽 Ate at <b>Kaminarimon Maruka</b> (雷門 満留賀), 1-1-5 Asakusa – next to Kaminarimon. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/jfv93P5DQ8cLeib59\" target=\"_blank\">map</a>",
+   "🏮 Senso-ji, then walked across the Sumida River to the Asahi building with the big golden 'flame' sculpture (Philippe Starck's Flamme d'Or) – before the lights came on.",
+   "⛩️ Heading to Kanda Myojin for the evening lights."
   ]
  },
  {
