@@ -465,8 +465,8 @@ const DAYS=[
  },
  {
   "id": "f2",
-  "title": "Sat 2 Jan · Ueno museums, Iwasaki mansion, Nezu, Yanaka, Asakusa",
-  "intro": "Museums and architecture heading west from Ueno, Yanaka at sunset, Senso-ji lit up at night.",
+  "title": "Sat 2 Jan · Ueno museum, Asakusa street food, Senso-ji at night",
+  "intro": "Slow day: museum in the morning, then graze through Asakusa's old streets, Senso-ji at sunset, Skytree at dusk.",
   "stops": [
    {
     "k": "f2_bf",
@@ -514,213 +514,11 @@ const DAYS=[
     "k": "f2_0"
    },
    {
-    "k": "f2_nmwa",
-    "kind": "spot",
-    "name": "🏛️ National Museum of Western Art (Le Corbusier)",
-    "t": "11:40",
-    "mins": 60,
-    "ph": "",
-    "lat": 35.71536,
-    "lng": 139.77576,
-    "how": "From the TNM main gate walk ~8 min south through Ueno Park (past the fountain). It's right by JR Ueno Park Exit.",
-    "see": "Le Corbusier's only building in East Asia (1959), a UNESCO World Heritage site. Free forecourt with Rodin's <i>The Thinker</i> and <i>The Gates of Hell</i>. Opposite: <b>Tokyo Bunka Kaikan</b> (Kunio Maekawa, 1961) – look at the huge curved concrete roof edge.",
-    "tips": "✅ Reopens 2 Jan (museum official). Inside is optional – the building itself is the star: the 19th-century hall with its central column and skylight.",
-    "ride": [],
-    "route": [
-     [
-      "Forecourt – Rodin sculptures, pilotis (raised columns)",
-      10,
-      0
-     ],
-     [
-      "Inside: 19th-Century Hall – central column + triangle skylight (optional ticket)",
-      35,
-      0
-     ],
-     [
-      "Tokyo Bunka Kaikan facade, across the path",
-      10,
-      1
-     ]
-    ]
-   },
-   {
-    "name": "🍽 Late lunch 12:45 (Ueno)",
-    "q": "",
-    "t": "12:45",
-    "mins": 60,
-    "how": "",
-    "see": "",
-    "tips": "",
-    "ph": "",
-    "lat": 35.7189,
-    "lng": 139.7764,
-    "r": 300,
-    "kind": "meal",
-    "route": [],
-    "meal": [
-     {
-      "cat": "1 Popular",
-      "name": "Inshotei (Ueno Park, since 1875)",
-      "food": "Kaiseki, tofu, kamameshi – New Year menu",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ 2 Jan lunch only 11:00–15:00 · 6 min",
-      "q": "韻松亭 上野",
-      "pick": true
-     },
-     {
-      "cat": "2 Hidden gem",
-      "name": "Izuei Honten",
-      "food": "Unagi (grilled eel) since Edo times",
-      "lab": "⚪ pork-free dishes",
-      "st": "⚠️ usual hours · 3 min from Keisei-Ueno",
-      "q": "伊豆榮 本店 上野",
-      "pick": false
-     },
-     {
-      "cat": "3 Cool design",
-      "name": "EVERYONEs CAFE (Ueno Park)",
-      "food": "Glass-pavilion park café",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ 10:00–21:00 · 6 min",
-      "q": "EVERYONEs CAFE Ueno",
-      "pick": false
-     },
-     {
-      "cat": "4 Nice view",
-      "name": "Ueno Seiyoken (since 1872)",
-      "food": "Japanese-Western (yoshoku), pond view",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ 11:00–17:00 · 5 min",
-      "q": "上野精養軒 本店",
-      "pick": false
-     },
-     {
-      "cat": "5 Easy grab",
-      "name": "Gyukatsu Motomura (Sakura Terrace B1)",
-      "food": "Beef cutlet set (beef, not pork)",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ 2 Jan 11:00–22:00 · by Ueno Park exit",
-      "q": "牛かつもと村 上野の森さくらテラス店",
-      "pick": false
-     }
-    ],
-    "ride": [],
-    "k": "f2_1"
-   },
-   {
-    "k": "f2_iwasaki",
-    "kind": "spot",
-    "name": "🏰 Kyu-Iwasaki-tei Gardens",
-    "t": "14:00",
-    "mins": 60,
-    "ph": "",
-    "lat": 35.70996,
-    "lng": 139.76965,
-    "how": "Walk ~15 min south-west: down past Shinobazu Pond's east side, then up the slope on Muenzaka. Entrance on the south side.",
-    "see": "Mitsubishi family mansion (1896) by Josiah Conder – a Western-style wooden house joined to a Japanese house. New Year flower displays inside on 2–3 Jan.",
-    "tips": "✅ Open 2 Jan 9:00–17:00 (Tokyo Park official). Take shoes off in the Japanese wing.",
-    "ride": [],
-    "route": [
-     [
-      "Western house – Jacobean woodwork, verandas",
-      20,
-      0
-     ],
-     [
-      "Japanese hall wing – tatami rooms",
-      15,
-      1
-     ],
-     [
-      "Billiard room – Swiss-chalet style",
-      5,
-      1
-     ]
-    ]
-   },
-   {
-    "name": "⛩️ Nezu Shrine – torii tunnel",
-    "q": "Nezu Shrine",
-    "t": "15:20",
-    "mins": 40,
-    "how": "From Kyu-Iwasaki-tei walk ~20 min north (Shinobazu-dori), or Chiyoda Line Yushima → <b>Nezu</b> (1 stop, ¥180 IC), Exit 1, then 5 min.",
-    "see": "Enter by the bridge and two-storey gate on the south side. The <b>red torii tunnel</b> starts at the small Komagome Inari shrine on the west slope, 3 min inside.",
-    "tips": "✅ Gates close 17:00.",
-    "ph": "nezu",
-    "lat": 35.71997,
-    "lng": 139.76066,
-    "r": 200,
-    "kind": "spot",
-    "route": [],
-    "ride": [],
-    "k": "f2_4"
-   },
-   {
-    "k": "f2_hebi",
-    "kind": "spot",
-    "name": "🐍 Hebimichi – 'snake lane' street walk",
-    "t": "16:00",
-    "mins": 20,
-    "ph": "",
-    "lat": 35.72335,
-    "lng": 139.76485,
-    "how": "From Nezu Shrine walk ~5 min north-east to the start of the lane (near Nezu 2-chome).",
-    "see": "A narrow lane that winds like a snake along an old buried stream, between Nezu and Sendagi – small wooden houses, potted plants, tiny shops. One of old Tokyo's best street walks.",
-    "tips": "Free, always open – a street, not a venue. It comes out near Yanaka Ginza.",
-    "ride": [],
-    "route": [
-     [
-      "Walk the whole lane north (~600 m)",
-      15,
-      5
-     ]
-    ]
-   },
-   {
-    "name": "🏘️ Yanaka & Yuyake Dandan (sunset)",
-    "q": "Yuyake Dandan",
-    "t": "16:20",
-    "mins": 65,
-    "how": "From the end of Hebimichi walk ~5 min east to Yanaka Ginza.",
-    "see": "Old wooden streets, temples, cemetery – end at the sunset steps.",
-    "tips": "Sunset ~16:40 – be at the Yuyake Dandan steps (top of Yanaka Ginza) by 16:30. Then walk through the cemetery at dusk to Tennoji, right by Nippori Station.",
-    "ph": "yuyake",
-    "lat": 35.72765,
-    "lng": 139.76717,
-    "r": 300,
-    "kind": "spot",
-    "route": [
-     [
-      "Yanaka Ginza – retro shopping street (some shops closed)",
-      30,
-      0
-     ],
-     [
-      "Yuyake Dandan steps – watch the sunset down the street",
-      15,
-      0
-     ],
-     [
-      "Yanaka Cemetery – quiet 19th-century cemetery",
-      20,
-      4
-     ],
-     [
-      "Tennoji temple – big bronze Buddha",
-      10,
-      10
-     ]
-    ],
-    "ride": [],
-    "k": "f2_5"
-   },
-   {
-    "name": "🚇 Nippori → Asakusa",
+    "name": "🚇 Ueno → Asakusa",
     "q": "Nippori Station",
-    "t": "17:25",
+    "t": "14:15",
     "mins": 20,
-    "how": "Walk 5 min to JR <b>Nippori, West Exit</b> → Yamanote Line to <b>Ueno</b> (2 stops) → Ginza Line to <b>Asakusa</b> (6 min). <b>Exit 1</b> → Kaminarimon gate 1 min.",
+    "how": "From the museum walk ~12 min south through Ueno Park to Ueno Station (follow 銀座線 Ginza Line signs). Ginza Line toward 浅草 (Asakusa) → <b>Asakusa</b> (3 stops, ~5 min, ¥180 IC, end of the line). <b>Exit 1</b> → Kaminarimon gate 1 min.",
     "see": "",
     "tips": "",
     "ph": "",
@@ -729,35 +527,59 @@ const DAYS=[
     "r": 100,
     "kind": "move",
     "route": [],
-    "ride": [
-     "T6"
-    ],
+    "ride": [],
     "k": "f2_6"
    },
    {
-    "name": "🏮 Senso-ji lit up",
+    "k": "f2_snack",
+    "kind": "spot",
+    "name": "🍡 Asakusa street-food walk",
+    "t": "14:30",
+    "mins": 90,
+    "ph": "",
+    "lat": 35.71117,
+    "lng": 139.79636,
+    "how": "Start at Kaminarimon gate (Exit 1, 1 min).",
+    "see": "Graze slowly along the old shopping streets around Senso-ji. Pork-free snacks: <b>人形焼</b> ningyo-yaki (bean-paste cakes), <b>きびだんご</b> kibi-dango (rice dumplings in soybean powder), <b>揚げまんじゅう</b> age-manjū (fried sweet bun), <b>メロンパン</b> meron-pan, <b>抹茶ソフト</b> matcha soft-serve.",
+    "tips": "🚫 Avoid 肉まん (meat bun), メンチカツ and コロッケ (croquettes) – often pork. ⚠️ Individual stall New Year hours not checked; Nakamise has one-way crowd control on 1–3 Jan.",
+    "ride": [],
+    "route": [
+     [
+      "Kaminarimon gate – giant red lantern",
+      5,
+      1
+     ],
+     [
+      "Nakamise street – snack stalls, walk towards the temple",
+      30,
+      3
+     ],
+     [
+      "Denboin-dori – Edo-style shopfronts (turn left before Hozomon)",
+      25,
+      5
+     ],
+     [
+      "Orange-dori / side lanes – more snacks, then back to the temple",
+      20,
+      3
+     ]
+    ]
+   },
+   {
+    "name": "🏮 Senso-ji – sunset and lights",
     "q": "Senso-ji",
-    "t": "17:55",
+    "t": "16:00",
     "mins": 75,
-    "how": "From Asakusa Exit 1, 1 min.",
+    "how": "Through Hozomon gate to the main hall.",
     "see": "Tokyo's oldest temple, lit after dark.",
-    "tips": "✅ Lit until 23:00. Main hall closes 19:30. One-way crowd control 1–3 Jan.",
+    "tips": "🌇 Sunset ~16:40 – the pagoda and hall light up as it gets dark. ⚠️ Main hall closes ~19:00 on 2 Jan.",
     "ph": "sensoji",
     "lat": 35.71472,
     "lng": 139.79675,
     "r": 250,
     "kind": "spot",
     "route": [
-     [
-      "Kaminarimon – giant red lantern gate",
-      5,
-      1
-     ],
-     [
-      "Nakamise street – snack and souvenir stalls",
-      20,
-      2
-     ],
      [
       "Hozomon gate",
       5,
@@ -780,11 +602,11 @@ const DAYS=[
    {
     "name": "🌉 Azumabashi – Skytree view",
     "q": "Azumabashi Bridge",
-    "t": "19:10",
+    "t": "17:00",
     "mins": 10,
     "how": "Walk ~8 min to the river.",
     "see": "Red bridge, Skytree lit up, and the gold 'flame' building.",
-    "tips": "",
+    "tips": "Skytree lights up at dusk – best around 17:00–17:30.",
     "ph": "azumabashi",
     "lat": 35.71011,
     "lng": 139.79893,
@@ -795,9 +617,24 @@ const DAYS=[
     "k": "f2_8"
    },
    {
-    "name": "🍽 Dinner 19:30 (Asakusa)",
+    "k": "f2_cafe",
+    "kind": "spot",
+    "name": "☕ Café break",
+    "t": "17:30",
+    "mins": 45,
+    "ph": "",
+    "lat": 35.71117,
+    "lng": 139.79636,
+    "how": "Any café near Kaminarimon – or rest at a bench by the river.",
+    "see": "",
+    "tips": "No rush – dinner is 18:30.",
+    "ride": [],
+    "route": []
+   },
+   {
+    "name": "🍽 Dinner 18:30 (Asakusa)",
     "q": "",
-    "t": "19:30",
+    "t": "18:30",
     "mins": 60,
     "how": "",
     "see": "",
@@ -862,7 +699,7 @@ const DAYS=[
     "k": "f2_kanda",
     "kind": "spot",
     "name": "⛩️ Kanda Myojin at night (optional)",
-    "t": "20:40",
+    "t": "~20:00 (optional)",
     "mins": 30,
     "ph": "",
     "lat": 35.70205,
@@ -876,7 +713,7 @@ const DAYS=[
    {
     "name": "🏨 Back to the hotel",
     "q": "Hotel Musse Ginza Meitetsu",
-    "t": "21:30",
+    "t": "21:00",
     "mins": 0,
     "how": "From Kanda Myojin walk 7 min to <b>Suehirocho</b> → Ginza Line toward 渋谷 → <b>Ginza</b> (~10 min, no change). <b>Exit A3</b> → hotel 6 min. (If you skip Kanda: Asakusa → Ginza direct, 17 min.)",
     "see": "",
@@ -898,7 +735,10 @@ const DAYS=[
    139.775
   ],
   "date": "2027-01-02",
-  "wxname": "Tokyo"
+  "wxname": "Tokyo",
+  "log": [
+   "🏯 Tokyo National Museum, stayed until 14:00. Skipped Western Art museum, Kyu-Iwasaki-tei, Nezu and Yanaka to take it easy."
+  ]
  },
  {
   "id": "f3",
