@@ -1096,32 +1096,32 @@ const DAYS=[
  },
  {
   "id": "f4",
-  "title": "Mon 4 Jan · Hamarikyu → Kawaguchiko",
-  "intro": "Garden, bus to Fuji, kimono art museum, Fuji at sunset. Fuji Lake Hotel 4–6 Jan (dinner + breakfast).",
+  "title": "Mon 4 Jan · Tsukiji Hongwanji → Kawaguchiko",
+  "intro": "Easy morning: breakfast, Tsukiji Hongwanji, bus to Fuji, kimono art museum, Fuji at sunset. Fuji Lake Hotel 4–6 Jan (dinner + breakfast).",
   "stops": [
    {
     "k": "f4_bf",
     "kind": "spot",
     "name": "🍳 Hotel breakfast",
-    "t": "07:15",
+    "t": "07:45",
     "mins": 45,
     "ph": "",
     "lat": 35.66787,
     "lng": 139.76356,
     "how": "At Hotel Musse Ginza Meitetsu (already paid).",
     "see": "",
-    "tips": "✅ 7:00–11:00. Eat early today – the bus leaves 11:10. Pack first so you can check out straight after.",
+    "tips": "✅ 7:00–11:00. Pack before or after – no rush today.",
     "ride": [],
     "route": []
    },
    {
     "name": "🛕 Tsukiji Hongwanji (missed on 31 Dec)",
     "q": "Tsukiji Hongwanji",
-    "t": "08:15",
-    "mins": 25,
-    "how": "Walk ~10 min east from the hotel (Hanatsubaki-dori → cross Showa-dori → Shin-Ohashi-dori). Then walk ~15 min south to Hamarikyu's Otemon gate.",
+    "t": "08:45",
+    "mins": 45,
+    "how": "Walk ~10 min east from the hotel (Hanatsubaki-dori → cross Showa-dori → Shin-Ohashi-dori). Enter by the main gate (正門) on Shin-Ohashi-dori.",
     "see": "Indian-style Buddhist temple from 1934 by architect Chuta Ito – stone domes, animal carvings on the stairs, and a pipe organ inside the main hall.",
-    "tips": "⚠️ Main hall usually 6:00–16:00 – go inside to see the hall and organ. Skip it if you already went on 1 Jan night.",
+    "tips": "✅ Main hall 6:30–16:00, main gate 6:00–22:00 (temple's official notice, from 1 Jan). Free. Inside: the hall and the pipe organ. Parts of the building are under repair until ~Apr 2027. Back at the hotel by ~9:45, then relax and check out ~10:20.",
     "ph": "tsukijihongwanji",
     "lat": 35.6666,
     "lng": 139.77213,
@@ -1132,54 +1132,11 @@ const DAYS=[
     "k": "f4_tsukiji"
    },
    {
-    "name": "🍵 Hamarikyu Gardens",
-    "q": "Hamarikyu Gardens",
-    "t": "09:00",
-    "mins": 60,
-    "how": "Walk 8 min south to the <b>Otemon gate</b> (north gate). ¥300.",
-    "see": "Tidal garden with the Shiodome towers behind.",
-    "tips": "⚠️ 9:00–17:00 (closed only 29 Dec–1 Jan). Back at the hotel by 10:15.",
-    "ph": "hamarikyu",
-    "lat": 35.66018,
-    "lng": 139.76382,
-    "r": 300,
-    "kind": "spot",
-    "route": [
-     [
-      "Otemon gate – take an English map",
-      5,
-      3
-     ],
-     [
-      "Shioiri tidal pond",
-      10,
-      3
-     ],
-     [
-      "Nakajima tea house – matcha optional",
-      15,
-      5
-     ],
-     [
-      "300-year-old pine",
-      5,
-      5
-     ],
-     [
-      "South lawn – Shiodome skyline view",
-      8,
-      10
-     ]
-    ],
-    "ride": [],
-    "k": "f4_0"
-   },
-   {
     "name": "🍱 Bus food – Tokyo Station (buy by 10:55)",
     "q": "",
     "t": "10:40",
     "mins": 60,
-    "how": "",
+    "how": "Taxi from the hotel ~10:20 → Tokyo Station Yaesu South (~12 min). Buy food at GRANSTA or Ekibenya Matsuri inside the station, then walk to the bus terminal.",
     "see": "",
     "tips": "No confirmed halal bento in Tokyo Station – seafood bento is the safe choice.",
     "ph": "",
