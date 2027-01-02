@@ -737,7 +737,9 @@ const DAYS=[
   "date": "2027-01-02",
   "wxname": "Tokyo",
   "log": [
-   "🏯 Tokyo National Museum, stayed until 14:00. Skipped Western Art museum, Kyu-Iwasaki-tei, Nezu and Yanaka to take it easy."
+   "🏯 Tokyo National Museum, stayed until 14:00. Skipped Western Art museum, Kyu-Iwasaki-tei, Nezu and Yanaka to take it easy.",
+   "🚇 Arrived Asakusa by Ginza Line, came out at Exit 2.",
+   "🍽 Ate at <b>Kaminarimon Maruka</b> (雷門 満留賀), 1-1-5 Asakusa – next to Kaminarimon. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/jfv93P5DQ8cLeib59\" target=\"_blank\">map</a>"
   ]
  },
  {
