@@ -726,7 +726,9 @@ const DAYS=[
    "🚇 Arrived Asakusa by Ginza Line, came out at Exit 2.",
    "🍽 Ate at <b>Kaminarimon Maruka</b> (雷門 満留賀), 1-1-5 Asakusa – next to Kaminarimon. <a style=\"color:#9cf\" href=\"https://maps.app.goo.gl/jfv93P5DQ8cLeib59\" target=\"_blank\">map</a>",
    "🏮 Senso-ji, then walked across the Sumida River to the Asahi building with the big golden 'flame' sculpture (Philippe Starck's Flamme d'Or) – before the lights came on.",
-   "⛩️ Heading to Kanda Myojin for the evening lights."
+   "⛩️ Heading to Kanda Myojin for the evening lights.",
+   "⛩️ Visited Kanda Myojin in the evening.",
+   "🏪 Dinner: snacks from a convenience store near the hotel. End of 2 Jan."
   ]
  },
  {
