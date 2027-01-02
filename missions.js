@@ -733,8 +733,8 @@ const DAYS=[
  },
  {
   "id": "f3",
-  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Roppongi sunset, Ginza at night",
-  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Tokyo City View at sunset, then Ginza's buildings lit up on the way home.",
+  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Hermès, Roppongi sunset, Azabudai Hills",
+  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Maison Hermès gallery, Tokyo City View at sunset, Azabudai Hills at night.",
   "stops": [
    {
     "k": "f3_bf",
@@ -842,13 +842,30 @@ const DAYS=[
     "k": "f3_5"
    },
    {
+    "name": "🟫 Maison Hermès – Le Forum gallery",
+    "q": "Maison Hermes Ginza",
+    "t": "12:50",
+    "mins": 30,
+    "how": "From Tokyo International Forum walk ~5 min south under the JR tracks to Sukiyabashi crossing – Maison Hermès is the glass-block building on Harumi-dori. Use the <b>lift on the Sony-dori (side street) side</b> to 8F.",
+    "see": "Renzo Piano's glass-block building (2001). Free Le Forum gallery 8F: Ann Veronica Janssens light-and-mist work (until 11 Jan).",
+    "tips": "✅ 3 Jan 11:00–19:00, last entry 18:30. Free.",
+    "ph": "hermes",
+    "lat": 35.67178,
+    "lng": 139.76369,
+    "r": 300,
+    "kind": "spot",
+    "route": [],
+    "ride": [],
+    "k": "f3_3"
+   },
+   {
     "name": "🍽 Lunch 13:30 (Roppongi Hills)",
     "q": "",
-    "t": "13:30",
+    "t": "13:45",
     "mins": 60,
-    "how": "From the Forum walk 4 min to <b>Hibiya</b> Station → Hibiya Line (日比谷線) toward 中目黒 Naka-meguro → <b>Roppongi</b> (4 stops, ~8 min, ¥180 IC). <b>Exit 1C</b> → straight into Roppongi Hills.",
+    "how": "From Maison Hermès walk 1 min to <b>Ginza</b> Station (Exit B7) → Hibiya Line (日比谷線) toward 中目黒 Naka-meguro → <b>Roppongi</b> (direct, ~10 min, ¥180 IC). <b>Exit 1C</b> → straight into Roppongi Hills.",
     "see": "",
-    "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are on the open list.",
+    "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are on the open list. Finish by ~15:30 – City View at 16:00.",
     "ph": "",
     "lat": 35.66029,
     "lng": 139.72958,
@@ -949,101 +966,81 @@ const DAYS=[
     "k": "f3_1"
    },
    {
-    "name": "🌃 Ginza architecture walk – at night",
-    "q": "Maison Hermes Ginza",
-    "t": "18:00",
-    "mins": 105,
-    "how": "From Roppongi: Hibiya Line toward 北千住 (Kita-senju) → <b>Ginza</b> (direct, ~10 min, ¥180 IC). <b>Exit B7</b> → straight into Maison Hermès.",
-    "see": "",
-    "tips": "✅ Maison Hermès open 11:00–19:00 on 3 Jan – go first; the glass-block building glows at night. Free Le Forum gallery (8F, Ann Veronica Janssens, last entry 18:30). ✅ GINZA SIX rooftop 7:00–23:00. Ends at Kabukiza, 4 min from the hotel.",
-    "ph": "hermes",
-    "lat": 35.67196,
-    "lng": 139.76339,
-    "r": 300,
+    "k": "f3_azabu",
     "kind": "spot",
+    "name": "🌿 Azabudai Hills at night",
+    "t": "17:30",
+    "mins": 75,
+    "ph": "",
+    "lat": 35.66085,
+    "lng": 139.74049,
+    "how": "Roppongi Station → Hibiya Line (日比谷線) toward 北千住 Kita-senju → <b>Kamiyacho</b> (神谷町, 1 stop, ¥180 IC). <b>Exit 5</b> → straight into Azabudai Hills. (Or walk ~15 min from Roppongi Hills.)",
+    "see": "Tokyo's newest district (2023): Thomas Heatherwick's wavy, plant-covered roofs on the low Garden Plaza buildings, Mori JP Tower (Japan's tallest building), the green Central Square with New Year flower decorations, and Tokyo Tower lit up close by.",
+    "tips": "✅ 3 Jan shops/cafés 11:00–19:00, restaurants 11:00–21:00 (Azabudai Hills official). Outdoor areas free. Market hall closed 1–3 Jan.",
+    "ride": [],
     "route": [
      [
-      "Maison Hermès – glass-block building; free Le Forum gallery 8F",
-      20,
-      5
-     ],
-     [
-      "Wako clock tower, Ginza 4-chome crossing",
-      5,
-      7
-     ],
-     [
-      "GINZA SIX rooftop garden 13F – open 7:00–23:00 ✅ (part is a skating rink)",
+      "Central Square – green plaza + New Year decorations",
       15,
       0
      ],
      [
-      "Kabukiza – theatre facade lit up at night (next to the hotel)",
+      "Heatherwick roofs – walk the curved paths of Garden Plaza A/B/C",
+      20,
+      3
+     ],
+     [
+      "Mori JP Tower – look up from the base",
+      5,
+      2
+     ],
+     [
+      "Tokyo Tower view from the Sakurada-dori side (lit up)",
       15,
-      7
+      3
      ]
-    ],
-    "ride": [],
-    "k": "f3_3"
+    ]
    },
    {
-    "name": "🍽 Dinner 19:30 (Ginza)",
+    "name": "🍽 Dinner 18:45 (Azabudai Hills)",
     "q": "",
-    "t": "19:30",
+    "t": "18:45",
     "mins": 60,
-    "how": "Anywhere along the walk – or finish the walk and eat near Kabukiza / the hotel.",
+    "how": "Inside Azabudai Hills. Restaurants close 21:00 on 3 Jan – order by ~20:00.",
     "see": "",
-    "tips": "Tired? Rest at the hotel first – it's 10 min away.",
+    "tips": "⚠️ Individual New Year hours not checked – the building says restaurants 11:00–21:00.",
     "ph": "",
-    "lat": 35.67679,
-    "lng": 139.76354,
+    "lat": 35.66085,
+    "lng": 139.74049,
     "r": 300,
     "kind": "meal",
     "route": [],
     "meal": [
      {
       "cat": "1 Popular",
-      "name": "Tendon Ginza Itsuki (Ginza Inz 1, 2F)",
-      "food": "Tempura rice bowl",
-      "lab": "🟢 halal-certified (no pork/alcohol)",
-      "st": "⚠️ usually to 22:00 · 14 seats, walk-in",
-      "q": "天丼専門 銀座いつき",
+      "name": "Sobamae Yamato (Tower Plaza 3F)",
+      "food": "Hand-made soba + small dishes, bonsai interior",
+      "lab": "⚪ pork-free dishes",
+      "st": "⚠️ 3 Jan hours not checked",
+      "q": "蕎麦前 山都 麻布台ヒルズ",
       "pick": true
      },
      {
       "cat": "2 Hidden gem",
-      "name": "Wagyu Yakiniku Ginza Hassan (Nishi-Ginza 2F, new Dec 2026)",
-      "food": "Kobe beef yakiniku",
-      "lab": "⚪ pork-free dishes",
-      "st": "✅ 3 Jan 11:30–23:00 · 3 min from Yurakucho",
-      "q": "和牛焼肉 銀座八山",
+      "name": "Hakata Tempura Takao UMU (Garden Plaza B, B1F)",
+      "food": "Tempura cooked in front of you – order the 穴子天丼 anago (sea eel) tendon",
+      "lab": "⚪ pork-free dishes – 🚫 the 博多天定食 set includes pork",
+      "st": "⚠️ usually 17:30–22:00",
+      "q": "博多天麩羅 たかお UMU 麻布台ヒルズ",
       "pick": false
      },
      {
-      "cat": "3 Cool design",
-      "name": "Godaime Wagyu Tokyo (The Forme Ginza B1)",
-      "food": "Modern wagyu steakhouse",
-      "lab": "🟡 Muslim-friendly (alcohol-free kitchen)",
-      "st": "⚠️ usually to 23:00",
-      "q": "Godaime Wagyu Tokyo Ginza",
-      "pick": false
-     },
-     {
-      "cat": "4 Nice view",
-      "name": "Uosho Ginpei (KITTE 6F)",
-      "food": "Sea bream rice, tempura – Tokyo Station view",
-      "lab": "⚪ pork-free dishes",
-      "st": "⚠️ KITTE open; call 03-6256-0860 for last order",
-      "q": "魚匠 銀平 丸の内店",
-      "pick": false
-     },
-     {
-      "cat": "5 Easy grab",
-      "name": "Shinshu Matsumoto Hikariya (KITTE 5F)",
-      "food": "100% buckwheat soba",
-      "lab": "⚪ pork-free dishes",
-      "st": "⚠️ usually to 21:00",
-      "q": "信州松本ヒカリヤ KITTE",
+      "cat": "3 Easy grab",
+      "name": "Tendon Ginza Itsuki (back in Ginza)",
+      "food": "Tempura rice bowl – if Azabudai is full",
+      "lab": "🟢 halal-certified (no pork/alcohol)",
+      "st": "⚠️ usually to 22:00 · Hibiya Line → Ginza",
+      "q": "天丼専門 銀座いつき",
       "pick": false
      }
     ],
@@ -1053,9 +1050,9 @@ const DAYS=[
    {
     "name": "🏨 Back to the hotel",
     "q": "Hotel Musse Ginza Meitetsu",
-    "t": "21:00",
+    "t": "20:30",
     "mins": 0,
-    "how": "Walk back to the hotel (Kabukiza → hotel ~4 min).",
+    "how": "Kamiyacho Station → Hibiya Line (日比谷線) toward 北千住 Kita-senju → <b>Higashi-ginza</b> (東銀座, 5 stops, ~12 min, no change). Exit by Kabukiza → hotel ~4 min.",
     "see": "",
     "tips": "",
     "ph": "",
