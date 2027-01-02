@@ -733,8 +733,8 @@ const DAYS=[
  },
  {
   "id": "f3",
-  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Itoya, Tsutaya, Roppongi sunset, Bunkitsu, Azabudai",
-  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Itoya + Ginza Tsutaya Books, drop bags at the hotel, City View sunset, Bunkitsu bookshop, Azabudai Hills at night.",
+  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Itoya, Tsutaya, Roppongi sunset, Azabudai Hills",
+  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Itoya + Ginza Tsutaya Books, drop bags at the hotel, City View sunset, Azabudai Hills at night.",
   "stops": [
    {
     "k": "f3_bf",
@@ -1005,26 +1005,11 @@ const DAYS=[
     "k": "f3_1"
    },
    {
-    "k": "f3_bunkitsu",
-    "kind": "spot",
-    "name": "📖 Bunkitsu Roppongi – pay-to-enter bookshop",
-    "t": "17:30",
-    "mins": 60,
-    "ph": "",
-    "lat": 35.66361,
-    "lng": 139.73222,
-    "how": "From Roppongi Hills walk ~6 min to Roppongi crossing – Bunkitsu is at 六本木6-1-20, Roppongi Denki Bldg 1F, by Roppongi Station Exit 3.",
-    "see": "About 30,000 hand-picked books in a concrete interior, reading rooms, free coffee and tea. Stay as long as you like.",
-    "tips": "Entry fee ~¥1,650–2,000 each (weekend price higher). ⚠️ Usually 9:00–21:00; New Year hours not checked.",
-    "ride": [],
-    "route": []
-   },
-   {
     "k": "f3_azabu",
     "kind": "spot",
     "name": "🌿 Azabudai Hills at night",
-    "t": "18:40",
-    "mins": 60,
+    "t": "17:40",
+    "mins": 75,
     "ph": "",
     "lat": 35.66085,
     "lng": 139.74049,
@@ -1056,9 +1041,9 @@ const DAYS=[
     ]
    },
    {
-    "name": "🍽 Dinner 19:45 (Azabudai Hills or Ginza)",
+    "name": "🍽 Dinner 19:00 (Azabudai Hills or Ginza)",
     "q": "",
-    "t": "19:45",
+    "t": "19:00",
     "mins": 60,
     "how": "Azabudai Hills restaurants close 21:00 – order by ~20:00. Later or full? Hibiya Line from Kamiyacho → <b>Ginza</b> (4 stops) for Tendon Itsuki, then walk to the hotel.",
     "see": "",
@@ -1104,7 +1089,7 @@ const DAYS=[
    {
     "name": "🏨 Back to the hotel",
     "q": "Hotel Musse Ginza Meitetsu",
-    "t": "21:00",
+    "t": "20:45",
     "mins": 0,
     "how": "Kamiyacho Station → Hibiya Line (日比谷線) toward 北千住 Kita-senju → <b>Higashi-ginza</b> (東銀座, 5 stops, ~12 min, no change). Exit by Kabukiza → hotel ~4 min.",
     "see": "",
