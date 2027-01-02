@@ -912,7 +912,7 @@ const DAYS=[
     "mins": 105,
     "how": "Before 15:45: free wander – Maman spider (66 Plaza), Mohri Garden, Keyakizaka street. Then Museum Cone 2F → ticket gate 3F → lift to 52F. Buy the <b>Tokyo City View</b> ticket (Mori Art Museum skipped).",
     "see": "Exhibition: <b>Mariko Mori</b> (to 28 Mar 2027). One ticket covers both floors.",
-    "tips": "🌇 Sunset ~16:40. Stay until ~17:30 for the night lights. ✅ 3 Jan 10:00–22:00 (last entry 21:30). Timed tickets (日時指定) – booked for 16:00 – be at the 3F ticket gate ~15:50.",
+    "tips": "🌇 Sunset ~16:40. Stay until ~17:30 for the night lights. ✅ 3 Jan 10:00–22:00 (last entry 21:30). Timed tickets (日時指定) – 16:00 slot – be at the 3F ticket gate ~15:50.",
     "ph": "mori",
     "lat": 35.66029,
     "lng": 139.72958,
