@@ -869,7 +869,7 @@ const DAYS=[
     "lng": 139.76672,
     "how": "From Maison Hermès walk ~5 min north-east along Chuo-dori (中央通り) to Ginza 2-chome – look for the giant red paper clip. Use the lift to the top and walk down.",
     "see": "Stationery shop since 1904. 1F cards · 2F letters/postcards · 3F fountain pens · 4F diaries · 6F home & Japanese crafts · 12F CAFE Stylo. Across the back street: <b>K.Itoya</b> (pens, art supplies, globes).",
-    "tips": "⚠️ Special New Year hours 31 Dec–3 Jan (official X post; exact times not checked) – early afternoon is safest. Tax-free over ¥5,000: bring passports.",
+    "tips": "✅ 3 Jan 11:00–18:00; CAFE Stylo 12F 11:30–18:00 (last order 17:00) – official Itoya notice. Tax-free over ¥5,000: bring passports.",
     "ride": [],
     "route": [
      [
