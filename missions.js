@@ -1132,13 +1132,13 @@ const DAYS=[
     "k": "f4_tsukiji"
    },
    {
-    "name": "🍱 Bus food – Tokyo Station (buy by 10:55)",
+    "name": "🍱 Lunch for the bus – Tokyo Station (buy by 10:55)",
     "q": "",
     "t": "10:40",
     "mins": 60,
     "how": "Taxi from the hotel ~10:20 → Tokyo Station Yaesu South (~12 min). Buy food at GRANSTA or Ekibenya Matsuri inside the station, then walk to the bus terminal.",
     "see": "",
-    "tips": "No confirmed halal bento in Tokyo Station – seafood bento is the safe choice.",
+    "tips": "✅ Eating on the bus is allowed (Fujikyu official FAQ): light food and drinks, nothing with a strong smell, no alcohol. Good picks: onigiri, sandwiches, a simple fish/tamago bento, sweets. Eat around 11:30–12:30. No confirmed halal bento – fish/egg is the safe choice.",
     "ph": "",
     "lat": 35.6797,
     "lng": 139.76828,
@@ -1216,13 +1216,13 @@ const DAYS=[
     "k": "f4_2"
    },
    {
-    "name": "🍽 Late lunch 13:30 (Kawaguchiko Station)",
+    "name": "☕ Optional snack (Kawaguchiko Station)",
     "q": "",
-    "t": "13:30",
-    "mins": 60,
+    "t": "13:20",
+    "mins": 15,
     "how": "",
     "see": "",
-    "tips": "",
+    "tips": "Only if you're still hungry – you ate on the bus.",
     "ph": "",
     "lat": 35.49835,
     "lng": 138.76861,
