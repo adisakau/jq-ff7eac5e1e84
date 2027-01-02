@@ -878,13 +878,13 @@ const DAYS=[
     ]
    },
    {
-    "name": "🟫 Maison Hermès facade (walk past)",
+    "name": "🟫 Maison Hermès facade (optional, 2-min detour)",
     "q": "Maison Hermes Ginza",
     "t": "13:30",
     "mins": 5,
     "how": "From Itoya walk ~5 min south along Chuo-dori to Ginza 4-chome crossing (Wako clock tower), turn right onto Harumi-dori – Maison Hermès is on the left.",
     "see": "Renzo Piano's glass-block building (2001) – 13,000 glass blocks, like a lantern.",
-    "tips": "Just the outside: Renzo Piano's glass-block building (2001). Gallery skipped.",
+    "tips": "Only ~2 min off the route: at Ginza 4-chome crossing look right down Harumi-dori – you can see it from the corner. Skip if short of time.",
     "ph": "hermes",
     "lat": 35.67178,
     "lng": 139.76369,
