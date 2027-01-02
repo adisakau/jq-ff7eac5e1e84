@@ -733,8 +733,8 @@ const DAYS=[
  },
  {
   "id": "f3",
-  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Hermès, Roppongi sunset, Azabudai Hills",
-  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Maison Hermès gallery, Tokyo City View at sunset, Azabudai Hills at night.",
+  "title": "Sun 3 Jan · Zojoji, Tokyo Station, Itoya, Roppongi sunset, Azabudai Hills",
+  "intro": "Breakfast first, Zojoji + Tokyo Tower, Marunouchi, Itoya stationery, Tokyo City View at sunset, Azabudai Hills at night.",
   "stops": [
    {
     "k": "f3_bf",
@@ -815,7 +815,7 @@ const DAYS=[
     "mins": 60,
     "how": "From KITTE walk to Marunouchi Ekimae Plaza, then straight down Gyoko-dori to the palace (10 min), then south ~15 min to Tokyo International Forum.",
     "see": "",
-    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily.",
+    "tips": "✅ Palace plaza open 24 h. ⚠️ Forum: usually open daily. Leave the Forum by ~12:35.",
     "ph": "nijubashi",
     "lat": 35.68022,
     "lng": 139.7536,
@@ -842,13 +842,13 @@ const DAYS=[
     "k": "f3_5"
    },
    {
-    "name": "🟫 Maison Hermès – Le Forum gallery",
+    "name": "🟫 Maison Hermès facade (walk past)",
     "q": "Maison Hermes Ginza",
-    "t": "12:50",
-    "mins": 30,
+    "t": "12:40",
+    "mins": 5,
     "how": "From Tokyo International Forum walk ~5 min south under the JR tracks to Sukiyabashi crossing – Maison Hermès is the glass-block building on Harumi-dori. Use the <b>lift on the Sony-dori (side street) side</b> to 8F.",
-    "see": "Renzo Piano's glass-block building (2001). Free Le Forum gallery 8F: Ann Veronica Janssens light-and-mist work (until 11 Jan).",
-    "tips": "✅ 3 Jan 11:00–19:00, last entry 18:30. Free.",
+    "see": "Renzo Piano's glass-block building (2001) – 13,000 glass blocks, like a lantern.",
+    "tips": "Just the outside: Renzo Piano's glass-block building (2001). Gallery skipped.",
     "ph": "hermes",
     "lat": 35.67178,
     "lng": 139.76369,
@@ -859,11 +859,47 @@ const DAYS=[
     "k": "f3_3"
    },
    {
-    "name": "🍽 Lunch 13:45 (Roppongi Hills)",
+    "k": "f3_itoya",
+    "kind": "spot",
+    "name": "✏️ G.Itoya – 12-floor stationery shop",
+    "t": "12:50",
+    "mins": 55,
+    "ph": "",
+    "lat": 35.67393,
+    "lng": 139.76672,
+    "how": "From Maison Hermès walk ~5 min north-east along Chuo-dori (中央通り) to Ginza 2-chome – look for the giant red paper clip. Use the lift to the top and walk down.",
+    "see": "Stationery shop since 1904. 1F cards · 2F letters/postcards · 3F fountain pens · 4F diaries · 6F home & Japanese crafts · 12F CAFE Stylo. Across the back street: <b>K.Itoya</b> (pens, art supplies, globes).",
+    "tips": "⚠️ Special New Year hours 31 Dec–3 Jan (official X post; exact times not checked) – early afternoon is safest. Tax-free over ¥5,000: bring passports.",
+    "ride": [],
+    "route": [
+     [
+      "Lift to the top floor, then walk down",
+      5,
+      0
+     ],
+     [
+      "3F fountain pens / 4F diaries",
+      20,
+      0
+     ],
+     [
+      "1F–2F cards, letters, postcards",
+      15,
+      0
+     ],
+     [
+      "K.Itoya across the back street",
+      15,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "🍽 Lunch 14:00 (Roppongi Hills)",
     "q": "",
-    "t": "13:45",
+    "t": "14:00",
     "mins": 60,
-    "how": "From Maison Hermès walk 1 min to <b>Ginza</b> Station (Exit B7) → Hibiya Line (日比谷線) toward 中目黒 Naka-meguro → <b>Roppongi</b> (direct, ~10 min, ¥180 IC). <b>Exit 1C</b> → straight into Roppongi Hills.",
+    "how": "From G.Itoya walk ~4 min to <b>Ginza</b> Station (Hibiya Line, 日比谷線) → toward 中目黒 Naka-meguro → <b>Roppongi</b> (direct, ~10 min, ¥180 IC). <b>Exit 1C</b> → straight into Roppongi Hills.",
     "see": "",
     "tips": "Most Roppongi Hills restaurants are closed 1–3 Jan; these are on the open list. Finish by ~15:30 – City View at 16:00.",
     "ph": "",
